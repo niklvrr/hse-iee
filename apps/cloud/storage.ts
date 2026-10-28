@@ -1,6 +1,7 @@
 import {S3Client,HeadObjectCommand,GetObjectCommand,DeleteObjectCommand,PutObjectCommand} from '@aws-sdk/client-s3';
 import {createPresignedPost} from '@aws-sdk/s3-presigned-post';
 import {getSignedUrl} from '@aws-sdk/s3-request-presigner';
+import {awsCredentialsProvider} from '@vercel/oidc-aws-credentials-provider';
 import type {CloudConfig} from './config.js';
 import {CloudError,hash} from './utils.js';
 export interface Objects {
@@ -12,9 +13,13 @@ export interface Objects {
 export class S3Objects implements Objects {
   client:S3Client;
   constructor(public config:CloudConfig){
-    this.client=new S3Client({region:config.S3_REGION,endpoint:config.S3_ENDPOINT,forcePathStyle:!!config.S3_ENDPOINT,credentials:config.S3_ACCESS_KEY_ID&&config.S3_SECRET_ACCESS_KEY?{accessKeyId:config.S3_ACCESS_KEY_ID,secretAccessKey:config.S3_SECRET_ACCESS_KEY}:undefined});
+    const credentials=config.AWS_ROLE_ARN&&!config.S3_ENDPOINT
+      ?awsCredentialsProvider({roleArn:config.AWS_ROLE_ARN})
+      :config.S3_ACCESS_KEY_ID&&config.S3_SECRET_ACCESS_KEY
+        ?{accessKeyId:config.S3_ACCESS_KEY_ID,secretAccessKey:config.S3_SECRET_ACCESS_KEY}:undefined;
+    this.client=new S3Client({region:config.AWS_REGION,endpoint:config.S3_ENDPOINT,forcePathStyle:!!config.S3_ENDPOINT,credentials});
   }
-  bucket(){if(!this.config.S3_BUCKET)throw new CloudError('Object storage не настроен',503);return this.config.S3_BUCKET;}
+  bucket(){if(!this.config.S3_BUCKET_NAME)throw new CloudError('Object storage не настроен',503);return this.config.S3_BUCKET_NAME;}
   async upload(key:string,mime:string,bytes:number,checksum:string){
     return createPresignedPost(this.client,{Bucket:this.bucket(),Key:key,Expires:120,Fields:{'Content-Type':mime,'x-amz-checksum-algorithm':'SHA256','x-amz-checksum-sha256':Buffer.from(checksum,'hex').toString('base64')},Conditions:[['content-length-range',bytes,bytes],['eq','$Content-Type',mime],['eq','$x-amz-checksum-sha256',Buffer.from(checksum,'hex').toString('base64')],['eq','$x-amz-checksum-algorithm','SHA256']]});
   }

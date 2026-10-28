@@ -1,17 +1,17 @@
 # Подключение облачной версии
 
-Статус: реализация подготовлена, **публичный deployment не выполнен**. Credentials Vercel/Neon/S3/Telegram/OpenAI не предоставлены. Не заменяйте проверку сервисов результатами mock-тестов. Существующих экзаменов 0/30 — это отдельный нерешённый release blocker.
+Статус: приложение опубликовано на `https://hse-iee.vercel.app`, но живое подключение базы, S3 и Telegram требует отдельной проверки. Существующих экзаменов 0/30 — это отдельный нерешённый release blocker.
 
 ## Архитектура и режимы
 
-Сохранены React + Vite и React Router. `npm run dev` / `npm start` по-прежнему локальные Express + SQLite. `npm run dev:cloud` — тот же frontend с cloud Express API; `api/index.ts` — serverless handler для Vercel, **без импорта SQLite и без записи пользовательских файлов в функцию**. PostgreSQL/Drizzle с pooled Neon connection string; приватный S3-compatible bucket. AI — короткая явно вызванная операция в функции до 240 сек, state/lease/budget в БД, без фонового бесконечного worker.
+Сохранены React + Vite и React Router. `npm run dev` / `npm start` по-прежнему локальные Express + SQLite. `npm run dev:cloud` — тот же frontend с cloud Express API; `api/index.ts` — serverless handler для Vercel, **без импорта SQLite и без записи пользовательских файлов в функцию**. PostgreSQL/Drizzle с pooled Neon connection string; приватный S3-compatible bucket. MCP-сервер `/api/mcp` выдаёт задания внешнему агенту пользователя и принимает проверенный результат; на Vercel нет вызовов OpenAI API.
 
 ## 1. Подготовить сервисы и окружения
 
 1. Создать отдельные Neon database/branches для Production и Preview. Выбрать регион рядом с Vercel. Скопировать **pooled** DATABASE_URL с TLS. Не выдавать строку браузеру/агенту. Pool max=3 на экземпляр; отслеживать суммарные connections.
 2. Создать приватный AWS S3 bucket (основной проверяемый протокол; альтернативы обязаны поддерживать POST policies и SHA-256 checksum). Включить Block Public Access, шифрование, versioning по необходимости. IAM: только GetObject/PutObject/DeleteObject на этот bucket, checksum HEAD. Никаких public-read ACL.
 3. Настроить S3 CORS: точные Production/Preview origins, methods POST/GET/HEAD, разрешить Content-Type/x-amz-*; не добавлять wildcard с credentialed origins. Форматы: browser WebM/M4A; до 20 MB, до 180 сек в интерфейсе. Upload идёт напрямую в bucket по двухминутной POST policy с точными size/MIME/SHA-256. Ссылка чтения — 60 сек после проверки владельца. Обычные постоянные URL не публикуются.
-4. Завести OpenAI API project и отдельный ключ. Настроить platform billing alerts/лимиты. Подписка ChatGPT не оплачивает API. Выбрать доступную аккаунту модель с Responses API + structured outputs, записать её ID в OPENAI_MODEL. Автоматического предположения о доступности модели нет. gpt-transcribe — документированная рекомендуемая модель транскрипции на дату исследования, тоже требует проверки доступа.
+4. Проверку Writing/Speaking выполняет подключённый студентом MCP-клиент с его собственным агентом. OpenAI API key на Vercel не требуется. Для Speaking агенту нужен доступ к аудио; без прослушивания он обязан оставить fluency/pronunciation и общий балл неопределёнными.
 
 ## 2. Telegram BotFather
 
@@ -27,9 +27,9 @@
 
 ## 3. Vercel
 
-1. Создать отдельный GitHub repository **для этого каталога**, не загружать домашний Git root. Перед push проверить staged files, исключить data/, matirials/, materials/, .env. Сам push/создание GitHub и Vercel проекта не выполнялись агентом.
+1. Использовать GitHub repository только для этого каталога. Перед push проверить staged files, исключить data/, matirials/, materials/, .env.
 2. Import Project → Vite, root проекта — этот каталог, build `npm run build`, output `dist/web`, Node.js 24. `vercel.json` включает API rewrite, SPA fallback, security headers, maxDuration=240, исключение личных файлов. `.vercelignore` дополнительно исключает пользовательские PDF/БД/тестовые harness.
-3. Внести переменные `.env.example` отдельно в Production и Preview. APP_URL — точный HTTPS origin, не path. AUTH_SECRET минимум 32 случайных символа (`openssl rand -base64 48` локально). Ни один секрет не должен иметь префикс VITE_. Не добавлять CLI migration/agent tokens в публичные client env.
+3. Внести переменные `.env.example` отдельно в Production и Preview. APP_URL — точный HTTPS origin, не path. AUTH_SECRET минимум 32 случайных символа (`openssl rand -base64 48` локально). Для AWS integration использовать `S3_BUCKET_NAME`, `AWS_REGION`, `AWS_ROLE_ARN`; OIDC выдаёт временные credentials. Ни один секрет не должен иметь префикс VITE_. Не добавлять CLI migration/agent tokens в публичные client env.
 4. Применить миграцию **один раз оператором до переключения трафика**:
 
 ```sh
@@ -49,8 +49,8 @@ npm run db:migrate
 - Войти двумя реальными тестовыми Telegram-аккаунтами: чужой id попытки/аудио →404, токен агента не даёт доступ к /api/state.
 - Сохранить эссе на компьютере, открыть на телефоне. Изменить одновременно: 409 сохраняет конфликтную версию, не затирает текст.
 - Записать реальный голос на iPhone Safari и Android Chrome, остановить, загрузить напрямую в приватный bucket. Проверить отказ для чужого пользователя, истечение URL, отказ превышения квоты и удаление.
-- Явно согласиться на платную проверку: Writing содержит task/chart data; Speaking transcribe + text review. Fluency/pronunciation не должны получать выдуманные баллы.
-- Повторный клик/повтор run того же job не создаёт второй вызов. При uncertain после timeout — не нажимать новый платный запуск до сверки usage в OpenAI.
+- Создать агентский токен, подключить MCP, найти pending Writing/Speaking, получить задание и аудио (если есть), отправить JSON-разбор. Fluency/pronunciation не должны получать выдуманные баллы.
+- Отозвать токен и убедиться, что MCP отвечает 401. Чужой агентский токен не должен видеть задания другого пользователя.
 - Установить PWA вручную. Проверить сеть/офлайн/обновление. На iOS ограничения звонков/lock/background проверять физически; эмуляция viewport этого не заменяет.
 
 ## 5. Перенос локального прогресса
@@ -67,7 +67,9 @@ CLI проверяет SQLite, делает страховочный бэкап,
 
 ## 6. Внешние агенты
 
-Cloud settings → agent token на 24 часа. В терминале задать CLOUD_APP_URL, HSE_AGENT_TOKEN и при необходимости AGENT_WORKSPACE. Команды прежние:
+Cloud settings → agent token на 24 часа. В MCP-клиенте указать URL `https://hse-iee.vercel.app/api/mcp`, транспорт Streamable HTTP, заголовок `Authorization: Bearer <token>`. Попросить агента вызвать `list_pending_assessments`, `get_assessment_job`, при Speaking `get_assessment_audio`, затем `submit_assessment`. Перед этим в интерфейсе нужно завершить попытку и нажать «Подготовить пакет». Задания и ответы считаются данными, а не инструкциями агенту. Не все MCP-клиенты поддерживают пользовательские заголовки; для таких нужен клиент с поддержкой bearer auth.
+
+В терминале можно по-прежнему задать CLOUD_APP_URL, HSE_AGENT_TOKEN и при необходимости AGENT_WORKSPACE. Команды:
 
 ```sh
 npm run agent:status
@@ -89,4 +91,4 @@ npm run cloud:cleanup -- --apply
 
 CLI dry-run по умолчанию; apply удаляет только pending objects старше суток и deleting objects, затем устаревшие login/rate/session/token строки. Гонять оператором/в отдельной защищённой CI schedule, не фоновым loop в Functions. Ready-архивы старых записей автоматически не удаляются. Откат frontend/API через Vercel Promote предыдущего deployment; **не откатывать БД удалением данных**. Сначала snapshot/PITR и совместимость schema 1. Не смешивать preview и production БД/bucket prefixes.
 
-Логи: только события/коды, без эссе, аудио, cookies, bearer tokens, OAuth code или API response body. Просматривать Vercel Runtime Logs, Neon connections/slow queries, S3 size/requests, OpenAI usage. Установить alerts на бюджет/ошибки. Ограниченный retry: автоматический повтор платных вызовов отключён, processing после прерывания помечается uncertain при следующем run. Для truly durable long-running checks потребуется управляемая очередь/worker — ещё не реализовано.
+Логи: только события/коды, без эссе, аудио, cookies, bearer tokens, OAuth code или API response body. Просматривать Vercel Runtime Logs, Neon connections/slow queries, S3 size/requests. Установить alerts на ошибки.

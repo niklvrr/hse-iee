@@ -6,13 +6,13 @@ import {Database} from './db.js';
 import {CloudStore} from './store.js';
 import {CloudError,hash} from './utils.js';
 import {S3Objects,type Objects} from './storage.js';
-import {AIJobs,OpenAIAPIProvider,type AIProvider} from './ai.js';
 import type {CloudConfig} from './config.js';
 import {Id} from '../../packages/shared/schema.js';
 import {lessons,plan,contentStatus} from '../../packages/shared/content.js';
 import {mountMigration} from './migration.js';
+import {mountMcp} from './mcp.js';
 
-export function createCloudApp(config:CloudConfig,db=new Database(config.DATABASE_URL),objects:Objects=new S3Objects(config),provider?:AIProvider,auth=new Auth(db,config)){
+export function createCloudApp(config:CloudConfig,db=new Database(config.DATABASE_URL),objects:Objects=new S3Objects(config),auth=new Auth(db,config)){
   const app=express();app.disable('x-powered-by');
   app.use((_r,s,next)=>{
     s.set({'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer','X-Frame-Options':'DENY','Permissions-Policy':'microphone=(self), camera=()','Cross-Origin-Opener-Policy':'same-origin-allow-popups'});next();
@@ -27,6 +27,7 @@ export function createCloudApp(config:CloudConfig,db=new Database(config.DATABAS
     try{const p=await auth.principal(r,s);if(p.bearer)throw new CloudError('Browser session required',403);const u=await db.one(sql`SELECT id,display_name,username FROM users WHERE id=${p.userId}`);s.json({mode:'cloud',authenticated:true,user:u,csrf:p.csrf,telegramConfigured:!!config.TELEGRAM_CLIENT_ID});}
     catch(e){if(e instanceof CloudError&&e.status===401)s.json({mode:'cloud',authenticated:false,telegramConfigured:!!(config.TELEGRAM_CLIENT_ID&&config.TELEGRAM_CLIENT_SECRET)});else throw e;}
   }));
+  mountMcp(app,auth,db,objects,config);
   app.use('/api',(r,s,next)=>{(async()=>{
     const p=await auth.principal(r,s);s.locals.principal=p;
     if(!p.bearer&&r.headers['x-account-id']&&r.headers['x-account-id']!==p.userId)throw new CloudError('Аккаунт изменился в другой вкладке. Перезагрузите страницу.',401,'account_changed');
@@ -71,9 +72,6 @@ export function createCloudApp(config:CloudConfig,db=new Database(config.DATABAS
   app.get('/api/materials',route(async(_r,s)=>s.json(await getStore(s).materials())));
   app.get('/api/materials/:id/file',route(async(r,s)=>{const a=await getStore(s).asset(z.uuid().parse(r.params.id));if(a.status!=='ready'||a.kind!=='material')throw new CloudError('Материал не найден',404);s.redirect(await objects.url(a.key));}));
   app.put('/api/materials/:id',route(async(r,s)=>{const store=getStore(s);await store.asset(z.uuid().parse(r.params.id));const b=z.object({favorite:z.boolean(),studied:z.boolean(),tags:z.string().max(200)}).parse(r.body);await db.rows(sql`INSERT INTO material_state VALUES(${store.user},${id(r)},${b.favorite},${b.studied},${b.tags}) ON CONFLICT(user_id,id) DO UPDATE SET favorite=excluded.favorite,studied=excluded.studied,tags=excluded.tags`);s.json({saved:true});}));
-  app.post('/api/ai/check',route(async(r,s)=>{const b=z.object({submissionId:Id,consent:z.literal(true),idempotencyKey:z.uuid()}).parse(r.body);const jobs=new AIJobs(getStore(s),provider??new OpenAIAPIProvider(config));s.status(202).json(await jobs.create(b.submissionId,b.idempotencyKey));}));
-  app.post('/api/ai/jobs/:id/run',route(async(r,s)=>s.json(await new AIJobs(getStore(s),provider??new OpenAIAPIProvider(config)).run(z.uuid().parse(r.params.id)))));
-  app.get('/api/ai/jobs/:id',route(async(r,s)=>{const row=await db.one(sql`SELECT id,status,error_code,usage,created_at FROM ai_jobs WHERE user_id=${p(s).userId} AND id=${z.uuid().parse(r.params.id)}`);if(!row)throw new CloudError('Проверка не найдена',404);s.json(row);}));
   app.get('/api/export',route(async(r,s)=>{
     const store=getStore(s),kind=String(r.query.kind??'all');
     if(kind==='writing'){const rows=await db.rows(sql`SELECT id,snapshot,answers FROM attempts WHERE user_id=${store.user} AND skill='writing' ORDER BY started_at`);s.attachment('writing.md').type('text/markdown').send(rows.map(a=>`# ${a.id}\n\n${a.snapshot.instructions}\n\n${a.answers.text??''}`).join('\n\n---\n\n'));return;}
