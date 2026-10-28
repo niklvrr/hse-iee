@@ -2,11 +2,11 @@ import OpenAI,{toFile} from 'openai';
 import {randomUUID} from 'node:crypto';
 import {sql} from 'drizzle-orm';
 import {z} from 'zod';
-import {AssessmentResult} from '../../packages/shared/schema';
-import {parseReview,reviewPrompt} from '../../packages/shared/review';
-import {CloudStore} from './store';
-import {CloudError} from './utils';
-import type {CloudConfig} from './config';
+import {AssessmentResult} from '../../packages/shared/schema.js';
+import {parseReview,reviewPrompt} from '../../packages/shared/review.js';
+import {CloudStore} from './store.js';
+import {CloudError} from './utils.js';
+import type {CloudConfig} from './config.js';
 
 export type EvaluationInput={job:any;audio?:{bytes:Buffer;mime:string}};
 export type EvaluationOutput={result:AssessmentResult;usage:unknown;transcript:string|null};

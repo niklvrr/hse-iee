@@ -2,14 +2,14 @@ import {randomUUID} from 'node:crypto';
 import {sql} from 'drizzle-orm';
 import type {PoolClient} from 'pg';
 import {z} from 'zod';
-import {Database} from './db';
-import {CloudError,digest,hash} from './utils';
-import {Settings,SaveAttempt,Exercise,Id,type Skill} from '../../packages/shared/schema';
-import {exercises,plan,lessons,contentStatus} from '../../packages/shared/content';
-import {currentDay,grade,nextReview,recommend} from '../../packages/exam-engine';
-import {parseReview,reviewPrompt} from '../../packages/shared/review';
-import type {CloudConfig} from './config';
-import type {Objects} from './storage';
+import {Database} from './db.js';
+import {CloudError,digest,hash} from './utils.js';
+import {Settings,SaveAttempt,Exercise,Id,type Skill} from '../../packages/shared/schema.js';
+import {exercises,plan,lessons,contentStatus} from '../../packages/shared/content.js';
+import {currentDay,grade,nextReview,recommend} from '../../packages/exam-engine/index.js';
+import {parseReview,reviewPrompt} from '../../packages/shared/review.js';
+import type {CloudConfig} from './config.js';
+import type {Objects} from './storage.js';
 
 export class CloudStore {
   constructor(public db:Database,public user:string,public objects:Objects,public config:CloudConfig){}

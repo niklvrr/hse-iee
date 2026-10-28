@@ -1,6 +1,6 @@
 import type {IncomingMessage,ServerResponse} from 'node:http';
-import {createCloudApp} from '../apps/cloud/app';
-import {loadConfig} from '../apps/cloud/config';
+import {createCloudApp} from '../apps/cloud/app.js';
+import {loadConfig} from '../apps/cloud/config.js';
 let app:ReturnType<typeof createCloudApp>['app']|undefined;
 export default function handler(req:IncomingMessage,res:ServerResponse){
   try{

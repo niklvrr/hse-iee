@@ -1,4 +1,4 @@
-import { skills } from '../packages/exam-engine';
+import { skills } from '../packages/exam-engine/index.js';
 export const focuses = [
   'Диагностика и знакомство с НЭ', 'Skimming и scanning', 'Доказательства и True / False / Not Given',
   'Writing Task 1: обзор и сравнения', 'Writing Task 2: позиция и аргументы', 'Грамматика и связность',
