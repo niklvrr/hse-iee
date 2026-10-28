@@ -1,0 +1,10 @@
+data/
+matirials/
+materials/
+test-results/
+.env*
+!.env.example
+tests/
+docs/
+agents/
+scripts/

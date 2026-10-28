@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "revision": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "answers": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "maxLength": 50000
+      }
+    },
+    "transcript": {
+      "default": "",
+      "type": "string",
+      "maxLength": 50000
+    },
+    "transcriptSource": {
+      "default": "none",
+      "type": "string",
+      "enum": [
+        "manual",
+        "agent",
+        "browser",
+        "none"
+      ]
+    }
+  },
+  "required": [
+    "revision",
+    "answers",
+    "transcript",
+    "transcriptSource"
+  ],
+  "additionalProperties": false
+}

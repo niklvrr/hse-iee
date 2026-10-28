@@ -1,0 +1,177 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,99}$"
+    },
+    "version": {
+      "type": "number",
+      "const": 1
+    },
+    "skill": {
+      "type": "string",
+      "enum": [
+        "reading",
+        "writing",
+        "listening",
+        "speaking"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 3
+    },
+    "sourceId": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,99}$"
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": [
+        "B1",
+        "B1–B2",
+        "B2"
+      ]
+    },
+    "minutes": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "kind": {
+      "type": "string",
+      "const": "practice"
+    },
+    "instructions": {
+      "type": "string",
+      "minLength": 10
+    },
+    "passage": {
+      "type": "string"
+    },
+    "questions": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,99}$"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "tfng",
+              "choice",
+              "completion",
+              "matching"
+            ]
+          },
+          "prompt": {
+            "type": "string",
+            "minLength": 5
+          },
+          "options": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "answers": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "explanation": {
+            "type": "string",
+            "minLength": 20
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 5
+          },
+          "category": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxWords": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "maximum": 9007199254740991
+          }
+        },
+        "required": [
+          "id",
+          "type",
+          "prompt",
+          "answers",
+          "explanation",
+          "evidence",
+          "category"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "chart": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "earlier": {
+            "type": "number"
+          },
+          "later": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "name",
+          "earlier",
+          "later"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "chartLabel": {
+      "type": "string"
+    },
+    "modelAnswer": {
+      "type": "string"
+    },
+    "audioPath": {
+      "type": "string"
+    },
+    "transcript": {
+      "type": "string"
+    },
+    "preparationSeconds": {
+      "default": 0,
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    }
+  },
+  "required": [
+    "id",
+    "version",
+    "skill",
+    "title",
+    "sourceId",
+    "difficulty",
+    "minutes",
+    "kind",
+    "instructions",
+    "questions",
+    "preparationSeconds"
+  ],
+  "additionalProperties": false
+}

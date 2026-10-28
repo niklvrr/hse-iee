@@ -1,0 +1,2 @@
+import tseslint from 'typescript-eslint';
+export default tseslint.config({ignores:['node_modules/**','dist/**','data/**','test-results/**','public/**']},...tseslint.configs.recommended,{rules:{'@typescript-eslint/no-explicit-any':'off','@typescript-eslint/no-unused-vars':'off','@typescript-eslint/no-non-null-assertion':'off','no-empty':'off','prefer-const':'off','@typescript-eslint/no-unused-expressions':'off'}});
