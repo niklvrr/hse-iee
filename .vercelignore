@@ -11,3 +11,4 @@ agents/
 scripts/*
 !scripts/generate-icons.ts
 !scripts/build-cloud.ts
+!scripts/cloud-migrate.ts

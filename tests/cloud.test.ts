@@ -9,7 +9,6 @@ import {Auth,verifyTelegram} from '../apps/cloud/auth';
 import {createCloudApp} from '../apps/cloud/app';
 import {loadConfig} from '../apps/cloud/config';
 import {CloudStore} from '../apps/cloud/store';
-import {AIJobs,OpenAIAPIProvider,type AIProvider} from '../apps/cloud/ai';
 import {digest,hash} from '../apps/cloud/utils';
 import type {Objects} from '../apps/cloud/storage';
 import type {AssessmentResult} from '../packages/shared/schema';
@@ -43,18 +42,16 @@ describe('Telegram JWT validation (local trusted JWKS, not live Telegram)',()=>{
   it('rejects non-HTTPS public application origins',()=>{expect(()=>loadConfig({APP_URL:'http://public.example',DATABASE_URL:'unused',AUTH_SECRET:'x'.repeat(32)} as any)).toThrow(/HTTPS/);});
 });
 
-describe.skipIf(!process.env.DATABASE_TEST_URL)('Cloud with REAL PostgreSQL, mock S3/AI/Telegram',()=>{
+describe.skipIf(!process.env.DATABASE_TEST_URL)('Cloud with REAL PostgreSQL, mock S3/Telegram',()=>{
   let db:Database,admin:Database,server:Server,base:string,auth:Auth,objects:MemoryObjects;
   const schema='hse_test_'+randomUUID().replaceAll('-','');
-  const config=loadConfig({APP_URL:'http://127.0.0.1:4331',DATABASE_URL:process.env.DATABASE_TEST_URL??'unused',AUTH_SECRET:'integration-test-secret-'.repeat(3),TELEGRAM_CLIENT_ID:'client',TELEGRAM_CLIENT_SECRET:'secret',OPENAI_API_KEY:'mock-key-not-real',OPENAI_MODEL:'test-model',AI_DAILY_LIMIT:'20',AI_MONTHLY_BUDGET_CENTS:'10000'} as any);
-  let providerCalls=0;
-  const provider:AIProvider={evaluateWriting:async({job})=>{providerCalls++;return {result:assessment(job),usage:{input_tokens:50,output_tokens:60},transcript:null};},evaluateSpeaking:async({job})=>{providerCalls++;return {result:assessment(job),usage:null,transcript:'Synthetic transcription'};}};
+  const config=loadConfig({APP_URL:'http://127.0.0.1:4331',DATABASE_URL:process.env.DATABASE_TEST_URL??'unused',AUTH_SECRET:'integration-test-secret-'.repeat(3),TELEGRAM_CLIENT_ID:'client',TELEGRAM_CLIENT_SECRET:'secret'} as any);
   beforeAll(async()=>{
     admin=new Database(process.env.DATABASE_TEST_URL!);await admin.rows(sql`CREATE SCHEMA ${sql.identifier(schema)}`);
     const url=new URL(process.env.DATABASE_TEST_URL!);url.searchParams.set('options',`-c search_path=${schema}`);db=new Database(url.toString());
     const client=await db.pool.connect();try{await client.query(fs.readFileSync(new URL('../apps/cloud/migrations/001.sql',import.meta.url),'utf8'));}finally{client.release();}
     objects=new MemoryObjects();auth=new Auth(db,config,async(_token,_client,nonce)=>({sub:'oidc-flow-test',nonce,name:'OIDC fixture',id:12345}),async()=>new Response(JSON.stringify({id_token:'mock-token'}),{status:200}) as any);
-    const {app}=createCloudApp(config,db,objects,provider,auth);server=app.listen(0,'127.0.0.1');await new Promise<void>(r=>server.once('listening',r));base=`http://127.0.0.1:${(server.address() as any).port}`;config.APP_URL=base;
+    const {app}=createCloudApp(config,db,objects,auth);server=app.listen(0,'127.0.0.1');await new Promise<void>(r=>server.once('listening',r));base=`http://127.0.0.1:${(server.address() as any).port}`;config.APP_URL=base;
   });
   afterAll(async()=>{if(server)await new Promise<void>(r=>server.close(()=>r()));if(db)await db.close();if(admin){await admin.rows(sql`DROP SCHEMA ${sql.identifier(schema)} CASCADE`);await admin.close();}});
   async function user(){
@@ -82,26 +79,9 @@ describe.skipIf(!process.env.DATABASE_TEST_URL)('Cloud with REAL PostgreSQL, moc
     await expect(u.store.save(a.id,{revision:0,answers:{text:'Device B, do not lose this text'}},randomUUID())).rejects.toThrow(/Конфликт/);
     expect((await u.store.attempt(a.id)).answers.text).toBe('Device A');const history=await db.rows(sql`SELECT body FROM answer_history WHERE user_id=${u.id} AND conflict=true`);expect(history[0].body.answers.text).toContain('Device B');
   });
-  it('deduplicates AI clicks and concurrent execution; saves usage and versioned assessment',async()=>{
-    const u=await user(),id=await writing(u),jobs=new AIJobs(u.store,provider),key=randomUUID(),before=providerCalls;
-    const j=await jobs.create(id,key);expect((await jobs.create(id,key)).id).toBe(j.id);
-    await Promise.all([jobs.run(j.id),jobs.run(j.id)]);expect(providerCalls-before).toBe(1);
-    expect((await u.store.view(await u.store.attempt(id))).assessments).toHaveLength(1);const row=await db.one(sql`SELECT status,usage FROM ai_jobs WHERE user_id=${u.id} AND id=${j.id}`);expect(row.status).toBe('completed');expect(row.usage.tokens.input_tokens).toBe(50);
-  });
   it('preserves canonical context hashes through PostgreSQL JSONB key reordering',async()=>{
     const u=await user(),id=await writing(u),job=await u.store.queue(id),persisted=(await u.store.job(job.jobId)).body;
     expect(digest(persisted.context)).toBe(job.contextHash);
-  });
-  it('keeps the answer after provider or invalid-JSON failure and never automatically retries payment',async()=>{
-    const u=await user(),id=await writing(u);let calls=0;const failing:AIProvider={evaluateWriting:async()=>{calls++;throw new Error('Network timeout after possible payment');},evaluateSpeaking:async()=>{throw new Error();}};
-    const jobs=new AIJobs(u.store,failing),j=await jobs.create(id,randomUUID());await expect(jobs.run(j.id)).rejects.toThrow(/мог быть оплачен/);expect((await jobs.run(j.id)).status).toBe('uncertain');expect(calls).toBe(1);expect((await u.store.attempt(id)).answers.text).toContain('real stored');
-  });
-  it('limits AI budget with persisted reservations',async()=>{
-    const u=await user(),id=await writing(u),limited=new CloudStore(db,u.id,objects,{...config,AI_MONTHLY_BUDGET_CENTS:0});await expect(new AIJobs(limited,provider).create(id,randomUUID())).rejects.toThrow(/бюджет/);
-  });
-  it('lets a user disable future built-in AI requests without losing drafts',async()=>{
-    const u=await user(),id=await writing(u);await u.store.setSettings({...await u.store.settings(),aiEnabled:false});
-    await expect(new AIJobs(u.store,provider).create(id,randomUUID())).rejects.toThrow(/отключена/);expect((await u.store.attempt(id)).status).toBe('submitted');
   });
   it('uploads privately, validates checksum, blocks other users and allows deletion',async()=>{
     const u=await user(),other=await user(),a=await u.store.create('speaking-work',false,randomUUID()),bytes=Buffer.concat([Buffer.from([0x1a,0x45,0xdf,0xa3]),Buffer.from('fixture')]);
@@ -145,9 +125,18 @@ describe.skipIf(!process.env.DATABASE_TEST_URL)('Cloud with REAL PostgreSQL, moc
       expect(local.attempt(a.id).status).toBe('submitted');expect(local.integrity().ok).toBe(true);
     }finally{local.close();fs.rmSync(dir,{recursive:true,force:true});}
   });
-  it('text-only OpenAI provider rejects fabricated acoustic assessment',async()=>{
-    const u=await user(),id=await writing(u),job=await u.store.queue(id),r=assessment(job);r.audioAnalyzed=true;
-    const fake={responses:{create:async()=>({status:'completed',output_text:JSON.stringify(r),usage:null})}};
-    const p=new OpenAIAPIProvider(config,fake as any);await expect(p.evaluateWriting({job})).rejects.toThrow();
+  it('serves owner-scoped MCP tools and accepts a validated Writing assessment',async()=>{
+    const u=await user(),other=await user(),id=await writing(u),job=await u.store.queue(id);
+    const own=await auth.token(await auth.principal({headers:{cookie:`hse-session=${u.token}`}} as any),'agent','MCP test');
+    const alien=await auth.token(await auth.principal({headers:{cookie:`hse-session=${other.token}`}} as any),'agent','Other agent');
+    const rpc=(token:string,method:string,params?:unknown)=>fetch(base+'/api/mcp',{method:'POST',headers:{Authorization:`Bearer ${token}`,'Content-Type':'application/json',Accept:'application/json, text/event-stream'},body:JSON.stringify({jsonrpc:'2.0',id:randomUUID(),method,params})});
+    expect((await fetch(base+'/api/mcp',{method:'POST',headers:{'Content-Type':'application/json'},body:'{}'})).status).toBe(401);
+    const init=await rpc(own.token,'initialize',{protocolVersion:'2025-03-26',capabilities:{},clientInfo:{name:'integration-test',version:'1.0'}});expect(init.status).toBe(200);
+    const listed=await rpc(own.token,'tools/call',{name:'list_pending_assessments',arguments:{}}).then(r=>r.json());expect(JSON.stringify(listed)).toContain(job.jobId);
+    const blocked=await rpc(alien.token,'tools/call',{name:'get_assessment_job',arguments:{jobId:job.jobId}}).then(r=>r.json());expect(JSON.stringify(blocked)).not.toContain(job.contextHash);
+    const read=await rpc(own.token,'tools/call',{name:'get_assessment_job',arguments:{jobId:job.jobId}}).then(r=>r.json());expect(JSON.stringify(read)).toContain(job.contextHash);
+    const bad=assessment(job);bad.contextHash='0'.repeat(64);const rejected=await rpc(own.token,'tools/call',{name:'submit_assessment',arguments:{report:bad}}).then(r=>r.json());expect(JSON.stringify(rejected)).toMatch(/error|Error|isError/);
+    const submitted=await rpc(own.token,'tools/call',{name:'submit_assessment',arguments:{report:assessment(job)}}).then(r=>r.json());expect(JSON.stringify(submitted)).toContain('version');
+    expect((await u.store.view(await u.store.attempt(id))).assessments).toHaveLength(1);
   });
 });

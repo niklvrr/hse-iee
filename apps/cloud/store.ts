@@ -83,7 +83,7 @@ export class CloudStore {
       reviews:reviews.map(({snapshot,...r})=>{const q=snapshot.questions.find((q:any)=>q.id===r.question_id);return {...r,title:snapshot.title,passage:snapshot.passage,question:{id:q.id,prompt:q.prompt,options:q.options}};}),
       recommendations:recommend(exercises,attempts.filter(a=>a.status!=='active').map(a=>({skill:a.skill as Skill,percent:a.result?.percent??null}))),
       backups:[],storagePath:'Cloud PostgreSQL + private S3',mode:'cloud',
-      capabilities:{ai:!!(this.config.OPENAI_API_KEY&&this.config.OPENAI_MODEL&&settings.aiEnabled),chatgptPlan:false,transcription:!!this.config.OPENAI_API_KEY,fullExams:false},
+      capabilities:{ai:false,mcpReview:true,chatgptPlan:false,transcription:false,fullExams:false},
       pagination:{attemptLimit:200,reviewLimit:200,description:'Dashboard uses the most recent 200 attempts; complete data through export.'},
     };
   }

@@ -1,11 +1,11 @@
 import {test,expect} from '@playwright/test';
-test('cloud login gate, Writing, paid-check consent and structured mock assessment',async({page})=>{
+test('cloud login gate, Writing and pending MCP assessment job',async({page})=>{
   await page.goto('/');await expect(page.getByRole('link',{name:'Войти через Telegram'})).toHaveAttribute('href','/api/auth/login');
   await page.goto('/__test/login');await page.goto('/skills/writing');await page.getByRole('button',{name:'Начать практику'}).last().click();
   await page.getByLabel('Ваш письменный ответ').fill('Cloud writing test. AI can support learning, but students should explain their own ideas.');await expect(page.getByText('Синхронизировано с облаком',{exact:true})).toBeVisible({timeout:10000});
   await page.reload();await expect(page.getByLabel('Ваш письменный ответ')).toHaveValue(/Cloud writing test/);await page.getByRole('button',{name:'Завершить попытку'}).click();
-  page.once('dialog',d=>d.accept());await page.getByRole('button',{name:'Проверить с ИИ',exact:true}).click();await expect(page.getByRole('heading',{name:'Версия 1 · 6 / 10'})).toBeVisible();
-  await expect(page.getByText('mock-provider',{exact:false}).first()).toBeVisible();
+  await page.getByRole('button',{name:/Подготовить для проверки/}).click();await expect(page.getByText(/Задание создано/)).toBeVisible();
+  await page.goto('/checks');await expect(page.getByText('В очереди')).toBeVisible();
 });
 test('offline Writing outbox, reconnect sync and account cache isolation',async({page,context})=>{
   await page.goto('/__test/login');await page.goto('/skills/writing');await page.getByRole('button',{name:'Начать практику'}).first().click();await expect(page.getByLabel('Ваш письменный ответ')).toBeVisible();const url=page.url();
