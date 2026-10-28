@@ -30,7 +30,7 @@
 1. Использовать GitHub repository только для этого каталога. Перед push проверить staged files, исключить data/, matirials/, materials/, .env.
 2. Import Project → Vite, root проекта — этот каталог, build `npm run build`, output `dist/web`, Node.js 24. `vercel.json` включает API rewrite, SPA fallback, security headers, maxDuration=240, исключение личных файлов. `.vercelignore` дополнительно исключает пользовательские PDF/БД/тестовые harness.
 3. Внести переменные `.env.example` отдельно в Production и Preview. APP_URL — точный HTTPS origin, не path. AUTH_SECRET минимум 32 случайных символа (`openssl rand -base64 48` локально). Для AWS integration использовать `S3_BUCKET_NAME`, `AWS_REGION`, `AWS_ROLE_ARN`; OIDC выдаёт временные credentials. Ни один секрет не должен иметь префикс VITE_. Не добавлять CLI migration/agent tokens в публичные client env.
-4. Применить миграцию **один раз оператором до переключения трафика**:
+4. Production-сборка запускает идемпотентную миграцию под advisory lock до публикации новой версии. Для ручного повторного запуска:
 
 ```sh
 npm ci
@@ -38,7 +38,7 @@ npm ci
 npm run db:migrate
 ```
 
-Миграция под advisory lock, повторный запуск не применяет schema 1 повторно. Functions никогда не запускают DDL.
+Повторный запуск не применяет schema 1 ещё раз. Functions никогда не запускают DDL. Если миграция не может подключиться к Neon, сборка завершится ошибкой и предыдущая версия останется на домене.
 5. Git Integration: назначить production branch, остальные — Preview. В GitHub branch protection требовать verify **и full-content-release-gate**. Последний пока красный: без 30 экзаменов это не приёмка продукта. Для ограниченного staging можно публиковать с честным PARTIALLY COMPLETE; не обозначать staging как готовый production-релиз.
 6. В Vercel включить Deployment Checks / branch protection, чтобы публичный production alias не обновлялся до прохождения required checks. Сам факт наличия workflow не настраивает ваш GitHub/Vercel аккаунт автоматически.
 
