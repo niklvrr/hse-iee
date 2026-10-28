@@ -1,0 +1,71 @@
+apps/cloud/storage.ts
+  s_64411b05878064::t_9bbe63d408544c 5-6
+  s_64411b05878064::t_c740b6756e719d 4,16,18-20,22
+  s_64411b05878064::t_0ab46f9270db43 17
+apps/cloud/mcp.ts
+  s_64411b05878064::t_2f286af0c13f96 1-68
+tests/cloud.test.ts
+  s_64411b05878064::t_4ce620b9d2cf18 48,54
+  s_64411b05878064::t_673d60245adda4 139
+  s_64411b05878064::t_8e0ec4063054de 45,128-138,140
+packages/shared/content.ts
+  s_64411b05878064::t_9bbe63d408544c 2-3,5
+tests/cloud-e2e/cloud.spec.ts
+  s_64411b05878064::t_cdde9e40f06f53 2,7-8
+apps/web/main.tsx
+  s_64411b05878064::t_d11d9999f79113 8
+  s_64411b05878064::t_81ae9db2521394 37,86,219-220
+apps/cloud/config.ts
+  s_64411b05878064::t_c740b6756e719d 5,11-15
+packages/exam-engine/index.ts
+  s_64411b05878064::t_9bbe63d408544c 1
+.env.example
+  s_64411b05878064::t_c740b6756e719d 7-9
+tests/helpers/cloud-server.ts
+  s_64411b05878064::t_9bf3ce68e8d3ce 23-24
+docs/deployment-vercel.md
+  s_64411b05878064::t_c3836097be688a 3,7,14,30,32,52-53,70-72,94
+apps/cloud/auth.ts
+  s_64411b05878064::t_9bbe63d408544c 5-7
+CLOUD_IMPLEMENTATION_STATUS.md
+  s_64411b05878064::t_a16646946c68d6 14,16,28,30,37-38,42,72,81
+  s_64411b05878064::t_0e873f98b6cb44 61,63,70
+apps/cloud/store.ts
+  s_64411b05878064::t_9bbe63d408544c 5-12
+  s_64411b05878064::t_d11d9999f79113 86
+api/index.ts
+  s_64411b05878064::t_9bbe63d408544c 2-3
+apps/cloud/app.ts
+  s_64411b05878064::t_9bbe63d408544c 4-12
+  s_64411b05878064::t_eb527dc561bf09 15
+  s_64411b05878064::t_592212d6906aab 13,30
+package.json
+  s_64411b05878064::t_61db66f06d53d4 35
+  s_64411b05878064::t_b8835715c6d968 36
+apps/cloud/migration.ts
+  s_64411b05878064::t_9bbe63d408544c 5-7
+apps/web/cloud-ui.tsx
+  s_64411b05878064::t_0d8c0dad808ab7 16,28,48-49
+packages/shared/review.ts
+  s_64411b05878064::t_9bbe63d408544c 1
+content/study.ts
+  s_64411b05878064::t_9bbe63d408544c 1
+package-lock.json
+  s_64411b05878064::t_196ecff177e756 14-15,1269-1280,1421-1491,2569-2590,2703-2741,2995-3011,3673-3693,3747-3765,3786-3801,4038-4046,4141-4149,4230-4235,4458-4466,4715-4723,5079-5087,5858-5866
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7fedc014290fbfa5438d299cbf488b7000c63c0f",
+  "prompts": {},
+  "sessions": {
+    "s_64411b05878064": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a183f5-8e6b-7b32-96b5-267f6e02f851",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}
