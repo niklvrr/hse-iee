@@ -1,0 +1,21 @@
+CLOUD_IMPLEMENTATION_STATUS.md
+  s_64411b05878064::t_3e63255c877f97 25,27,30
+docs/deployment-vercel.md
+  s_64411b05878064::t_3e63255c877f97 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6612c369a0c8ecde6b71646cd54dbd229a26974e",
+  "prompts": {},
+  "sessions": {
+    "s_64411b05878064": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a183f5-8e6b-7b32-96b5-267f6e02f851",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}
