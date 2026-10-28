@@ -22,12 +22,12 @@
 
 ## Неподключённые внешние интеграции
 
-- **Neon**: адаптер тестируется с локальным реальным PostgreSQL; живое Neon-подключение не подтверждено.
+- **Neon**: production-сборка применила schema 1, `/api/health` ответил 200. Вход и сохранение реального студенческого ответа ещё не проверены.
 - **S3**: код AWS SDK/политики реализованы; реальные AWS CORS/IAM/checksums/deletion не проверены. В тестах storage mock.
-- **Telegram**: JWT/OIDC lifecycle проверяется локальным JWKS/mock token endpoint. Живой BotFather/callback не проверен, client credentials отсутствуют.
+- **Telegram**: JWT/OIDC lifecycle проверяется локальным JWKS/mock token endpoint. Production сообщает `telegramConfigured:false`: Client ID/Secret ещё не заданы, живой callback не проверен.
 - **MCP-клиент студента**: живое подключение внешнего агента и качество его оценок пока не проверены. Клиенту нужен Streamable HTTP с bearer header и способность прочитать аудио для акустической оценки.
 - **ChatGPT plan**: две указанные Help-ссылки вернули 403; доступный публичный onboarding/scopes для этого независимого приложения не подтверждён. Нет фиктивных OAuth endpoints/кнопок и нет extraction cookies.
-- **Vercel/GitHub**: приложение опубликовано на `https://hse-iee.vercel.app`; работоспособность БД и Telegram в production ещё не подтверждена.
+- **Vercel/GitHub**: MCP-код опубликован на `https://hse-iee.vercel.app`; health 200, GET MCP 405, POST MCP без токена 401. Подключение реального внешнего агента ожидает Telegram-настройку.
 
 ## Оставшиеся обязательные требования
 
