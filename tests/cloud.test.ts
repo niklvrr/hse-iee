@@ -113,6 +113,17 @@ describe.skipIf(!process.env.DATABASE_TEST_URL)('Cloud with REAL PostgreSQL, moc
     const success=await fetch(base+`/api/auth/callback?code=fixture&state=${state}`,{headers:{Cookie:cookie},redirect:'manual'});expect(success.status).toBe(302);expect(success.headers.get('set-cookie')).toContain('HttpOnly');
     expect((await fetch(base+`/api/auth/callback?code=fixture&state=${state}`,{headers:{Cookie:cookie},redirect:'manual'})).status).toBe(401);
   });
+  it('reports a Telegram OAuth error returned with HTTP 200 without accepting the login',async()=>{
+    const original=auth.request;
+    auth.request=async()=>new Response(JSON.stringify({error:'invalid_client'}),{status:200}) as any;
+    try{
+      const start=await fetch(base+'/api/auth/login',{redirect:'manual'}),location=new URL(start.headers.get('location')!);
+      const cookie=start.headers.get('set-cookie')!.split(';')[0],state=location.searchParams.get('state');
+      const response=await fetch(base+`/api/auth/callback?code=fixture&state=${state}`,{headers:{Cookie:cookie},redirect:'manual'});
+      expect(response.status).toBe(401);
+      expect(await response.json()).toMatchObject({code:'telegram_token_exchange_failed'});
+    }finally{auth.request=original;}
+  });
   it('migrates a real SQLite attempt, history, agent job and assessment without deleting the source',async()=>{
     const {Store}=await import('../apps/server/store');const os=await import('node:os');const path=await import('node:path');
     const dir=fs.mkdtempSync(path.join(os.tmpdir(),'hse-cloud-migration-test-')),local=new Store(dir);

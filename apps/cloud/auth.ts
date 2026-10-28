@@ -39,8 +39,13 @@ export class Auth {
     if(!flow)throw new CloudError('Вход истёк или уже использован. Начните заново.',401);
     this.cookie(res,this.loginName(),'',0);
     const response=await this.request(issuer+'/token',{method:'POST',headers:{Authorization:'Basic '+Buffer.from(`${this.config.TELEGRAM_CLIENT_ID}:${this.config.TELEGRAM_CLIENT_SECRET}`).toString('base64'),'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({grant_type:'authorization_code',code,redirect_uri:this.config.APP_URL+'/api/auth/callback',client_id:this.config.TELEGRAM_CLIENT_ID!,code_verifier:flow.verifier}),signal:AbortSignal.timeout(15000)});
-    if(!response.ok)throw new CloudError('Telegram не подтвердил вход',401);
-    const tokens=await response.json() as any;if(typeof tokens.id_token!=='string')throw new CloudError('Telegram не вернул ID token',401);
+    const tokens=await response.json() as Record<string,unknown>;
+    if(!response.ok||typeof tokens.id_token!=='string'){
+      const error=typeof tokens.error==='string'&&/^[a-z_]{1,64}$/.test(tokens.error)?tokens.error:null;
+      console.error(JSON.stringify({event:'telegram_token_exchange_failed',httpStatus:response.status,oauthError:error,hasIdToken:typeof tokens.id_token==='string'}));
+      const message=error==='invalid_client'?'Telegram отклонил Client ID или Client Secret. Проверьте значения из Login Widget в BotFather.':error==='invalid_grant'?'Telegram отклонил код входа. Начните вход заново; если ошибка повторится, проверьте callback URL в BotFather.':`Telegram не завершил вход${error?` (${error})`:''}. Начните вход заново.`;
+      throw new CloudError(message,401,'telegram_token_exchange_failed');
+    }
     const p=await this.verify(tokens.id_token,this.config.TELEGRAM_CLIENT_ID!,flow.nonce);
     const user=await this.db.tx(async c=>{
       const user=await this.db.one(sql`INSERT INTO users(id,telegram_sub,telegram_id,username,display_name,avatar_url) VALUES(${randomUUID()},${p.sub!},${p.id==null?null:String(p.id)},${typeof p.preferred_username==='string'?p.preferred_username.slice(0,100):null},${typeof p.name==='string'?p.name.slice(0,100):'Студент'},${typeof p.picture==='string'&&p.picture.startsWith('https://')?p.picture:null}) ON CONFLICT(telegram_sub) DO UPDATE SET last_login=now(),display_name=excluded.display_name,username=excluded.username,avatar_url=excluded.avatar_url RETURNING *`,c);
