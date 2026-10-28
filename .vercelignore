@@ -7,4 +7,7 @@ test-results/
 tests/
 docs/
 agents/
-scripts/
+# Build scripts must remain available during Vercel's build.
+scripts/*
+!scripts/generate-icons.ts
+!scripts/build-cloud.ts
