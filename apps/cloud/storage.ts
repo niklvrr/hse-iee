@@ -1,8 +1,8 @@
 import {S3Client,HeadObjectCommand,GetObjectCommand,DeleteObjectCommand,PutObjectCommand} from '@aws-sdk/client-s3';
 import {createPresignedPost} from '@aws-sdk/s3-presigned-post';
 import {getSignedUrl} from '@aws-sdk/s3-request-presigner';
-import type {CloudConfig} from './config';
-import {CloudError,hash} from './utils';
+import type {CloudConfig} from './config.js';
+import {CloudError,hash} from './utils.js';
 export interface Objects {
   upload(key:string,mime:string,bytes:number,checksum:string):Promise<unknown>;
   inspect(key:string):Promise<{bytes:number;mime:string;checksum:string|null}>;

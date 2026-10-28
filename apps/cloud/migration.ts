@@ -2,9 +2,9 @@ import {randomUUID} from 'node:crypto';
 import {sql} from 'drizzle-orm';
 import {z} from 'zod';
 import type {Express,Request,Response,NextFunction} from 'express';
-import {Exercise,SaveAttempt,AssessmentResult,Settings,Id} from '../../packages/shared/schema';
-import {CloudStore} from './store';
-import {CloudError,digest,hash} from './utils';
+import {Exercise,SaveAttempt,AssessmentResult,Settings,Id} from '../../packages/shared/schema.js';
+import {CloudStore} from './store.js';
+import {CloudError,digest,hash} from './utils.js';
 export function mountMigration(app:Express){
   const route=(f:(r:Request,s:Response)=>Promise<unknown>)=>(r:Request,s:Response,n:NextFunction)=>{f(r,s).catch(n);};
   const store=(s:Response)=>s.locals.store as CloudStore;

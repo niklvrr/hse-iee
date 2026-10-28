@@ -1,4 +1,4 @@
-import type { Exercise, Skill } from '../shared/schema';
+import type { Exercise, Skill } from '../shared/schema.js';
 export const skills: Skill[] = ['reading', 'writing', 'listening', 'speaking'];
 export const normalize = (s: string) => s.normalize('NFKC').trim().toLocaleLowerCase('en').replace(/\s+/g, ' ');
 export function grade(exercise: Exercise, answers: Record<string, string>) {

@@ -1,4 +1,4 @@
-import {AssessmentResult} from './schema';
+import {AssessmentResult} from './schema.js';
 import {z} from 'zod';
 export const rubricVersion='training-1.0';
 export function parseReview(input:unknown,job:any,hasAudio:boolean){

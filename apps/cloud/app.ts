@@ -1,16 +1,16 @@
 import express from 'express';
 import {sql} from 'drizzle-orm';
 import {z} from 'zod';
-import {Auth,type Principal} from './auth';
-import {Database} from './db';
-import {CloudStore} from './store';
-import {CloudError,hash} from './utils';
-import {S3Objects,type Objects} from './storage';
-import {AIJobs,OpenAIAPIProvider,type AIProvider} from './ai';
-import type {CloudConfig} from './config';
-import {Id} from '../../packages/shared/schema';
-import {lessons,plan,contentStatus} from '../../packages/shared/content';
-import {mountMigration} from './migration';
+import {Auth,type Principal} from './auth.js';
+import {Database} from './db.js';
+import {CloudStore} from './store.js';
+import {CloudError,hash} from './utils.js';
+import {S3Objects,type Objects} from './storage.js';
+import {AIJobs,OpenAIAPIProvider,type AIProvider} from './ai.js';
+import type {CloudConfig} from './config.js';
+import {Id} from '../../packages/shared/schema.js';
+import {lessons,plan,contentStatus} from '../../packages/shared/content.js';
+import {mountMigration} from './migration.js';
 
 export function createCloudApp(config:CloudConfig,db=new Database(config.DATABASE_URL),objects:Objects=new S3Objects(config),provider?:AIProvider,auth=new Auth(db,config)){
   const app=express();app.disable('x-powered-by');

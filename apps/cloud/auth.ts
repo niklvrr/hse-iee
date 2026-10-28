@@ -2,9 +2,9 @@ import {randomUUID} from 'node:crypto';
 import {createRemoteJWKSet,jwtVerify,type JWTVerifyGetKey,type JWTPayload} from 'jose';
 import {sql} from 'drizzle-orm';
 import type {Request,Response} from 'express';
-import type {CloudConfig} from './config';
-import {Database} from './db';
-import {CloudError,hash,random,secretHash} from './utils';
+import type {CloudConfig} from './config.js';
+import {Database} from './db.js';
+import {CloudError,hash,random,secretHash} from './utils.js';
 
 const issuer='https://oauth.telegram.org';
 const telegramKeys=createRemoteJWKSet(new URL(issuer+'/.well-known/jwks.json'));
