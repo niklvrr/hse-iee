@@ -1,0 +1,55 @@
+content/exam-drafts/listening/transcripts/exam-04-listening-2.txt
+  s_fe0fd92ea6db40::t_c1a299a051017f 1-20
+content/exam-drafts/listening/exam-04-listening-2.json
+  s_fe0fd92ea6db40::t_5f9e14856baabe 1-24,26-54,56-71,73-101,103-118,120-148,150-173
+  s_fe0fd92ea6db40::t_31e4565681f39b 25,55,72,102,119,149
+content/exam-drafts/README.md
+  s_fe0fd92ea6db40::t_783dd223715e6c 7,9,11
+IMPLEMENTATION_STATUS.md
+  s_fe0fd92ea6db40::t_49eb6df091d537 7-9,16,29-31,37,47,55-56
+  s_fe0fd92ea6db40::t_15bb2b6821c98a 15
+content/exam-drafts/listening/transcripts/exam-04-listening-1.txt
+  s_fe0fd92ea6db40::t_e230d8f1fb706f 1-59
+content/exam-drafts/reading/exam-04-reading-1.json
+  s_fe0fd92ea6db40::t_23414ff19622b2 1-178
+content/exam-drafts/listening/transcripts/exam-04-listening-3.txt
+  s_fe0fd92ea6db40::t_55b4412123a420 1-67
+apps/server/store.ts
+  s_fe0fd92ea6db40::t_698af745310363 180
+content/exam-drafts/listening/exam-04-listening-1.json
+  s_fe0fd92ea6db40::t_df3028c65faa39 1-37,39-54,56-84,86-101,103-135,137-165,167-173
+  s_fe0fd92ea6db40::t_31e4565681f39b 38,55,85,102,136,166
+packages/shared/content.ts
+  s_fe0fd92ea6db40::t_698af745310363 6
+content/exam-drafts/reading/exam-04-reading-3.json
+  s_fe0fd92ea6db40::t_0e4064c7c83cc4 1-174
+tests/e2e/voa-live.spec.ts
+  s_fe0fd92ea6db40::t_698af745310363 5
+tests/api.test.ts
+  s_fe0fd92ea6db40::t_698af745310363 14
+content/exam-drafts/listening/exam-04-listening-3.json
+  s_fe0fd92ea6db40::t_1280e8343622da 1-24,26-41,43-58,60-75,77-106,108-123,125-140,142-174,176-182
+  s_fe0fd92ea6db40::t_31e4565681f39b 25,42,59,76,107,124,141,175
+content/exam-drafts/reading/exam-04-reading-2.json
+  s_fe0fd92ea6db40::t_7650d1fe37dd36 1-174
+tests/e2e/app.spec.ts
+  s_fe0fd92ea6db40::t_698af745310363 53,55,58
+CLOUD_IMPLEMENTATION_STATUS.md
+  s_fe0fd92ea6db40::t_783dd223715e6c 3,37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "200cddd6385209f6389f28be96b01b4c5cbf68d1",
+  "prompts": {},
+  "sessions": {
+    "s_fe0fd92ea6db40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e7cb-3147-7e30-9a3f-1ccd2f4d1272",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}
