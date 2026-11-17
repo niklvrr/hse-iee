@@ -1,0 +1,178 @@
+{
+  "id": "reading-3",
+  "title": "Stopping an invader before it spreads",
+  "text": "A. A national park protects a landscape, but its boundary cannot stop every living thing from entering. An animal moved by human activity may establish a population in a place where it causes harm. Managers describe such an animal as invasive when its effects threaten park resources. Not every species from elsewhere has the same impact, so the label should follow evidence about harm rather than simply the fact that it is unfamiliar.\n\nB. Prevention is often the first and least costly response. Staff can learn how an invasive animal reaches a park and then try to interrupt that route. Visitors also have a role when they travel between places with equipment or pets. A small change before an introduction may avoid years of control work. Prevention does not imply that managers can predict or block every possible arrival.\n\nC. If prevention fails, the next stage is early detection. Teams monitor places where a species is likely to appear. When only a few individuals are present, a prepared response may remove them before a stable population forms. The speed of action matters, but so does correct identification. A false alarm can waste resources, while a delayed response may leave a much larger problem.\n\nD. A species that has become established may require long-term control. Complete removal can be difficult or impossible, so a realistic aim may be to limit damage. Managers must consider the animal's behaviour and the effects of any control method on other species and visitors. An apparently decisive action can still be poor management if it creates another serious problem.\n\nE. The choices are not equally expensive. The National Park Service describes prevention and early detection as more cost-effective than long-term control after a population is established. Yet a park cannot abandon an existing problem simply because earlier opportunities were missed. It may need to monitor results, change methods and explain the trade-offs to the public over many years.\n\nF. Managing invasive animals is therefore a sequence of decisions, not a single dramatic removal. Good records help staff see whether a population is growing and whether an intervention works. Cooperation beyond the park is also valuable, since animals do not recognise administrative boundaries. The strongest response begins with evidence, acts early where possible and adapts when the situation changes.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.nps.gov/subjects/invasive/managing-invasive-animals.htm",
+    "attribution": "Original project passage informed by the U.S. National Park Service's guide to invasive animal management. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "What makes an animal invasive in the passage?",
+      "options": [
+        "Evidence that it causes harm",
+        "Its unfamiliar appearance alone",
+        "Its small body size"
+      ],
+      "answers": [
+        "Evidence that it causes harm"
+      ],
+      "explanation": "Paragraph A ties the label to effects.",
+      "evidence": "label should follow evidence about harm",
+      "category": "detail"
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "tfng",
+      "prompt": "A park boundary prevents every animal from entering.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The opening explicitly rejects this.",
+      "evidence": "its boundary cannot stop every living thing from entering",
+      "category": "tfng"
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "What should staff study during prevention?",
+      "options": [
+        "How an animal reaches the park",
+        "The colour of every visitor's car",
+        "Only the weather forecast"
+      ],
+      "answers": [
+        "How an animal reaches the park"
+      ],
+      "explanation": "Interrupting routes requires understanding them.",
+      "evidence": "learn how an invasive animal reaches a park",
+      "category": "detail"
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "Why may visitors have a role in prevention?",
+      "options": [
+        "They move between places with equipment or pets",
+        "They can control all wildlife",
+        "They set park boundaries"
+      ],
+      "answers": [
+        "They move between places with equipment or pets"
+      ],
+      "explanation": "Visitor movement can carry organisms.",
+      "evidence": "travel between places with equipment or pets",
+      "category": "detail"
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "completion",
+      "prompt": "After prevention fails, the next stage is early ______. ONE WORD.",
+      "answers": [
+        "detection"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph C names the step.",
+      "evidence": "the next stage is early detection",
+      "category": "completion"
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "Why act while only a few individuals are present?",
+      "options": [
+        "To stop a stable population forming",
+        "To increase the invasive population",
+        "To avoid identifying the species"
+      ],
+      "answers": [
+        "To stop a stable population forming"
+      ],
+      "explanation": "Early action can remove them before establishment.",
+      "evidence": "before a stable population forms",
+      "category": "detail"
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "tfng",
+      "prompt": "A false identification cannot waste park resources.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage warns about false alarms.",
+      "evidence": "A false alarm can waste resources",
+      "category": "tfng"
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "What may be a realistic goal for an established population?",
+      "options": [
+        "Limit its damage",
+        "Guarantee instant removal",
+        "Ignore its effects"
+      ],
+      "answers": [
+        "Limit its damage"
+      ],
+      "explanation": "Paragraph D describes control when eradication is infeasible.",
+      "evidence": "a realistic aim may be to limit damage",
+      "category": "detail"
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "Which stages are generally more cost-effective?",
+      "options": [
+        "Prevention and early detection",
+        "Only long-term control",
+        "Only public speeches"
+      ],
+      "answers": [
+        "Prevention and early detection"
+      ],
+      "explanation": "The comparison appears in paragraph E.",
+      "evidence": "prevention and early detection as more cost-effective",
+      "category": "detail"
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "Why is cooperation beyond the park useful?",
+      "options": [
+        "Animals cross administrative boundaries",
+        "Parks have identical habitats",
+        "All interventions need a city permit"
+      ],
+      "answers": [
+        "Animals cross administrative boundaries"
+      ],
+      "explanation": "The conclusion discusses crossing boundaries.",
+      "evidence": "animals do not recognise administrative boundaries",
+      "category": "detail"
+    }
+  ]
+}

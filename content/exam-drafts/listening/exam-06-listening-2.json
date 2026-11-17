@@ -1,0 +1,181 @@
+{
+  "id": "listening-2",
+  "title": "What Are You Willing to Do?",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2020/01/30/75b363f6-d1c6-4092-99da-3203ae582a7e_hq.mp3?download=1",
+  "audioSha256": "fabd6cc39528d47311140ab8d54284b9a28a58643e58ba92846af21b81f78ed7",
+  "durationSeconds": 303.83,
+  "transcriptFile": "exam-06-listening-2.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/what-are-you-willing-to-do-to-improve-your-english-/5265475.html",
+    "attribution": "Alice Bryant, VOA Learning English. Audio and transcript: VOA Learning English; reused with credit under VOA's public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "What does 'willing' mean in the lesson?",
+      "options": [
+        "Ready, eager or prepared",
+        "Already finished",
+        "Unable to decide"
+      ],
+      "answers": [
+        "Ready, eager or prepared"
+      ],
+      "explanation": "The adjective is defined directly.",
+      "evidence": "ready, eager or prepared to do something",
+      "category": "detail"
+    },
+    {
+      "id": "l12",
+      "number": 12,
+      "type": "tfng",
+      "prompt": "Being willing to do something always means wanting to do it.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The speaker distinguishes willingness from desire.",
+      "evidence": "not the same as wanting to do it",
+      "category": "tfng"
+    },
+    {
+      "id": "l13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "Which structure is given for 'be willing to'?",
+      "options": [
+        "Be + willing + infinitive verb",
+        "Be + willing + past participle",
+        "Willing + noun only"
+      ],
+      "answers": [
+        "Be + willing + infinitive verb"
+      ],
+      "explanation": "The formula is stated explicitly.",
+      "evidence": "be + willing + infinitive verb",
+      "category": "detail"
+    },
+    {
+      "id": "l14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "What is the infinitive form of a verb in this explanation?",
+      "options": [
+        "To plus the simple form",
+        "Only the past tense",
+        "An adjective plus a noun"
+      ],
+      "answers": [
+        "To plus the simple form"
+      ],
+      "explanation": "The speaker explains the infinitive.",
+      "evidence": "“to” plus the simple form",
+      "category": "detail"
+    },
+    {
+      "id": "l15",
+      "number": 15,
+      "type": "completion",
+      "prompt": "The lesson uses 'are' as a present form of ______. ONE WORD.",
+      "answers": [
+        "be"
+      ],
+      "maxWords": 1,
+      "explanation": "The main verb is identified.",
+      "evidence": "“are” is the present form of “be",
+      "category": "completion"
+    },
+    {
+      "id": "l16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "What cost can willingness sometimes suggest?",
+      "options": [
+        "An investment or sacrifice",
+        "A guaranteed payment",
+        "No effort at all"
+      ],
+      "answers": [
+        "An investment or sacrifice"
+      ],
+      "explanation": "The lesson connects willingness with effort.",
+      "evidence": "an investment or sacrifice",
+      "category": "detail"
+    },
+    {
+      "id": "l17",
+      "number": 17,
+      "type": "tfng",
+      "prompt": "The phrase can be used in a negative form.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "The speaker explains negative willingness.",
+      "evidence": "can also take a negative form",
+      "category": "tfng"
+    },
+    {
+      "id": "l18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "Under what condition will the couple buy the car?",
+      "options": [
+        "If the owner makes repairs",
+        "If the owner moves house",
+        "If the car is painted blue"
+      ],
+      "answers": [
+        "If the owner makes repairs"
+      ],
+      "explanation": "The example gives a repair condition.",
+      "evidence": "if the owner makes some repairs",
+      "category": "detail"
+    },
+    {
+      "id": "l19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "What change is requested in the video example?",
+      "options": [
+        "Cut the ending",
+        "Add a new camera",
+        "Change the soundtrack"
+      ],
+      "answers": [
+        "Cut the ending"
+      ],
+      "explanation": "The coworker asks for a shorter video.",
+      "evidence": "Are you willing to cut the ending?",
+      "category": "detail"
+    },
+    {
+      "id": "l20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What does the coworker example emphasise?",
+      "options": [
+        "Cooperation despite inconvenience",
+        "Refusing to teach newcomers",
+        "Buying a new computer"
+      ],
+      "answers": [
+        "Cooperation despite inconvenience"
+      ],
+      "explanation": "The conclusion links acceptance with cooperation.",
+      "evidence": "valuing cooperation",
+      "category": "detail"
+    }
+  ]
+}
