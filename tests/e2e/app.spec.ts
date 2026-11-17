@@ -58,6 +58,39 @@ test('listening offers audio practice while full simulation reports content bloc
   await expect(page.getByText('Результаты не сохраняются в истории приложения',{exact:false})).toBeVisible();
   await page.goto('/exams');await expect(page.getByRole('heading',{name:'0 из 30 полных вариантов готовы'})).toBeVisible();await expect(page.getByRole('button',{name:/Начать экзамен/})).toHaveCount(0);
 });
+test('full Writing and Speaking sections work inside the platform',async({page})=>{
+  await page.goto('/skills/writing');
+  await expect(page.getByRole('link',{name:/Открыть секцию/})).toHaveCount(30);
+  await page.getByRole('link',{name:/Открыть секцию/}).first().click();
+  await expect(page.getByRole('heading',{name:'Urban mobility'})).toBeVisible();
+  await expect(page.locator('.recharts-line')).toHaveCount(2);
+  await page.getByLabel('Ваш ответ на Task 1').fill('Public transport increased after 2020, while car use fell.');
+  await page.getByLabel('Ваш ответ на Task 2').fill('Cities should compare the costs and benefits of several transport policies.');
+  await expect(page.getByText('Ответы сохраняются автоматически',{exact:false})).toBeVisible();
+  await page.waitForTimeout(500);await page.reload();
+  await expect(page.getByLabel('Ваш ответ на Task 1')).toHaveValue(/Public transport increased/);
+  await expect(page.getByLabel('Ваш ответ на Task 2')).toHaveValue(/Cities should compare/);
+  await page.goto('/skills/speaking');
+  await expect(page.getByRole('link',{name:/Открыть секцию/})).toHaveCount(30);
+  await page.getByRole('link',{name:/Открыть секцию/}).first().click();
+  await expect(page.locator('main .section-practice .panel').filter({has:page.getByText('SPEAKING · 1 / 8')})).toBeVisible();
+  await page.getByRole('button',{name:'Записать ответ'}).first().click();
+  await page.getByRole('button',{name:/Остановить/}).click();
+  await expect(page.getByLabel('Прослушать ответ 1')).toBeVisible();
+  await page.reload();await expect(page.getByLabel('Прослушать ответ 1')).toBeVisible();
+});
+test('a complete Reading section saves answers and reveals evidence after submission',async({page})=>{
+  await page.goto('/skills/reading');
+  await page.getByRole('link',{name:'Открыть Reading'}).click();
+  await expect(page.getByText('PASSAGE 3')).toBeVisible();
+  await expect(page.locator('fieldset')).toHaveCount(30);
+  await page.locator('fieldset').first().getByRole('radio',{name:'FALSE'}).check();
+  await page.waitForTimeout(350);await page.reload();
+  await expect(page.locator('fieldset').first().getByRole('radio',{name:'FALSE'})).toBeChecked();
+  await page.getByRole('button',{name:'Завершить и проверить ответы'}).click();
+  await expect(page.getByRole('heading',{name:'Результат: 1 / 30'})).toBeVisible();
+  await expect(page.locator('fieldset').first().locator('blockquote')).toHaveText('Infiltrated water does not necessarily arrive at a deep groundwater store immediately.');
+});
 test('backup download, verification and restore with confirmation',async({page})=>{
   await page.goto('/settings');const event=page.waitForEvent('download');await page.getByRole('link',{name:'Весь прогресс с аудио'}).click();const backup=await event;const file=await backup.path();
   await page.locator('input[type=file]').setInputFiles(file!);page.once('dialog',dialog=>dialog.accept());

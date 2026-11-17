@@ -2,6 +2,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { Exercise } from '../packages/shared/schema';
+import {validateFullExams} from './validate-full-exams.js';
+import {validateWritingSpeakingDrafts} from './validate-writing-speaking-drafts.js';
+import {validateReadingDrafts} from './validate-reading-drafts.js';
 import { exercises, hash, root } from '../apps/server/store';
 
 export function validateContent(requireFull = true) {
@@ -24,12 +27,12 @@ export function validateContent(requireFull = true) {
       else try{const duration=Number(execFileSync('ffprobe',['-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',path.join(root,e.audioPath)],{encoding:'utf8'}));if(!(duration>0))errors.push(`${e.id}: invalid duration`);}catch{errors.push(`${e.id}: audio undecodable or ffprobe unavailable`);}
     }
   }
-  if(requireFull){
-    const dir=path.join(root,'content/exams');const files=fs.existsSync(dir)?fs.readdirSync(dir):[];
-    if(files.length!==30)errors.push(`Required 30 full exams, found ${files.length}. Practice exercises are not full exams.`);
-    // Full exam publication is intentionally fail-closed until the full format validator exists.
-    errors.push('Full-exam schema, 90 licensed audio recordings and format validation are not implemented. Release gate remains closed.');
-  }
-  return {ok:!errors.length,practiceExercises:exercises.length,completeExams:0,errors};
+  const full=requireFull?validateFullExams(root,sources):null;
+  if(full)errors.push(...full.errors);
+  const drafts=requireFull?validateWritingSpeakingDrafts(root):null;
+  if(drafts)errors.push(...drafts.errors);
+  const reading=requireFull?validateReadingDrafts(root):null;
+  if(reading)errors.push(...reading.errors);
+  return {ok:!errors.length,practiceExercises:exercises.length,readingDraftSections:reading?.readySections??0,writingSpeakingDraftPairs:drafts?.count??0,completeExams:full?.validExams??0,errors};
 }
 if(!process.env.VITEST){const r=validateContent(!process.argv.includes('--practice-only'));console.log(JSON.stringify(r,null,2));if(!r.ok)process.exitCode=1;}
