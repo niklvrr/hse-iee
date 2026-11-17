@@ -1,0 +1,54 @@
+tests/e2e/app.spec.ts
+  s_fe0fd92ea6db40::t_10047a5be3e2c8 53,55,58
+  s_fe0fd92ea6db40::t_a18119dbb8e513 60
+content/exam-drafts/README.md
+  s_fe0fd92ea6db40::t_96deee449e8117 7,9,11
+content/exam-drafts/listening/exam-05-listening-3.json
+  s_fe0fd92ea6db40::t_e12ee55d3ce0aa 1-125,127-181
+  s_fe0fd92ea6db40::t_e1f7b3faa5a28a 126
+tests/e2e/voa-live.spec.ts
+  s_fe0fd92ea6db40::t_10047a5be3e2c8 5
+IMPLEMENTATION_STATUS.md
+  s_fe0fd92ea6db40::t_8443c15524cc1d 7-9,15-16,29-31,55-56
+  s_fe0fd92ea6db40::t_ca432e2ff2d087 37,47
+content/exam-drafts/listening/transcripts/exam-05-listening-1.txt
+  s_fe0fd92ea6db40::t_e945c929b196a5 1-37
+content/exam-drafts/listening/transcripts/exam-05-listening-2.txt
+  s_fe0fd92ea6db40::t_1a45d2917e7e6f 1-36
+content/exam-drafts/listening/transcripts/exam-05-listening-3.txt
+  s_fe0fd92ea6db40::t_4f90c981c5d5f8 1-83
+content/exam-drafts/listening/exam-05-listening-2.json
+  s_fe0fd92ea6db40::t_46792865641b77 1-178
+content/exam-drafts/listening/exam-05-listening-1.json
+  s_fe0fd92ea6db40::t_6c0e6554bb9dac 1-177
+apps/server/store.ts
+  s_fe0fd92ea6db40::t_10047a5be3e2c8 180
+content/exam-drafts/reading/exam-05-reading-2.json
+  s_fe0fd92ea6db40::t_ff69527221125c 1-178
+tests/api.test.ts
+  s_fe0fd92ea6db40::t_10047a5be3e2c8 14
+CLOUD_IMPLEMENTATION_STATUS.md
+  s_fe0fd92ea6db40::t_96deee449e8117 3,37
+content/exam-drafts/reading/exam-05-reading-3.json
+  s_fe0fd92ea6db40::t_7efb87c65e5cf1 1-178
+content/exam-drafts/reading/exam-05-reading-1.json
+  s_fe0fd92ea6db40::t_a5b0ec53a63f53 1-174
+packages/shared/content.ts
+  s_fe0fd92ea6db40::t_10047a5be3e2c8 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "436d3c8877ff95f3fd427742a014cce71d473091",
+  "prompts": {},
+  "sessions": {
+    "s_fe0fd92ea6db40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e7cb-3147-7e30-9a3f-1ccd2f4d1272",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}
