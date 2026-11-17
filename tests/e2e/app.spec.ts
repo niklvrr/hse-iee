@@ -52,11 +52,57 @@ test('microphone records real browser container using fake test device',async({p
 });
 test('listening offers audio practice while full simulation reports content blocker',async({page})=>{
   await page.goto('/skills/listening');
-  await expect(page.getByRole('heading',{name:'Как тренироваться'})).toBeVisible();
-  await expect(page.getByRole('link',{name:'Слушать и выполнить задания'})).toHaveCount(5);
+  await expect(page.getByRole('link',{name:'Слушать на сайте'})).toHaveCount(1);
+  await expect(page.getByRole('link',{name:'Слушать у источника'})).toHaveCount(5);
   await expect(page.getByRole('link',{name:/Официальная демоверсия ВШЭ/})).toHaveAttribute('href','https://lang.hse.ru/ciele/demo');
-  await expect(page.getByText('Результаты не сохраняются в истории приложения',{exact:false})).toBeVisible();
-  await page.goto('/exams');await expect(page.getByRole('heading',{name:'0 из 30 полных вариантов готовы'})).toBeVisible();await expect(page.getByRole('button',{name:/Начать экзамен/})).toHaveCount(0);
+  await page.goto('/exams');await expect(page.getByRole('heading',{name:'1 из 30 учебных полных вариантов готовы'})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 01/})).toBeVisible();
+});
+test('Listening plays three recordings on site in sequence and reveals transcript after submission',async({page})=>{
+  const samples=8000,pcm=Buffer.alloc(44+samples*2);pcm.write('RIFF',0);pcm.writeUInt32LE(pcm.length-8,4);pcm.write('WAVE',8);pcm.write('fmt ',12);pcm.writeUInt32LE(16,16);pcm.writeUInt16LE(1,20);pcm.writeUInt16LE(1,22);pcm.writeUInt32LE(8000,24);pcm.writeUInt32LE(16000,28);pcm.writeUInt16LE(2,32);pcm.writeUInt16LE(16,34);pcm.write('data',36);pcm.writeUInt32LE(samples*2,40);
+  await page.route('https://voa-audio.voanews.eu/**',route=>route.fulfill({status:200,contentType:'audio/wav',body:pcm}));
+  await page.goto('/sections/listening/exam-01');
+  await expect(page.locator('fieldset')).toHaveCount(30);
+  await expect(page.locator('audio')).toHaveCount(3);
+  await expect(page.getByText('The problem is that translating a word',{exact:false})).toHaveCount(0);
+  await page.getByRole('button',{name:'Начать таймер на 25 минут'}).click();
+  for(let index=0;index<3;index++){
+    await page.locator('.section-practice > section.panel').nth(index).getByRole('button',{name:'Слушать запись один раз'}).click();
+    await expect(page.getByRole('button',{name:'Прослушано'})).toHaveCount(index+1,{timeout:10000});
+  }
+  await page.getByRole('button',{name:'Завершить и проверить ответы'}).click();
+  await expect(page.getByRole('heading',{name:'Результат: 0 / 30'})).toBeVisible();
+  await page.getByText('Транскрипт записи · VOA Learning English').first().click();
+  await expect(page.getByText('The problem is that translating a word',{exact:false})).toBeVisible();
+});
+test('the first full exam advances through all four sections',async({page})=>{
+  const samples=4000,pcm=Buffer.alloc(44+samples*2);pcm.write('RIFF',0);pcm.writeUInt32LE(pcm.length-8,4);pcm.write('WAVE',8);pcm.write('fmt ',12);pcm.writeUInt32LE(16,16);pcm.writeUInt16LE(1,20);pcm.writeUInt16LE(1,22);pcm.writeUInt32LE(8000,24);pcm.writeUInt32LE(16000,28);pcm.writeUInt16LE(2,32);pcm.writeUInt16LE(16,34);pcm.write('data',36);pcm.writeUInt32LE(samples*2,40);
+  await page.route('https://voa-audio.voanews.eu/**',route=>route.fulfill({status:200,contentType:'audio/wav',body:pcm}));
+  await page.goto('/exams/exam-01');
+  await expect(page.getByRole('heading',{name:'Reading',exact:true})).toBeVisible();
+  await page.locator('fieldset').first().getByRole('radio',{name:'FALSE'}).check();
+  await page.getByRole('button',{name:'Завершить Reading и продолжить'}).click();
+  await expect(page.getByRole('heading',{name:'Listening',exact:true})).toBeVisible();
+  await page.getByRole('button',{name:'Начать таймер на 25 минут'}).click();
+  for(let index=0;index<3;index++){
+    await page.locator('.section-practice > section.panel').nth(index).getByRole('button',{name:'Слушать запись один раз'}).click();
+    await expect(page.getByRole('button',{name:'Прослушано'})).toHaveCount(index+1);
+  }
+  await page.getByRole('button',{name:'Завершить Listening и продолжить'}).click();
+  await expect(page.getByRole('heading',{name:'Writing',exact:true})).toBeVisible();
+  await page.getByLabel('Ваш ответ на Task 1').fill('The share of public transport increased after 2020.');
+  await page.getByLabel('Ваш ответ на Task 2').fill('A city should consider both public transport and cycle lanes.');
+  await page.getByRole('button',{name:'Завершить Writing и продолжить'}).click();
+  await expect(page.getByRole('heading',{name:'Speaking',exact:true})).toBeVisible();
+  for(let index=0;index<8;index++){
+    await page.getByRole('button',{name:'Записать ответ',exact:true}).first().click();
+    await page.waitForTimeout(150);
+    await page.getByRole('button',{name:/Остановить/}).click();
+    await expect(page.getByLabel('Прослушать ответ '+(index+1))).toBeVisible();
+  }
+  await page.getByRole('button',{name:'Завершить Speaking и экзамен'}).click();
+  await expect(page.getByRole('heading',{name:'Все четыре секции пройдены'})).toBeVisible();
+  await expect(page.getByText('Reading: 1 / 30 · Listening: 0 / 30')).toBeVisible();
+  await page.reload();await expect(page.getByRole('heading',{name:'Все четыре секции пройдены'})).toBeVisible();
 });
 test('full Writing and Speaking sections work inside the platform',async({page})=>{
   await page.goto('/skills/writing');

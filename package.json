@@ -21,6 +21,7 @@
     "start": "NODE_ENV=production tsx apps/server/index.ts",
     "test": "vitest run",
     "test:e2e": "playwright test",
+    "test:audio:live": "RUN_LIVE_AUDIO=1 playwright test tests/e2e/voa-live.spec.ts",
     "test:cloud:e2e": "playwright test --config playwright.cloud.config.ts",
     "agent:status": "tsx scripts/agent.ts status",
     "agent:export": "tsx scripts/agent.ts export",
@@ -30,6 +31,7 @@
     "content:validate": "tsx scripts/validate-content.ts",
     "content:validate:drafts": "tsx scripts/validate-writing-speaking-drafts.ts",
     "content:validate:reading": "tsx scripts/validate-reading-drafts.ts",
+    "content:validate:listening": "tsx scripts/validate-listening-drafts.ts",
     "schemas:generate": "tsx scripts/export-schemas.ts"
   },
   "dependencies": {

@@ -5,6 +5,7 @@ import { Exercise } from '../packages/shared/schema';
 import {validateFullExams} from './validate-full-exams.js';
 import {validateWritingSpeakingDrafts} from './validate-writing-speaking-drafts.js';
 import {validateReadingDrafts} from './validate-reading-drafts.js';
+import {validateListeningDrafts} from './validate-listening-drafts.js';
 import { exercises, hash, root } from '../apps/server/store';
 
 export function validateContent(requireFull = true) {
@@ -33,6 +34,8 @@ export function validateContent(requireFull = true) {
   if(drafts)errors.push(...drafts.errors);
   const reading=requireFull?validateReadingDrafts(root):null;
   if(reading)errors.push(...reading.errors);
-  return {ok:!errors.length,practiceExercises:exercises.length,readingDraftSections:reading?.readySections??0,writingSpeakingDraftPairs:drafts?.count??0,completeExams:full?.validExams??0,errors};
+  const listening=requireFull?validateListeningDrafts(root):null;
+  if(listening)errors.push(...listening.errors);
+  return {ok:!errors.length,practiceExercises:exercises.length,readingDraftSections:reading?.readySections??0,listeningDraftSections:listening?.readySections??0,writingSpeakingDraftPairs:drafts?.count??0,completeExams:full?.validExams??0,errors};
 }
 if(!process.env.VITEST){const r=validateContent(!process.argv.includes('--practice-only'));console.log(JSON.stringify(r,null,2));if(!r.ok)process.exitCode=1;}

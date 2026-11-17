@@ -3,4 +3,4 @@ import data from '../../content/practice.json' with {type:'json'};
 import {Exercise} from './schema.js';
 export const exercises=z.array(Exercise).parse(data);
 export {plan,lessons} from '../../content/study.js';
-export const contentStatus={completeExams:0,requiredExams:30,localAudio:0,status:'PARTIALLY COMPLETE'};
+export const contentStatus={completeExams:1,requiredExams:30,localAudio:0,streamedAudio:3,status:'PARTIALLY COMPLETE'};

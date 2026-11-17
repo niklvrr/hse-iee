@@ -20,7 +20,7 @@ export const ReadingPassage=z.object({
   questions:z.array(ExamQuestion).length(10),
 });
 
-const ListeningPart=z.object({
+export const ListeningPart=z.object({
   id:z.string().regex(/^listening-[1-3]$/),
   title:z.string().min(8),
   audioUrl:z.url().startsWith('https://'),
