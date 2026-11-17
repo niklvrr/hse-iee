@@ -1,5 +1,4 @@
 data/
-matirials/
 materials/
 test-results/
 .env*
@@ -10,5 +9,6 @@ agents/
 # Build scripts must remain available during Vercel's build.
 scripts/*
 !scripts/generate-icons.ts
+!scripts/copy-materials.ts
 !scripts/build-cloud.ts
 !scripts/cloud-migrate.ts
