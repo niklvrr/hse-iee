@@ -1,0 +1,174 @@
+{
+  "id": "reading-3",
+  "title": "The timing behind the blue dot",
+  "text": "A. A phone can display a blue dot on a map within seconds, making satellite navigation look like a simple act of recognition. The device does not ask a satellite to look down and report where the phone is. Instead, GPS satellites broadcast signals that include information about their positions and the time those signals were sent. A receiver listens to several of them and uses the travel times to calculate distances. Position is then a problem of geometry and timing.\n\nB. Radio signals move very quickly, so tiny errors in time can become substantial errors in distance. Satellites carry precise clocks, while an ordinary phone does not need an equally expensive clock of its own. By receiving signals from at least four satellites, the receiver can solve for its three-dimensional position and correct its own timing difference. This helps explain why a single satellite cannot simply give the full answer. Knowing a distance from one point leaves many possible places where the receiver could be.\n\nC. The system has more than the satellites visible in an illustration. A network of ground stations tracks their condition, monitors their orbits and provides updates. Receivers form another part of the system: they interpret the broadcasts and produce a position or a time reading for users. The signals travel one way from the satellites to the receiver. A navigation app may also use mobile data for maps or traffic, but receiving a basic GPS signal is a different process from sending the user's position to a satellite.\n\nD. Accuracy varies. Buildings can block signals or cause them to reflect before they reach a receiver. Atmospheric conditions, satellite arrangement and receiver design also matter. A measurement that works well in an open field may be less reliable in a narrow street between tall buildings. This is not evidence that the satellite constellation has switched off. It is a reminder that the quality of the received information depends on the path it takes and the device processing it.\n\nE. Position is the most familiar output, but precise time is another important service. Communications networks and power systems can use a common time reference to coordinate their operations. A user may never see that function on a map, yet it can support services the user depends on. The same broadcast can therefore serve very different purposes: guiding a traveller and helping equipment agree on when an event occurred.\n\nF. Imagine two walkers comparing phone maps under a bridge. One blue dot shifts across the road while the other remains stable. This is an invented example, not a report of a particular test. The difference might reflect signal blockage, reflected signals or device design; the display alone cannot identify the cause. A careful user treats the dot as an estimate and checks the surroundings when precision matters. Understanding the method behind a convenient tool makes its uncertainty easier to recognise.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.gps.gov/gps",
+    "attribution": "Original project passage informed by GPS.gov's description of space, control and user segments and its positioning guidance. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "tfng",
+      "prompt": "A GPS satellite directly observes a phone and sends back its location.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage says the receiver calculates a position from broadcasts and travel times.",
+      "evidence": "The device does not ask a satellite to look down and report where the phone is",
+      "category": "tfng"
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "What information is included in satellite broadcasts?",
+      "options": [
+        "Satellite position and sending time",
+        "The phone user's name",
+        "A photograph of the street"
+      ],
+      "answers": [
+        "Satellite position and sending time"
+      ],
+      "explanation": "Paragraph A identifies location and timing information in the signal.",
+      "evidence": "information about their positions and the time those signals were sent",
+      "category": "detail"
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "completion",
+      "prompt": "A receiver uses signal travel times to calculate ______. ONE WORD.",
+      "answers": [
+        "distances"
+      ],
+      "maxWords": 1,
+      "explanation": "Distances are calculated before the position is solved.",
+      "evidence": "uses the travel times to calculate distances",
+      "category": "completion"
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "Why are signals from several satellites required?",
+      "options": [
+        "One distance leaves many possible receiver positions.",
+        "Each satellite supplies one letter of a street name.",
+        "A satellite can only broadcast at night."
+      ],
+      "answers": [
+        "One distance leaves many possible receiver positions."
+      ],
+      "explanation": "Paragraph B explains the geometric ambiguity of a single distance.",
+      "evidence": "Knowing a distance from one point leaves many possible places",
+      "category": "inference"
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "tfng",
+      "prompt": "The passage says an ordinary phone must contain the same expensive clock as a GPS satellite.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "It explicitly says the phone does not need an equally expensive clock.",
+      "evidence": "an ordinary phone does not need an equally expensive clock of its own",
+      "category": "tfng"
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "What do the ground stations do?",
+      "options": [
+        "Monitor satellites and provide updates",
+        "Display every user's private location",
+        "Replace all GPS receivers"
+      ],
+      "answers": [
+        "Monitor satellites and provide updates"
+      ],
+      "explanation": "Paragraph C describes monitoring and updates as ground-station work.",
+      "evidence": "monitors their orbits and provides updates",
+      "category": "detail"
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "completion",
+      "prompt": "Tall buildings can block GPS signals or make them ______. ONE WORD.",
+      "answers": [
+        "reflect"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph D gives both possible effects of buildings.",
+      "evidence": "block signals or cause them to reflect",
+      "category": "completion"
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "Which use of GPS is mentioned besides navigation?",
+      "options": [
+        "Coordinating precise time across systems",
+        "Measuring the chemical content of rain",
+        "Producing digital photographs"
+      ],
+      "answers": [
+        "Coordinating precise time across systems"
+      ],
+      "explanation": "Paragraph E says networks and power systems use a common time reference.",
+      "evidence": "use a common time reference to coordinate their operations",
+      "category": "detail"
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "tfng",
+      "prompt": "The two walkers under a bridge are participants in a real documented experiment.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The example is explicitly invented.",
+      "evidence": "This is an invented example, not a report of a particular test",
+      "category": "tfng"
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What is the final recommendation when location precision matters?",
+      "options": [
+        "Treat the dot as an estimate and check the surroundings.",
+        "Always trust the dot over visible landmarks.",
+        "Turn off every other navigation aid."
+      ],
+      "answers": [
+        "Treat the dot as an estimate and check the surroundings."
+      ],
+      "explanation": "The conclusion recommends cautious use of the map position.",
+      "evidence": "treats the dot as an estimate and checks the surroundings",
+      "category": "main-idea"
+    }
+  ]
+}

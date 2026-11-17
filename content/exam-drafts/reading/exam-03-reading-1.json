@@ -1,0 +1,174 @@
+{
+  "id": "reading-1",
+  "title": "A boundary that light can cross",
+  "text": "A. A visitor leaving a brightly lit town may expect a national park to offer a completely dark sky. The view can be better than in the city, but the park boundary does not stop light in the atmosphere. A distant city can create a pale dome above the horizon. Airborne particles and clouds may scatter or reflect that light, making the effect visible far from its source. A protected landscape can therefore contain light pollution even when there is no large settlement inside it.\n\nB. Artificial light has different unwanted forms. Glare is light bright enough to make it uncomfortable to look toward a source. Light trespass occurs when illumination spills into a place where it was not intended. Skyglow is the brightening of the sky when light is scattered in the atmosphere. These forms can occur together. A poorly aimed lamp beside a park building might dazzle a visitor, shine into a neighbouring campsite and add a little to a larger glow overhead.\n\nC. Darkness is sometimes treated only as an attraction for people who enjoy stars. It is also part of an ecosystem. Many animals depend on the daily change from light to dark while they hunt, move or reproduce. Artificial illumination can alter those patterns. A ranger might still need to light a path near a building for safety, but the choice is not between an unlit park and unlimited brightness. The direction, colour, strength and timing of a lamp all affect how much light reaches places where it is not needed.\n\nD. Imagine two lamps outside the same visitor centre. One throws white light upward and sideways throughout the night. The other directs warmer light toward the ground and turns down when the building is closed. This is a design comparison, not a measured experiment. It suggests ways to reduce unnecessary illumination, but a manager would still check whether the path remains safe and whether light reaches nearby habitat. A solution should be judged by what it does, not just by the label on the equipment.\n\nE. Measuring a night sky requires attention to time and conditions. A cloud above a city may reflect light back toward the ground, while a clear night can look different. Moonlight also changes what an observer sees. Repeating measurements at the same site helps a team tell whether an intervention has improved darkness over time. A single photograph may be memorable, but without information about exposure, weather and date it is weak evidence for a long-term trend.\n\nF. Protecting darkness does not mean rejecting every useful outdoor light. It means asking where light is needed, how much is needed and when it should operate. Park staff can adjust their own buildings, while the glow from outside requires cooperation with nearby communities. Visitors gain a clearer view of the stars, and wildlife may retain more of the natural cycle of night. The wider lesson is that a resource can cross a boundary even when management authority does not.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.nps.gov/subjects/nightskies/lightpollution.htm",
+    "attribution": "Original project passage informed by the U.S. National Park Service's explanation of light pollution. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "tfng",
+      "prompt": "A national park boundary completely blocks light from nearby cities.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph A says distant skyglow can be seen within a park.",
+      "evidence": "the park boundary does not stop light in the atmosphere",
+      "category": "tfng"
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "Which term means unintended light entering another place?",
+      "options": [
+        "Light trespass",
+        "Glare",
+        "Moonlight"
+      ],
+      "answers": [
+        "Light trespass"
+      ],
+      "explanation": "The definition appears in paragraph B.",
+      "evidence": "Light trespass occurs when illumination spills into a place where it was not intended",
+      "category": "definition"
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "completion",
+      "prompt": "The brightening of the night sky by scattered artificial light is called ______. ONE WORD.",
+      "answers": [
+        "skyglow"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph B names this effect.",
+      "evidence": "Skyglow is the brightening of the sky",
+      "category": "completion"
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "Why does the writer discuss wildlife in paragraph C?",
+      "options": [
+        "To show that darkness has ecological value",
+        "To claim all animals are nocturnal",
+        "To recommend removing every safety light"
+      ],
+      "answers": [
+        "To show that darkness has ecological value"
+      ],
+      "explanation": "The paragraph extends the argument beyond stargazing to animal behaviour.",
+      "evidence": "It is also part of an ecosystem",
+      "category": "purpose"
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "tfng",
+      "prompt": "The comparison of two visitor-centre lamps reports actual measurements from a park.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph D explicitly says the comparison is not a measured experiment.",
+      "evidence": "This is a design comparison, not a measured experiment",
+      "category": "tfng"
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "What feature of the second lamp reduces unnecessary light?",
+      "options": [
+        "It directs light downward and dims after closing.",
+        "It shines upward all night.",
+        "It uses the strongest possible bulb."
+      ],
+      "answers": [
+        "It directs light downward and dims after closing."
+      ],
+      "explanation": "The second lamp is aimed toward the ground and turns down after hours.",
+      "evidence": "directs warmer light toward the ground and turns down when the building is closed",
+      "category": "detail"
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "completion",
+      "prompt": "A cloud above a city may ______ light back toward the ground. ONE WORD.",
+      "answers": [
+        "reflect"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph E describes this atmospheric effect.",
+      "evidence": "A cloud above a city may reflect light back toward the ground",
+      "category": "completion"
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "Why is one night-sky photograph weak evidence of a long-term trend?",
+      "options": [
+        "Conditions and camera exposure may differ.",
+        "Photographs cannot show stars.",
+        "Parks are never photographed at night."
+      ],
+      "answers": [
+        "Conditions and camera exposure may differ."
+      ],
+      "explanation": "Paragraph E calls for weather, date and exposure information and repeated measurements.",
+      "evidence": "without information about exposure, weather and date it is weak evidence",
+      "category": "inference"
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "tfng",
+      "prompt": "Park staff can control all light produced by nearby communities.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage says outside glow needs cooperation with neighbours.",
+      "evidence": "the glow from outside requires cooperation with nearby communities",
+      "category": "tfng"
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What three questions summarise the proposed lighting approach?",
+      "options": [
+        "Where, how much and when light is needed",
+        "Who bought the lamp, its brand and price",
+        "How tall, heavy and old the lamp is"
+      ],
+      "answers": [
+        "Where, how much and when light is needed"
+      ],
+      "explanation": "The conclusion frames lighting around location, level and timing.",
+      "evidence": "where light is needed, how much is needed and when it should operate",
+      "category": "main-idea"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "reading-2",
+  "title": "What a seed bank really stores",
+  "text": "A. A seed bank can resemble an archive, but its contents are alive. A labelled container may hold the possibility of restoring a plant that has become rare in the wild. Yet a seed is not useful simply because someone placed it in a cold room. Collectors need to know what species it came from, where it was gathered and whether it can still germinate. The Royal Botanic Gardens, Kew, describes its Millennium Seed Bank as a store for wild plants and a resource for research and conservation.\n\nB. Seeds arrive in different conditions. Some are still inside fruit, while others are mixed with plant material. Staff clean and examine them before long-term storage, checking for pests and poorly formed embryos. They also dry many seeds carefully. Too much moisture can shorten storage life, but removing every trace of water can damage them. After preparation, the seeds are sealed and kept cold. The process is a series of decisions, not a single act of freezing everything that arrives.\n\nC. Not all species respond to the same procedure. Some seeds cannot tolerate conventional drying, so scientists investigate other methods for them. Tiny orchid seeds present a different difficulty: many lack enough stored food to grow by themselves and need fungal partners to germinate. A vault full of seeds therefore does not automatically guarantee that plants can be raised later. Researchers must learn the conditions under which each collection remains viable and can become a seedling.\n\nD. Keeping more than one sample can reduce the consequences of an accident at a single site. Kew says that many seeds collected abroad are also stored in their country of origin. The arrangement can make material easier for local researchers to use, while adding a second layer of security. It does not mean that every partner holds identical material or that seed banking replaces care for living habitats. Protecting plants where they grow and storing their seeds are complementary strategies.\n\nE. The bank periodically removes small samples to test whether seeds still germinate. A failed test might prompt a closer examination of storage conditions or a new collection. A successful test is encouraging, but even a viable seed needs a suitable environment to grow into a plant. The movement from a vault to a nursery and then potentially into a landscape requires further work. Numbers of stored seeds and numbers of restored plants should not be treated as the same achievement.\n\nF. Consider a fictional conservation team choosing between collecting an additional common species and improving the genetic range of a threatened species already represented. The choice cannot be settled by a headline total alone. A collection with broad genetic variety may prove more useful than many nearly identical samples. The example is invented, but it illustrates why conservation reports should explain the quality and possible uses of a collection as well as its size. A seed bank is most valuable when its stored material can support decisions and action beyond the vault.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.kew.org/about-us/press-media/milestone-for-millennium-seed-bank",
+    "attribution": "Original project passage informed by Royal Botanic Gardens, Kew's account of seed conservation. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "Why does the writer compare a seed bank to an archive?",
+      "options": [
+        "Both preserve material for later use.",
+        "Both contain only printed documents.",
+        "Both make living habitats unnecessary."
+      ],
+      "answers": [
+        "Both preserve material for later use."
+      ],
+      "explanation": "The analogy concerns preservation, while noting that seeds remain living material.",
+      "evidence": "its contents are alive",
+      "category": "purpose"
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "tfng",
+      "prompt": "Placing a seed in a cold room is by itself enough to make it useful for conservation.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph A says identification and viability information are also needed.",
+      "evidence": "a seed is not useful simply because someone placed it in a cold room",
+      "category": "tfng"
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "completion",
+      "prompt": "Before storage, staff check seeds for pests and poorly formed ______. ONE WORD.",
+      "answers": [
+        "embryos"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph B names embryos as one of the checks.",
+      "evidence": "checking for pests and poorly formed embryos",
+      "category": "completion"
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "What problem can result from removing all moisture from seeds?",
+      "options": [
+        "The seeds may be damaged.",
+        "They become impossible to label.",
+        "They turn into fruit."
+      ],
+      "answers": [
+        "The seeds may be damaged."
+      ],
+      "explanation": "The passage distinguishes careful drying from complete dehydration.",
+      "evidence": "removing every trace of water can damage them",
+      "category": "detail"
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "tfng",
+      "prompt": "Every plant species can be stored using the same conventional drying method.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph C says some seeds cannot tolerate it.",
+      "evidence": "Some seeds cannot tolerate conventional drying",
+      "category": "tfng"
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "Why are some orchid seeds hard to grow?",
+      "options": [
+        "They may need fungal partners to germinate.",
+        "They are always too large for a container.",
+        "They need permanent darkness after planting."
+      ],
+      "answers": [
+        "They may need fungal partners to germinate."
+      ],
+      "explanation": "The passage explains their limited food reserve and fungal dependence.",
+      "evidence": "need fungal partners to germinate",
+      "category": "cause"
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "What is one advantage of storing some seeds in their country of origin?",
+      "options": [
+        "Local researchers may access them more easily.",
+        "The vault no longer needs records.",
+        "All habitats can be cleared."
+      ],
+      "answers": [
+        "Local researchers may access them more easily."
+      ],
+      "explanation": "Paragraph D identifies accessibility and security benefits.",
+      "evidence": "make material easier for local researchers to use",
+      "category": "detail"
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "completion",
+      "prompt": "Small samples are removed periodically to test whether seeds still ______. ONE WORD.",
+      "answers": [
+        "germinate"
+      ],
+      "maxWords": 1,
+      "explanation": "Testing germination is the stated reason for periodic removal.",
+      "evidence": "test whether seeds still germinate",
+      "category": "completion"
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "tfng",
+      "prompt": "The conservation-team choice in paragraph F describes a real documented decision.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage calls the team fictional and the example invented.",
+      "evidence": "The example is invented",
+      "category": "tfng"
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What does the passage suggest reports should explain besides the number of stored seeds?",
+      "options": [
+        "Collection quality and possible uses",
+        "Only the building's temperature",
+        "The number of visitors to Kew"
+      ],
+      "answers": [
+        "Collection quality and possible uses"
+      ],
+      "explanation": "The final paragraph explicitly calls for this wider evaluation.",
+      "evidence": "explain the quality and possible uses of a collection as well as its size",
+      "category": "main-idea"
+    }
+  ]
+}

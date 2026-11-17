@@ -1,0 +1,177 @@
+{
+  "id": "listening-2",
+  "title": "University Classes on Pseudoscience, Conspiracies",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2023/02/16/01000000-0aff-0242-08c2-08db104f38b7_hq.mp3?download=1",
+  "audioSha256": "de8e6c5f81443c899fcd98bbd4c4cb01e1a339647dfa2fbb68c6a6d77608646e",
+  "durationSeconds": 501.917,
+  "transcriptFile": "exam-03-listening-2.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/university-classes-on-pseudoscience-conspiracies-/6964514.html",
+    "attribution": "Andrew Smith, VOA Learning English. Audio and transcript: VOA Learning English; reused with credit under VOA's public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "Why did Craig Foster attend the Denver convention?",
+      "options": [
+        "To study how the attendees think and interact",
+        "To organize a space mission",
+        "To award a science prize"
+      ],
+      "answers": [
+        "To study how the attendees think and interact"
+      ],
+      "explanation": "He attended as a psychology researcher interested in participants' thinking and communication.",
+      "evidence": "to study the ways “flat-Earthers” think, communicate, and experience their gatherings",
+      "category": "detail"
+    },
+    {
+      "id": "l12",
+      "number": 12,
+      "type": "completion",
+      "prompt": "Foster teaches a class called Psychology of ______. ONE WORD.",
+      "answers": [
+        "Pseudoscience"
+      ],
+      "maxWords": 1,
+      "explanation": "The class name is given directly.",
+      "evidence": "Psychology of Pseudoscience",
+      "category": "completion"
+    },
+    {
+      "id": "l13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "What is motivated reasoning in the programme?",
+      "options": [
+        "Processing information to confirm a preferred belief",
+        "Checking all evidence equally",
+        "Forgetting an argument after a discussion"
+      ],
+      "answers": [
+        "Processing information to confirm a preferred belief"
+      ],
+      "explanation": "The explanation describes interpreting information in a way that supports what one wants to believe.",
+      "evidence": "process information in a way that helps them confirm what they already want to believe",
+      "category": "definition"
+    },
+    {
+      "id": "l14",
+      "number": 14,
+      "type": "tfng",
+      "prompt": "Foster says social identity can make a false belief harder to give up.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "The recording connects group involvement and identity with resistance to changing beliefs.",
+      "evidence": "connect a belief to their identity, it becomes increasingly difficult for them to give up those beliefs",
+      "category": "tfng"
+    },
+    {
+      "id": "l15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "What change does Atchison associate with the internet?",
+      "options": [
+        "False claims can attract more people to participate in building beliefs.",
+        "Every false claim is immediately removed.",
+        "Only experts can join public discussions."
+      ],
+      "answers": [
+        "False claims can attract more people to participate in building beliefs."
+      ],
+      "explanation": "He describes the online process as much more participatory.",
+      "evidence": "thousands of people to join in the building of the beliefs",
+      "category": "inference"
+    },
+    {
+      "id": "l16",
+      "number": 16,
+      "type": "completion",
+      "prompt": "Atchison asks students to form argument ______. ONE WORD.",
+      "answers": [
+        "maps"
+      ],
+      "maxWords": 1,
+      "explanation": "The teaching tool is named argument maps.",
+      "evidence": "what he calls “argument maps”",
+      "category": "completion"
+    },
+    {
+      "id": "l17",
+      "number": 17,
+      "type": "tfng",
+      "prompt": "In Foster's class, students must produce a paper supporting a pseudoscientific claim as an exercise.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "The assignment asks students to create and support such a claim for analysis.",
+      "evidence": "students must create their own pseudoscientific claim and write a paper supporting it",
+      "category": "tfng"
+    },
+    {
+      "id": "l18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "What does Foster say about arguing with people who hold unusual beliefs?",
+      "options": [
+        "It rarely changes their views.",
+        "It always convinces them immediately.",
+        "Students should never speak with them."
+      ],
+      "answers": [
+        "It rarely changes their views."
+      ],
+      "explanation": "He says direct argument usually has little effect and advocates respectful communication.",
+      "evidence": "arguing with these believers rarely changes their views",
+      "category": "detail"
+    },
+    {
+      "id": "l19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "What did the emergency exercise suggest some residents might distrust?",
+      "options": [
+        "Messages from NASA and FEMA",
+        "Local weather forecasts only",
+        "Messages from museums"
+      ],
+      "answers": [
+        "Messages from NASA and FEMA"
+      ],
+      "explanation": "The hypothetical scenario focused on people who might not trust those agencies.",
+      "evidence": "They would not trust NASA and they would not trust FEMA",
+      "category": "detail"
+    },
+    {
+      "id": "l20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What is the central teaching aim shared by Foster and Atchison?",
+      "options": [
+        "Understand how unsupported claims are built and how to respond.",
+        "Train students to accept every claim.",
+        "Replace science classes with debates."
+      ],
+      "answers": [
+        "Understand how unsupported claims are built and how to respond."
+      ],
+      "explanation": "Both classes study reasoning and communication around pseudoscience and conspiracies.",
+      "evidence": "train students to understand the ways promoters of pseudoscience and conspiracies think",
+      "category": "main-idea"
+    }
+  ]
+}

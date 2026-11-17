@@ -1,0 +1,173 @@
+{
+  "id": "listening-1",
+  "title": "Underwater Exploration at Biscayne National Park",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2016/11/04/23e3f33a-6bdd-4559-9c8c-d5a733ca82f3_hq.mp3?download=1",
+  "audioSha256": "ffb7f86295a52824ddaa7ad0ad38cb33d51a1d364ef348030ef83ea5c74c6f62",
+  "durationSeconds": 573.701,
+  "transcriptFile": "exam-03-listening-1.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/americas-national-parks-biscayne-underwater-explorations/3581334.html",
+    "attribution": "Ashley Thompson, VOA Learning English, with National Park Service material. Audio and transcript: VOA Learning English; reused with credit under VOA's public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l1",
+      "number": 1,
+      "type": "completion",
+      "prompt": "Biscayne became a national park in ______. ONE NUMBER.",
+      "answers": [
+        "1980"
+      ],
+      "maxWords": 1,
+      "explanation": "The recording distinguishes its monument status in 1968 from park status in 1980.",
+      "evidence": "It became a national park in 1980",
+      "category": "completion"
+    },
+    {
+      "id": "l2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "What share of Biscayne National Park is water?",
+      "options": [
+        "95 percent",
+        "50 percent",
+        "70 percent"
+      ],
+      "answers": [
+        "95 percent"
+      ],
+      "explanation": "The speaker gives the proportion directly.",
+      "evidence": "Ninety-five percent of the park is water",
+      "category": "detail"
+    },
+    {
+      "id": "l3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "Why does the park support a wide range of wildlife?",
+      "options": [
+        "Four ecosystems meet there.",
+        "It has no human history.",
+        "Every island is artificial."
+      ],
+      "answers": [
+        "Four ecosystems meet there."
+      ],
+      "explanation": "The recording connects the blending of ecosystems with diversity.",
+      "evidence": "Four ecosystems come together here",
+      "category": "cause"
+    },
+    {
+      "id": "l4",
+      "number": 4,
+      "type": "tfng",
+      "prompt": "Evidence of the area's earliest people is mostly underwater today.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "The programme says water levels rose over time, leaving much early evidence underwater.",
+      "evidence": "evidence of the area’s earliest people is mostly underwater now",
+      "category": "tfng"
+    },
+    {
+      "id": "l5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "What did researchers find in the ancient shell hills?",
+      "options": [
+        "Early tools and housewares",
+        "Modern engines",
+        "Only fish bones"
+      ],
+      "answers": [
+        "Early tools and housewares"
+      ],
+      "explanation": "The shell deposits are said to contain these objects.",
+      "evidence": "including early tools and housewares",
+      "category": "detail"
+    },
+    {
+      "id": "l6",
+      "number": 6,
+      "type": "completion",
+      "prompt": "The park's waters contain more than ______ shipwrecks. ONE NUMBER.",
+      "answers": [
+        "50"
+      ],
+      "maxWords": 1,
+      "explanation": "The recording states the number before describing examples.",
+      "evidence": "more than 50 shipwrecks",
+      "category": "completion"
+    },
+    {
+      "id": "l7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "Which shipwreck was carrying more than 100 passengers toward Havana?",
+      "options": [
+        "Lugano",
+        "Erl King",
+        "Boca Chita"
+      ],
+      "answers": [
+        "Lugano"
+      ],
+      "explanation": "The Lugano was travelling to Havana with passengers and cargo.",
+      "evidence": "It was traveling to Havana, Cuba, carrying goods and more than 100 passengers",
+      "category": "detail"
+    },
+    {
+      "id": "l8",
+      "number": 8,
+      "type": "tfng",
+      "prompt": "All of the Lugano's passengers were safely removed after it struck Long Reef.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "The recording says all passengers and much cargo were removed safely.",
+      "evidence": "all of the passengers were safely removed from the ship",
+      "category": "tfng"
+    },
+    {
+      "id": "l9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "How can visitors explore Biscayne's mangrove forests?",
+      "options": [
+        "By canoe or kayak",
+        "By underground train",
+        "Only by helicopter"
+      ],
+      "answers": [
+        "By canoe or kayak"
+      ],
+      "explanation": "The speaker names paddled boats as a way to see the forests.",
+      "evidence": "Canoeing and kayaking are great ways to enjoy Biscayne’s mangrove forests",
+      "category": "detail"
+    },
+    {
+      "id": "l10",
+      "number": 10,
+      "type": "completion",
+      "prompt": "Visitors can see a ______ at Boca Chita Key. ONE WORD.",
+      "answers": [
+        "lighthouse"
+      ],
+      "maxWords": 1,
+      "explanation": "The site has a lighthouse that became a park symbol.",
+      "evidence": "At Boca Chita Key, visitors can explore a lighthouse",
+      "category": "completion"
+    }
+  ]
+}
