@@ -50,12 +50,13 @@ test('microphone records real browser container using fake test device',async({p
   await page.getByLabel('Транскрипт',{exact:true}).fill('Remote graduates need mentoring and clear working hours.');
   await page.getByRole('button',{name:'Завершить попытку'}).click();await expect(page.getByRole('heading',{name:'Ожидает проверки',exact:true})).toBeVisible();
 });
-test('listening offers audio practice while full simulation reports content blocker',async({page})=>{
+test('two full practice exams and external references are available',async({page})=>{
   await page.goto('/skills/listening');
-  await expect(page.getByRole('link',{name:'Слушать на сайте'})).toHaveCount(1);
+  await expect(page.getByRole('link',{name:'Слушать на сайте'})).toHaveCount(2);
   await expect(page.getByRole('link',{name:'Слушать у источника'})).toHaveCount(5);
   await expect(page.getByRole('link',{name:/Официальная демоверсия ВШЭ/})).toHaveAttribute('href','https://lang.hse.ru/ciele/demo');
-  await page.goto('/exams');await expect(page.getByRole('heading',{name:'1 из 30 учебных полных вариантов готовы'})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 01/})).toBeVisible();
+  await page.goto('/exams');await expect(page.getByRole('heading',{name:'2 из 30 учебных полных вариантов готовы'})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 01/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 02/})).toBeVisible();
+  await page.goto('/exams/exam-02');await expect(page.getByText('Counting success on a restored reef')).toBeVisible();await expect(page.locator('fieldset')).toHaveCount(30);
 });
 test('Listening plays three recordings on site in sequence and reveals transcript after submission',async({page})=>{
   const samples=8000,pcm=Buffer.alloc(44+samples*2);pcm.write('RIFF',0);pcm.writeUInt32LE(pcm.length-8,4);pcm.write('WAVE',8);pcm.write('fmt ',12);pcm.writeUInt32LE(16,16);pcm.writeUInt16LE(1,20);pcm.writeUInt16LE(1,22);pcm.writeUInt32LE(8000,24);pcm.writeUInt32LE(16000,28);pcm.writeUInt16LE(2,32);pcm.writeUInt16LE(16,34);pcm.write('data',36);pcm.writeUInt32LE(samples*2,40);
@@ -127,7 +128,7 @@ test('full Writing and Speaking sections work inside the platform',async({page})
 });
 test('a complete Reading section saves answers and reveals evidence after submission',async({page})=>{
   await page.goto('/skills/reading');
-  await page.getByRole('link',{name:'Открыть Reading'}).click();
+  await page.getByRole('link',{name:'Открыть Reading'}).first().click();
   await expect(page.getByText('PASSAGE 3')).toBeVisible();
   await expect(page.locator('fieldset')).toHaveCount(30);
   await page.locator('fieldset').first().getByRole('radio',{name:'FALSE'}).check();

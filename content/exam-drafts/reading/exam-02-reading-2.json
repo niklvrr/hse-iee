@@ -1,0 +1,174 @@
+{
+  "id": "reading-2",
+  "title": "Different eyes on a wildfire",
+  "text": "A. From the ground, a wildfire is often described by its visible edge. A satellite offers a different view: it can show heat, smoke and changes in the landscape across a much larger area. No single image answers every question. A bright pixel may indicate a possible active fire, while a later map of burned ground concerns what happened after the flames passed. Emergency teams need to understand both the strengths and the limits of each observation.\n\nB. Satellites follow different paths around Earth. A polar-orbiting system travels over many regions and can provide detailed views of fires and smoke, but it does not stare continuously at one site. A geostationary satellite remains above roughly the same part of Earth as the planet turns. It can take frequent images of that region, although its view is generally less detailed. The choice between them is therefore not simply a choice between a good camera and a bad one. It depends on whether the immediate question calls for frequent updates or finer spatial detail.\n\nC. Consider a fire manager trying to watch a rapidly shifting smoke plume. Frequent images may show its direction changing over the course of an afternoon. A scientist assessing the pattern left on the ground a week later may need another instrument. These are hypothetical users, but the distinction is real: a system designed to detect current heat is not automatically the best way to estimate the total area affected. Clouds may also hide a hot spot from an optical sensor, and a small fire may escape detection if it falls below the sensor's resolution.\n\nD. Smoke adds another layer of difficulty. Its height influences how far particles may travel. An instrument that views the same scene from several angles can help estimate the height of a plume, much as two eyes provide depth. Other instruments examine gases associated with fires, including carbon monoxide. Such measurements can help researchers study pollution beyond the immediate fire line. They do not, on their own, tell people exactly what the air will be like at every street corner.\n\nE. Information becomes most useful when it reaches people who can act on it and is interpreted with other evidence. Satellite maps may be combined with reports from aircraft and crews on the ground. A map of possible active fires is a starting point for investigation, not a substitute for local decisions about roads, weather and safety. Agencies also use imagery after a fire to examine damage and possible secondary hazards such as landslides. The work continues after the last visible flame.\n\nF. Public maps can make these observations seem effortless, but they hide choices about time, scale and uncertainty. Two views of one fire may appear inconsistent because one updates more often while the other shows smaller features. Reading the date and sensor description matters as much as seeing the colours. A responsible user asks what a map measured, when it was measured and what it could have missed.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://science.nasa.gov/earth/natural-disasters/wildfires/nasa-covers-wildfires-from-many-sources/",
+    "attribution": "Original project passage informed by NASA's overview of wildfire observation systems. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "What distinction does paragraph A make between two kinds of maps?",
+      "options": [
+        "One may indicate current fire while another shows later damage.",
+        "Both always show the exact fire perimeter.",
+        "One measures rainfall and the other measures soil."
+      ],
+      "answers": [
+        "One may indicate current fire while another shows later damage."
+      ],
+      "explanation": "A possible active fire and a later map of burned ground answer different questions.",
+      "evidence": "a later map of burned ground concerns what happened after the flames passed",
+      "category": "main-idea"
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "tfng",
+      "prompt": "A polar-orbiting satellite continuously watches a single fire site.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph B explicitly says a polar orbiter does not continuously observe one site.",
+      "evidence": "it does not stare continuously at one site",
+      "category": "tfng"
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "Why are geostationary satellites useful for a fast-changing event?",
+      "options": [
+        "They can provide frequent images of the same region.",
+        "They always have the finest spatial detail.",
+        "They fly closer to the fire than aircraft."
+      ],
+      "answers": [
+        "They can provide frequent images of the same region."
+      ],
+      "explanation": "Their fixed view enables frequent updates.",
+      "evidence": "It can take frequent images of that region",
+      "category": "detail"
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "completion",
+      "prompt": "A geostationary satellite's view is generally less ______ than that of a polar orbiter. ONE WORD.",
+      "answers": [
+        "detailed"
+      ],
+      "maxWords": 1,
+      "explanation": "The passage contrasts frequent imaging with spatial detail.",
+      "evidence": "its view is generally less detailed",
+      "category": "completion"
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "tfng",
+      "prompt": "The two fire-management users in paragraph C are actual people interviewed for the passage.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage labels them hypothetical users.",
+      "evidence": "These are hypothetical users",
+      "category": "tfng"
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "What can prevent an optical sensor from seeing a hot spot?",
+      "options": [
+        "Cloud cover",
+        "A street map",
+        "A low smoke plume"
+      ],
+      "answers": [
+        "Cloud cover"
+      ],
+      "explanation": "The passage explicitly mentions clouds hiding a hot spot.",
+      "evidence": "Clouds may also hide a hot spot from an optical sensor",
+      "category": "detail"
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "completion",
+      "prompt": "Viewing a scene from several ______ can help estimate plume height. ONE WORD.",
+      "answers": [
+        "angles"
+      ],
+      "maxWords": 1,
+      "explanation": "Multi-angle viewing supplies information about height.",
+      "evidence": "views the same scene from several angles",
+      "category": "completion"
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "Which gas associated with fires is named in the passage?",
+      "options": [
+        "Carbon monoxide",
+        "Ozone",
+        "Helium"
+      ],
+      "answers": [
+        "Carbon monoxide"
+      ],
+      "explanation": "Paragraph D names carbon monoxide as a measured gas.",
+      "evidence": "including carbon monoxide",
+      "category": "detail"
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "tfng",
+      "prompt": "Satellite maps are presented as sufficient on their own for local road and safety decisions.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage calls them a starting point and says local evidence is needed.",
+      "evidence": "not a substitute for local decisions about roads, weather and safety",
+      "category": "tfng"
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What should a responsible user check when interpreting a fire map?",
+      "options": [
+        "What was measured, when, and what may have been missed",
+        "Only how bright the colours are",
+        "The satellite owner's favourite map projection"
+      ],
+      "answers": [
+        "What was measured, when, and what may have been missed"
+      ],
+      "explanation": "The conclusion explicitly lists these questions.",
+      "evidence": "what a map measured, when it was measured and what it could have missed",
+      "category": "main-idea"
+    }
+  ]
+}

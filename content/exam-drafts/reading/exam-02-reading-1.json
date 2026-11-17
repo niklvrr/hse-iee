@@ -1,0 +1,174 @@
+{
+  "id": "reading-1",
+  "title": "Counting success on a restored reef",
+  "text": "A. A coral nursery can look like evidence that a reef is being repaired. Small fragments grow on frames, and a diver later attaches them to damaged ground. Yet the number of fragments planted says little about what happens next. Some may survive for years; others may disappear after a storm or a period of unusually warm water. To judge a restoration project, researchers need to ask what changes in the reef, not merely what was placed there.\n\nB. Restoration groups often begin with a particular goal. One group might hope to increase the area covered by living coral. Another might want to improve habitat for fish or preserve genetic variety in a threatened species. These aims overlap, but the same measurement cannot answer every question. A count of surviving colonies says something about persistence; it does not by itself show whether a wider ecosystem has recovered. A useful monitoring plan therefore states its goal before choosing indicators.\n\nC. A standard set of indicators can make projects easier to compare. Teams working in different places may record coral size, growth and condition in similar ways. They may also document water temperature and diversity among the corals they use. If each project invents an entirely separate definition of success, a manager cannot easily tell whether a method that seemed promising in one location worked elsewhere. Standardisation does not mean ignoring local circumstances. A sheltered bay and an exposed coast can face different risks, so their results still need context.\n\nD. Imagine a project that reports that eight out of ten planted fragments remain alive after six months. This is a hypothetical example, not an actual result. The figure would be encouraging, but its interpretation depends on other information. Did the fragments increase in size? Were they all copies of one parent colony? Did a severe heat event occur during the period? A nearby site without planting might help researchers understand wider changes, although it would not automatically prove which intervention caused an outcome.\n\nE. Monitoring also has a time dimension. A single photograph taken just after planting records an action, while repeated observations can reveal a trend. A colony may grow at first and later suffer damage. Conversely, a small survivor might develop into a larger structure over several years. Frequent measurement costs time and money, so a project needs a schedule that matches its questions and resources. Missing observations should be recorded honestly instead of filled with guesses.\n\nF. Even good monitoring cannot remove the wider threats facing coral reefs. Warming seas, pollution and powerful storms can damage restored and unrestored areas alike. Local restoration may support particular populations, but its results should be described with care. The most useful report separates what the team did, what the measurements show and what remains uncertain. That approach lets other projects learn from both success and failure.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.fisheries.noaa.gov/feature-story/new-coral-reef-monitoring-guide-will-help-measure-restoration-progress",
+    "attribution": "Original project passage informed by NOAA Fisheries' explanation of coral restoration monitoring. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "tfng",
+      "prompt": "Planting a large number of fragments is enough to prove that a reef has recovered.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The opening distinguishes planting activity from later ecological change.",
+      "evidence": "the number of fragments planted says little about what happens next",
+      "category": "tfng"
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "tfng",
+      "prompt": "All restoration groups must share exactly the same goal.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage gives different possible project aims.",
+      "evidence": "One group might hope to increase the area covered by living coral. Another might want to improve habitat for fish",
+      "category": "tfng"
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "Why should a monitoring plan identify a goal before its indicators?",
+      "answers": [
+        "Different goals require different evidence."
+      ],
+      "explanation": "Survival counts alone cannot demonstrate every desired outcome.",
+      "evidence": "the same measurement cannot answer every question",
+      "category": "purpose",
+      "options": [
+        "Different goals require different evidence.",
+        "Indicators determine where a reef is located.",
+        "A goal removes the need for fieldwork."
+      ]
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "What is one benefit of using standard indicators?",
+      "answers": [
+        "Results from different projects become easier to compare."
+      ],
+      "explanation": "Paragraph C links shared measurement methods to comparison across sites.",
+      "evidence": "A standard set of indicators can make projects easier to compare",
+      "category": "detail",
+      "options": [
+        "Results from different projects become easier to compare.",
+        "All sites will have identical environmental risks.",
+        "Managers can stop collecting water data."
+      ]
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "completion",
+      "prompt": "Teams may record coral size, growth and ______ in similar ways. ONE WORD.",
+      "answers": [
+        "condition"
+      ],
+      "maxWords": 1,
+      "explanation": "Condition is the third indicator in the list.",
+      "evidence": "coral size, growth and condition",
+      "category": "completion"
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "tfng",
+      "prompt": "The eight-in-ten survival figure is presented as a real project's measured result.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph D labels it as hypothetical.",
+      "evidence": "This is a hypothetical example, not an actual result",
+      "category": "tfng"
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "Why might the genetic origin of surviving fragments matter?",
+      "answers": [
+        "Many survivors may still come from one parent colony."
+      ],
+      "explanation": "Survival alone does not establish genetic variety.",
+      "evidence": "Were they all copies of one parent colony?",
+      "category": "inference",
+      "options": [
+        "Many survivors may still come from one parent colony.",
+        "Genetics determines how often divers take photos.",
+        "Every fragment has a different parent by definition."
+      ]
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "What can repeated observations reveal that one photograph cannot?",
+      "answers": [
+        "How the reef changes over time"
+      ],
+      "explanation": "Paragraph E contrasts a single record of planting with a trend from repeated observations.",
+      "evidence": "repeated observations can reveal a trend",
+      "category": "detail",
+      "options": [
+        "How the reef changes over time",
+        "The exact source of every storm",
+        "The future cost of all projects"
+      ]
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "completion",
+      "prompt": "A project should record missing observations honestly rather than fill them with ______. ONE WORD.",
+      "answers": [
+        "guesses"
+      ],
+      "maxWords": 1,
+      "explanation": "The final sentence of E explicitly rejects invented observations.",
+      "evidence": "instead of filled with guesses",
+      "category": "completion"
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What should a useful final report keep separate?",
+      "answers": [
+        "Actions, measured results and uncertainty"
+      ],
+      "explanation": "Paragraph F names these three distinct elements.",
+      "evidence": "separates what the team did, what the measurements show and what remains uncertain",
+      "category": "main-idea",
+      "options": [
+        "Actions, measured results and uncertainty",
+        "Only the cost and the number of divers",
+        "Planting dates and unrelated news"
+      ]
+    }
+  ]
+}
