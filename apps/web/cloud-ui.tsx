@@ -2,6 +2,7 @@ import React,{useEffect,useState} from 'react';
 import {NavLink} from 'react-router-dom';
 import {get,set} from 'idb-keyval';
 import {api,configureClient,clientMode,clearPrivateCache,cacheKey,syncPending,download} from './api';
+import {PublicMaterials} from './materials-catalog';
 type Data=Record<string,any>;
 export function MobileNav(){return <nav className="bottom-nav" aria-label="Мобильная навигация"><NavLink to="/" end>Главная</NavLink><NavLink to="/plan">План</NavLink><NavLink to="/skills/reading">Практика</NavLink><NavLink to="/checks">Проверки</NavLink><NavLink to="/settings">Аккаунт</NavLink></nav>;}
 export function ReadingTools({attemptId}:{attemptId:string}){
@@ -25,7 +26,7 @@ export function CloudGate({children}:{children:React.ReactNode}){
   })().catch(async e=>{setError(e.message);setOffline(await caches.match('/api/public/study').then(r=>r?.json()).catch(()=>null));});},[]);
   useEffect(()=>{const expired=()=>setError('Сессия истекла или аккаунт изменился. Локальные черновики сохранены под прежним аккаунтом. Перезагрузите страницу для повторного входа.');window.addEventListener('hse-auth-required',expired);return()=>window.removeEventListener('hse-auth-required',expired);},[]);
   if(!session)return <div className="boot"><h1>HSE English Prep</h1><p>{error||'Проверяем режим и безопасную сессию…'}</p>{offline&&<><h2>Загруженная теория · офлайн</h2><p>Приватные данные после перезапуска доступны только после входа. Уже открытый редактор сохраняет офлайн-черновики.</p>{offline.lessons.map((l:Data)=><details className="panel" key={l.id}><summary>{l.title}</summary><p>{l.explanation}</p><blockquote>{l.example}</blockquote></details>)}</>}</div>;
-  if(session.mode==='cloud'&&!session.authenticated)return <div className="boot"><h1>Ваш английский. На любом устройстве.</h1><p>HSE English Prep · безопасный вход через Telegram</p>{session.telegramConfigured?<a className="button primary" href="/api/auth/login">Войти через Telegram</a>:<p role="alert">Владелец ещё не подключил Telegram OIDC. Фиктивного входа нет.</p>}<p>Проверку Writing и Speaking выполняет подключённый вами агент через MCP.</p></div>;
+  if(session.mode==='cloud'&&!session.authenticated)return location.pathname==='/materials'?<PublicMaterials/>:<div className="boot"><h1>Ваш английский. На любом устройстве.</h1><p>HSE English Prep · безопасный вход через Telegram</p>{session.telegramConfigured?<a className="button primary" href="/api/auth/login">Войти через Telegram</a>:<p role="alert">Владелец ещё не подключил Telegram OIDC. Фиктивного входа нет.</p>}<a className="button" href="/materials">Учебные PDF</a><p>Проверку Writing и Speaking выполняет подключённый вами агент через MCP.</p></div>;
   return <>{error&&<div className="pwa-update" role="alert">{error} <button onClick={()=>location.reload()}>Перезагрузить</button></div>}{children}{session.mode==='cloud'&&<SyncStatus/>}<PWAUpdates/></>;
 }
 function SyncStatus(){

@@ -8,7 +8,9 @@
   },
   "scripts": {
     "dev": "tsx apps/server/index.ts",
-    "build": "tsx scripts/generate-icons.ts && tsc --noEmit && vite build && tsx scripts/build-cloud.ts",
+    "predev": "tsx scripts/copy-materials.ts",
+    "predev:cloud": "tsx scripts/copy-materials.ts",
+    "build": "tsx scripts/generate-icons.ts && tsx scripts/copy-materials.ts && tsc --noEmit && vite build && tsx scripts/build-cloud.ts",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
     "dev:cloud": "tsx apps/cloud/dev.ts",

@@ -9,6 +9,17 @@ test('first run, settings, plan and real materials',async({page})=>{
   await page.reload();await expect(page.getByLabel('reading выполнено',{exact:true})).toBeChecked();
   await page.goto('/materials');await expect(page.getByRole('heading',{name:'Полезные материалы',exact:true})).toBeVisible();await expect(page.getByRole('heading',{name:'Listening на максимум.pdf'})).toBeVisible();
 });
+test('public cloud materials show the bundled PDFs without login',async({page})=>{
+  await page.route('**/api/auth/session',route=>route.fulfill({status:200,contentType:'application/json',body:JSON.stringify({mode:'cloud',authenticated:false,telegramConfigured:false})}));
+  await page.goto('/materials');
+  await expect(page.getByRole('heading',{name:'Полезные материалы'})).toBeVisible();
+  await expect(page.locator('.material-grid article')).toHaveCount(9);
+  const link=page.getByRole('link',{name:'Открыть файл'}).first();
+  const response=await page.request.get(new URL(await link.getAttribute('href')??'',page.url()).href);
+  expect(response.status()).toBe(200);
+  expect(response.headers()['content-type']).toContain('application/pdf');
+  expect((await response.body()).subarray(0,5).toString()).toBe('%PDF-');
+});
 test('reading save, reload, grading and error queue',async({page})=>{
   await page.goto('/skills/reading');await page.getByRole('button',{name:'Начать практику'}).first().click();
   const first=page.locator('fieldset').first();await first.getByRole('radio',{name:'FALSE',exact:true}).check();
