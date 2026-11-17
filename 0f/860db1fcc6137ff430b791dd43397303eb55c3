@@ -1,0 +1,36 @@
+.gitignore
+  s_fe0fd92ea6db40::t_6841642ee34799 3
+apps/web/materials-catalog.tsx
+  s_fe0fd92ea6db40::t_47d1687ed64b3f 1-17,19
+  s_fe0fd92ea6db40::t_3a8281acffddfa 18
+tests/e2e/app.spec.ts
+  s_fe0fd92ea6db40::t_c33294684c215c 12-22
+package.json
+  s_fe0fd92ea6db40::t_6841642ee34799 11-13
+apps/web/cloud-ui.tsx
+  s_fe0fd92ea6db40::t_282a490dc780c2 5,29
+scripts/copy-materials.ts
+  s_fe0fd92ea6db40::t_6841642ee34799 5
+  s_fe0fd92ea6db40::t_47d1687ed64b3f 1-4,6-16
+vercel.json
+  s_fe0fd92ea6db40::t_282a490dc780c2 11
+apps/web/main.tsx
+  s_fe0fd92ea6db40::t_8b0dcfe4014c96 202-210,212-218,220
+  s_fe0fd92ea6db40::t_7dc62d8103d37f 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0f860db1fcc6137ff430b791dd43397303eb55c3",
+  "prompts": {},
+  "sessions": {
+    "s_fe0fd92ea6db40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e7cb-3147-7e30-9a3f-1ccd2f4d1272",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}
