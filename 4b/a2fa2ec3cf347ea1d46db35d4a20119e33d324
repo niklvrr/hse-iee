@@ -1,0 +1,88 @@
+package.json
+  s_fe0fd92ea6db40::t_c5bdefaa24ca12 24
+  s_fe0fd92ea6db40::t_db701f165b6029 34
+apps/web/reading-sections.tsx
+  s_fe0fd92ea6db40::t_bf378fc1928e29 27-28
+  s_fe0fd92ea6db40::t_8273ab0dc22276 31-32,39,46
+scripts/validate-content.ts
+  s_fe0fd92ea6db40::t_db701f165b6029 8,37-39
+content/exam-drafts/listening/transcripts/exam-01-listening-3.txt
+  s_fe0fd92ea6db40::t_d2a531eda79b13 1-49
+packages/shared/full-exam.ts
+  s_fe0fd92ea6db40::t_70ee9cb4e2cec4 23
+apps/web/listening-sections.tsx
+  s_fe0fd92ea6db40::t_2f711b8014ba0b 1-30,33-34,38-50,53,55,57,59-62,64-66
+  s_fe0fd92ea6db40::t_03782a6ba1c765 35-36,51,63
+  s_fe0fd92ea6db40::t_9d250b001e463f 37,58
+  s_fe0fd92ea6db40::t_6278a1821fbd29 52,54
+  s_fe0fd92ea6db40::t_bf378fc1928e29 31-32
+  s_fe0fd92ea6db40::t_a6b18085b051c8 56
+content/exam-drafts/listening/exam-01-listening-3.json
+  s_fe0fd92ea6db40::t_a44cac258cb636 1-21
+apps/web/main.tsx
+  s_fe0fd92ea6db40::t_e7198884ebe47e 209
+  s_fe0fd92ea6db40::t_bfbb2db8afd01f 10-13,56
+  s_fe0fd92ea6db40::t_7a67b67328a44f 55,115,118
+  s_fe0fd92ea6db40::t_564be2dd5075fa 206-208,210-215
+  s_fe0fd92ea6db40::t_8cfe9639a151ae 97,100
+apps/web/full-sections.tsx
+  s_fe0fd92ea6db40::t_594f618ae46ff3 45,54
+  s_fe0fd92ea6db40::t_f28d67e0ce072d 10,12-13,36-37,58,62,72,80
+  s_fe0fd92ea6db40::t_bf378fc1928e29 29,32
+packages/shared/content.ts
+  s_fe0fd92ea6db40::t_507b575d8ad373 6
+tests/e2e/voa-live.spec.ts
+  s_fe0fd92ea6db40::t_c5bdefaa24ca12 3-4
+  s_fe0fd92ea6db40::t_938ca10dca3d89 1-2,5-11
+content/exam-drafts/listening/exam-01-listening-1.json
+  s_fe0fd92ea6db40::t_0fa2bddc13d1da 8
+  s_fe0fd92ea6db40::t_70ee9cb4e2cec4 1-7,9-21
+scripts/assemble-exams.ts
+  s_fe0fd92ea6db40::t_9cc5e89a2680ef 1-43
+tests/api.test.ts
+  s_fe0fd92ea6db40::t_9e354221afc13a 14
+content/exam-drafts/README.md
+  s_fe0fd92ea6db40::t_00e2a633fdc2e9 7,11-12,15
+IMPLEMENTATION_STATUS.md
+  s_fe0fd92ea6db40::t_d8af7c68eaa5d6 3,7-9,15-16,18,30-31,33,55-57
+  s_fe0fd92ea6db40::t_0a0d80281e591d 37
+  s_fe0fd92ea6db40::t_93725f239c8d09 47
+CLOUD_IMPLEMENTATION_STATUS.md
+  s_fe0fd92ea6db40::t_93725f239c8d09 3,37,68
+content/exam-drafts/listening/exam-01-listening-2.json
+  s_fe0fd92ea6db40::t_0fa2bddc13d1da 1-15,17-21
+  s_fe0fd92ea6db40::t_a44cac258cb636 16
+apps/web/exam-mode.tsx
+  s_fe0fd92ea6db40::t_62740cebd86fdf 1-41
+content/exam-drafts/listening/transcripts/exam-01-listening-1.txt
+  s_fe0fd92ea6db40::t_277a4eff756f23 1-51
+tests/e2e/app.spec.ts
+  s_fe0fd92ea6db40::t_3c1f1b8fdc2e19 97
+  s_fe0fd92ea6db40::t_bc5a363837ac7f 55-56,59-68,70-75
+  s_fe0fd92ea6db40::t_2b37d8205f5abc 58,76-96,98-105
+  s_fe0fd92ea6db40::t_1163195c2dac86 69
+content/exam-drafts/listening/transcripts/exam-01-listening-2.txt
+  s_fe0fd92ea6db40::t_beb7ae07343aaa 1-33
+scripts/validate-listening-drafts.ts
+  s_fe0fd92ea6db40::t_db701f165b6029 1-40
+scripts/validate-full-exams.ts
+  s_fe0fd92ea6db40::t_7880c49ca20393 2,6-7,9-10,13-15,18,20-21,25,27,30
+apps/server/store.ts
+  s_fe0fd92ea6db40::t_507b575d8ad373 180
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4ba2fa2ec3cf347ea1d46db35d4a20119e33d324",
+  "prompts": {},
+  "sessions": {
+    "s_fe0fd92ea6db40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e7cb-3147-7e30-9a3f-1ccd2f4d1272",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}
