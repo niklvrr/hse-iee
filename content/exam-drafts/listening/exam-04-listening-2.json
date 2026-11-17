@@ -1,0 +1,173 @@
+{
+  "id": "listening-2",
+  "title": "Philadelphia and Its History",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2025/02/21/3826c0c1-6224-42b5-fe03-08dd4a817620_hq.mp3?download=1",
+  "audioSha256": "4f3e26db20c07b5a223b5fddb8fe1880a70bea82b0cefc1a8e45a52b6a76108e",
+  "durationSeconds": 243.148,
+  "transcriptFile": "exam-04-listening-2.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/philadelphia-a-city-famous-for-its-history-/7983180.html",
+    "attribution": "Nancy Steinbach, adapted by John Russell, VOA Learning English. Audio and transcript: VOA Learning English; reused with credit under VOA's public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "Which river is Philadelphia on?",
+      "options": [
+        "Delaware River",
+        "Hudson River",
+        "Potomac River"
+      ],
+      "answers": [
+        "Delaware River"
+      ],
+      "explanation": "The opening identifies its river.",
+      "evidence": "on the Delaware River",
+      "category": "detail"
+    },
+    {
+      "id": "l12",
+      "number": 12,
+      "type": "completion",
+      "prompt": "Philadelphia has about ______ million people. ONE NUMBER.",
+      "answers": [
+        "1.5"
+      ],
+      "maxWords": 1,
+      "explanation": "The population estimate is approximate.",
+      "evidence": "It has about 1.5 million people",
+      "category": "completion"
+    },
+    {
+      "id": "l13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "Who designed the city?",
+      "options": [
+        "William Penn",
+        "John Russell",
+        "George Washington"
+      ],
+      "answers": [
+        "William Penn"
+      ],
+      "explanation": "The speaker names Penn as founder and designer.",
+      "evidence": "He also designed the city",
+      "category": "detail"
+    },
+    {
+      "id": "l14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "What did Penn understand Philadelphia to mean?",
+      "options": [
+        "City of brotherly love",
+        "City of seven hills",
+        "Gateway to the west"
+      ],
+      "answers": [
+        "City of brotherly love"
+      ],
+      "explanation": "The Greek-derived meaning is stated.",
+      "evidence": "city of brotherly love",
+      "category": "detail"
+    },
+    {
+      "id": "l15",
+      "number": 15,
+      "type": "completion",
+      "prompt": "Philadelphia was the nation's capital from 1785 to ______. ONE NUMBER.",
+      "answers": [
+        "1790"
+      ],
+      "maxWords": 1,
+      "explanation": "The end year follows 1785.",
+      "evidence": "from 1785 to 1790",
+      "category": "completion"
+    },
+    {
+      "id": "l16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "Where did colonial leaders declare independence?",
+      "options": [
+        "Independence Hall",
+        "National Liberty Museum",
+        "Reading Terminal Market"
+      ],
+      "answers": [
+        "Independence Hall"
+      ],
+      "explanation": "Independence Hall hosted the declaration.",
+      "evidence": "The main building is Independence Hall. That was where colonial leaders declared independence",
+      "category": "detail"
+    },
+    {
+      "id": "l17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "What does the National Liberty Museum display?",
+      "options": [
+        "Paintings and sculptures",
+        "Historic railway engines",
+        "Only written constitutions"
+      ],
+      "answers": [
+        "Paintings and sculptures"
+      ],
+      "explanation": "The museum has over ninety artworks.",
+      "evidence": "more than ninety paintings and sculptures",
+      "category": "detail"
+    },
+    {
+      "id": "l18",
+      "number": 18,
+      "type": "completion",
+      "prompt": "The National Constitution Center opened on July 4, ______. ONE NUMBER.",
+      "answers": [
+        "2003"
+      ],
+      "maxWords": 1,
+      "explanation": "The opening date is given directly.",
+      "evidence": "opened its doors in Philadelphia on July 4, 2003",
+      "category": "completion"
+    },
+    {
+      "id": "l19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "What is Reading Terminal Market?",
+      "options": [
+        "A large public market",
+        "A colonial prison",
+        "A river port"
+      ],
+      "answers": [
+        "A large public market"
+      ],
+      "explanation": "The speaker describes a food market.",
+      "evidence": "one of the nation’s largest public markets",
+      "category": "detail"
+    },
+    {
+      "id": "l20",
+      "number": 20,
+      "type": "tfng",
+      "prompt": "The recording declares one restaurant the undisputed best place for a Philly cheesesteak.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "It says the question remains debated.",
+      "evidence": "That question is the subject of much debate",
+      "category": "tfng"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "listening-1",
+  "title": "Saving American Indian Languages",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2017/10/12/a8626848-0061-4a82-b817-ffdfb000120a_hq.mp3?download=1",
+  "audioSha256": "302d76fdc14bf7986096c173428a7533169c98b1a09a2fb1d757b7618dd78af5",
+  "durationSeconds": 609.228,
+  "transcriptFile": "exam-04-listening-1.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/american-indian-tribes-trying-new-methods-to-increase-language-speakers/4068111.html",
+    "attribution": "Phil Dierking, VOA Learning English. Audio and transcript: VOA Learning English; reused with credit under VOA's public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l1",
+      "number": 1,
+      "type": "completion",
+      "prompt": "The Tlingit tribe has about ______ members. ONE NUMBER.",
+      "answers": [
+        "10,000"
+      ],
+      "maxWords": 1,
+      "explanation": "The speaker states the approximate tribe size.",
+      "evidence": "The Tlingit tribe has about 10,000 members",
+      "category": "completion"
+    },
+    {
+      "id": "l2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "What caused many children to learn English instead of their parents' language?",
+      "options": [
+        "Boarding-school instruction",
+        "A lack of written alphabets",
+        "A ban on podcasts"
+      ],
+      "answers": [
+        "Boarding-school instruction"
+      ],
+      "explanation": "Boarding schools commonly taught in English.",
+      "evidence": "The teachers often taught Native American students in English",
+      "category": "detail"
+    },
+    {
+      "id": "l3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "Which organisation created Tlingit learning apps?",
+      "options": [
+        "Sealaska Heritage Institute",
+        "Department of Diné Education",
+        "National Constitution Center"
+      ],
+      "answers": [
+        "Sealaska Heritage Institute"
+      ],
+      "explanation": "The Institute developed the technology.",
+      "evidence": "The Sealaska Heritage Institute, a nonprofit group, has developed a podcast and two apps",
+      "category": "detail"
+    },
+    {
+      "id": "l4",
+      "number": 4,
+      "type": "completion",
+      "prompt": "In 2013, Tlingit had only ______ native speakers left. ONE NUMBER.",
+      "answers": [
+        "125"
+      ],
+      "maxWords": 1,
+      "explanation": "The speaker gives the number remaining in 2013.",
+      "evidence": "the tribe had only 125 native speakers left",
+      "category": "completion"
+    },
+    {
+      "id": "l5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "What do users hear in the Tlingit Language Games app?",
+      "options": [
+        "A spoken word for a selected object",
+        "A translated news broadcast",
+        "A recorded school examination"
+      ],
+      "answers": [
+        "A spoken word for a selected object"
+      ],
+      "explanation": "The game links images to spoken object names.",
+      "evidence": "hear the word for each object spoken",
+      "category": "detail"
+    },
+    {
+      "id": "l6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "What proportion of Choctaw children could speak the tribal language?",
+      "options": [
+        "15 percent",
+        "75 percent",
+        "53 percent"
+      ],
+      "answers": [
+        "15 percent"
+      ],
+      "explanation": "The 15 percent figure applies to children.",
+      "evidence": "only 15% of Choctaw children have that ability",
+      "category": "detail"
+    },
+    {
+      "id": "l7",
+      "number": 7,
+      "type": "tfng",
+      "prompt": "Choctaw language classes were introduced for elementary pupils through third grade.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "The programme explicitly includes grades up to third.",
+      "evidence": "a Choctaw language program for students through 3rd grade",
+      "category": "tfng"
+    },
+    {
+      "id": "l8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "What comes before writing and grammar in the Choctaw programme?",
+      "options": [
+        "Spoken interactions",
+        "Formal translation",
+        "University entrance tests"
+      ],
+      "answers": [
+        "Spoken interactions"
+      ],
+      "explanation": "The teaching sequence starts with speech.",
+      "evidence": "students first learn about spoken interactions and exchanges",
+      "category": "detail"
+    },
+    {
+      "id": "l9",
+      "number": 9,
+      "type": "completion",
+      "prompt": "A study found that ______ percent of Navajo families speak only English at home. ONE NUMBER.",
+      "answers": [
+        "53"
+      ],
+      "maxWords": 1,
+      "explanation": "The home-language statistic is given directly.",
+      "evidence": "53 percent of Navajo families speak only English at home",
+      "category": "completion"
+    },
+    {
+      "id": "l10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "Who does Benally say should speak Navajo with young people at home?",
+      "options": [
+        "Parents and grandparents",
+        "Only school principals",
+        "Only app developers"
+      ],
+      "answers": [
+        "Parents and grandparents"
+      ],
+      "explanation": "She emphasises transmission across generations at home.",
+      "evidence": "convince parents and grandparents that it is important to be speaking Navajo",
+      "category": "detail"
+    }
+  ]
+}

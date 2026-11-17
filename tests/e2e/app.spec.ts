@@ -50,12 +50,12 @@ test('microphone records real browser container using fake test device',async({p
   await page.getByLabel('Транскрипт',{exact:true}).fill('Remote graduates need mentoring and clear working hours.');
   await page.getByRole('button',{name:'Завершить попытку'}).click();await expect(page.getByRole('heading',{name:'Ожидает проверки',exact:true})).toBeVisible();
 });
-test('three full practice exams and external references are available',async({page})=>{
+test('four full practice exams and external references are available',async({page})=>{
   await page.goto('/skills/listening');
-  await expect(page.getByRole('link',{name:'Слушать на сайте'})).toHaveCount(3);
+  await expect(page.getByRole('link',{name:'Слушать на сайте'})).toHaveCount(4);
   await expect(page.getByRole('link',{name:'Слушать у источника'})).toHaveCount(5);
   await expect(page.getByRole('link',{name:/Официальная демоверсия ВШЭ/})).toHaveAttribute('href','https://lang.hse.ru/ciele/demo');
-  await page.goto('/exams');await expect(page.getByRole('heading',{name:'3 из 30 учебных полных вариантов готовы'})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 01/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 02/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 03/})).toBeVisible();
+  await page.goto('/exams');await expect(page.getByRole('heading',{name:'4 из 30 учебных полных вариантов готовы'})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 01/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 02/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 03/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 04/})).toBeVisible();
   await page.goto('/exams/exam-02');await expect(page.getByText('Counting success on a restored reef')).toBeVisible();await expect(page.locator('fieldset')).toHaveCount(30);
 });
 test('Listening plays three recordings on site in sequence and reveals transcript after submission',async({page})=>{
