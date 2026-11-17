@@ -6,26 +6,34 @@ import type {FullExam} from '../../packages/shared/full-exam';
 import {cacheKey} from './api';
 
 type Passage=FullExam['reading']['passages'][number];
-const files=import.meta.glob('../../content/exam-drafts/reading/*.json',{eager:true,import:'default'}) as Record<string,Passage>;
-const grouped=new Map<string,Passage[]>();
-for(const [file,passage] of Object.entries(files)){
+const files=import.meta.glob('../../content/exam-drafts/reading/*.json',{import:'default'}) as Record<string,()=>Promise<Passage>>;
+const grouped=new Map<string,string[]>();
+for(const file of Object.keys(files)){
   const match=file.match(/(exam-\d\d)-reading-[1-3]\.json$/);
   if(!match)continue;
   const parts=grouped.get(match[1])??[];
-  parts.push(passage);grouped.set(match[1],parts);
+  parts.push(file);grouped.set(match[1],parts);
 }
-export const readingSections=[...grouped.entries()].map(([id,passages])=>({id,passages:passages.sort((a,b)=>a.id.localeCompare(b.id))})).filter(item=>item.passages.length===3).sort((a,b)=>a.id.localeCompare(b.id));
+export const readingSections=[...grouped.entries()].filter(([,paths])=>paths.length===3).map(([id])=>({id})).sort((a,b)=>a.id.localeCompare(b.id));
+export async function loadReadingSection(id:string){
+  const paths=grouped.get(id);
+  if(!paths||paths.length!==3)throw new Error('Секция Reading не найдена');
+  return (await Promise.all(paths.sort().map(file=>files[file]()))).sort((a,b)=>a.id.localeCompare(b.id));
+}
 const normal=(value:string)=>value.normalize('NFKC').trim().toLowerCase().replace(/\s+/g,' ');
 
 export function ReadingCards(){
-  return <section className="section-library"><div className="section-head"><div><h2>Reading · полные секции</h2><p>Три академических текста и 30 вопросов на 60 минут. Сейчас готово {readingSections.length} из 30 секций.</p></div></div><div className="exercise-grid">{readingSections.map(section=><article className="panel" key={section.id}><span className="pill">{section.id.replace('exam-','Вариант ')} · 60 мин</span><h3>{section.passages.map(p=>p.title).join(' · ')}</h3><p>Вопросы с цитатами и объяснениями откроются после завершения.</p><Link className="button primary" to={`/sections/reading/${section.id}`}>Открыть Reading <ArrowRight size={15}/></Link></article>)}</div></section>;
+  return <section className="section-library"><div className="section-head"><div><h2>Reading · полные секции</h2><p>Три академических текста и 30 вопросов на 60 минут. Сейчас готово {readingSections.length} из 30 секций.</p></div></div><div className="exercise-grid">{readingSections.map(section=><article className="panel" key={section.id}><span className="pill">{section.id.replace('exam-','Вариант ')} · 60 мин</span><h3>Три авторских текста</h3><p>Вопросы с цитатами и объяснениями откроются после завершения.</p><Link className="button primary" to={`/sections/reading/${section.id}`}>Открыть Reading <ArrowRight size={15}/></Link></article>)}</div></section>;
 }
 
 export function ReadingPractice(){
-  const {id}=useParams(),section=readingSections.find(item=>item.id===id);
-  if(!section)return <section className="panel"><h1>Секция Reading не найдена</h1><Link to="/skills/reading">К списку</Link></section>;
+  const {id}=useParams(),[passages,setPassages]=useState<Passage[]|null>(null),[error,setError]=useState('');
+  useEffect(()=>{let live=true;setPassages(null);setError('');if(!id)return;loadReadingSection(id).then(parts=>{if(live)setPassages(parts);}).catch(()=>{if(live)setError('Не удалось загрузить секцию Reading. Повторите попытку.');});return()=>{live=false;};},[id]);
+  if(!id||!readingSections.some(item=>item.id===id))return <section className="panel"><h1>Секция Reading не найдена</h1><Link to="/skills/reading">К списку</Link></section>;
+  if(error)return <section className="panel"><h1>{error}</h1><Link to="/skills/reading">К списку</Link></section>;
+  if(!passages)return <section className="panel"><h1>Загружаем Reading…</h1></section>;
   const scope=new URLSearchParams(window.location.search).get('scope')==='full'?'full':'standalone';
-  return <ReadingSession key={section.id+'-'+scope} id={section.id} passages={section.passages} scope={scope}/>;
+  return <ReadingSession key={id+'-'+scope} id={id} passages={passages} scope={scope}/>;
 }
 
 export function ReadingSession({id,passages,scope='standalone',onCompleted}:{id:string;passages:Passage[];scope?:string;onCompleted?:(score:number)=>void}){
