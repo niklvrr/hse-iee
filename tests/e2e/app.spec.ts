@@ -50,8 +50,12 @@ test('microphone records real browser container using fake test device',async({p
   await page.getByLabel('Транскрипт',{exact:true}).fill('Remote graduates need mentoring and clear working hours.');
   await page.getByRole('button',{name:'Завершить попытку'}).click();await expect(page.getByRole('heading',{name:'Ожидает проверки',exact:true})).toBeVisible();
 });
-test('listening and full simulation explicitly report content blocker',async({page})=>{
-  await page.goto('/skills/listening');await expect(page.getByRole('heading',{name:'Локальные записи пока не подготовлены'})).toBeVisible();await expect(page.getByRole('link',{name:/Официальная демоверсия ВШЭ/})).toHaveAttribute('href','https://lang.hse.ru/ciele/demo');
+test('listening offers audio practice while full simulation reports content blocker',async({page})=>{
+  await page.goto('/skills/listening');
+  await expect(page.getByRole('heading',{name:'Как тренироваться'})).toBeVisible();
+  await expect(page.getByRole('link',{name:'Слушать и выполнить задания'})).toHaveCount(5);
+  await expect(page.getByRole('link',{name:/Официальная демоверсия ВШЭ/})).toHaveAttribute('href','https://lang.hse.ru/ciele/demo');
+  await expect(page.getByText('Результаты не сохраняются в истории приложения',{exact:false})).toBeVisible();
   await page.goto('/exams');await expect(page.getByRole('heading',{name:'0 из 30 полных вариантов готовы'})).toBeVisible();await expect(page.getByRole('button',{name:/Начать экзамен/})).toHaveCount(0);
 });
 test('backup download, verification and restore with confirmation',async({page})=>{
