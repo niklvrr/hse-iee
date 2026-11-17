@@ -1,0 +1,178 @@
+{
+  "id": "listening-2",
+  "title": "Mount Rainier and Its Glaciers",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2016/04/22/0b283e3f-27c8-4944-af29-616528ec8da7_hq.mp3?download=1",
+  "audioSha256": "0445f6da56417dd54eade4ec51ae949fc8f58aab1f7e09f2d7efce5adfc8f787",
+  "durationSeconds": 418.482,
+  "transcriptFile": "exam-05-listening-2.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/americas-national-parks-mount-rainier-national-park-washington/3297148.html",
+    "attribution": "Ashley Thompson, adapted from VOA Learning English archives. Audio and transcript: VOA Learning English; reused with credit under VOA's public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "In which U.S. state is Mount Rainier National Park?",
+      "options": [
+        "Washington",
+        "Oregon",
+        "Alaska"
+      ],
+      "answers": [
+        "Washington"
+      ],
+      "explanation": "The introduction names Washington.",
+      "evidence": "Mount Rainier National Park in Washington state",
+      "category": "detail"
+    },
+    {
+      "id": "l12",
+      "number": 12,
+      "type": "completion",
+      "prompt": "Mount Rainier rises more than ______ metres above sea level. ONE NUMBER.",
+      "answers": [
+        "4,300",
+        "4300"
+      ],
+      "maxWords": 1,
+      "explanation": "The height is stated near the beginning.",
+      "evidence": "more than 4,300 meters above sea level",
+      "category": "completion"
+    },
+    {
+      "id": "l13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "How many major rivers are formed by the mountain's glacial meltwater?",
+      "options": [
+        "Six",
+        "Two",
+        "Ten"
+      ],
+      "answers": [
+        "Six"
+      ],
+      "explanation": "The programme names six rivers.",
+      "evidence": "Its glacial meltwater forms six major rivers",
+      "category": "detail"
+    },
+    {
+      "id": "l14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "Who named the mountain after a navy friend?",
+      "options": [
+        "George Vancouver",
+        "William McKinley",
+        "Hazard Stevens"
+      ],
+      "answers": [
+        "George Vancouver"
+      ],
+      "explanation": "Vancouver named it for Peter Rainier.",
+      "evidence": "British explorer George Vancouver",
+      "category": "detail"
+    },
+    {
+      "id": "l15",
+      "number": 15,
+      "type": "tfng",
+      "prompt": "Mount Rainier is described as an inactive rock with no volcanic heat.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The speaker calls it a sleeping volcano with heat and steam.",
+      "evidence": "It is a sleeping volcano. Steam and heat often rise",
+      "category": "tfng"
+    },
+    {
+      "id": "l16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "Who became the first woman known to reach the summit?",
+      "options": [
+        "Fay Fuller",
+        "Caty Weaver",
+        "Ashley Thompson"
+      ],
+      "answers": [
+        "Fay Fuller"
+      ],
+      "explanation": "The report identifies the schoolteacher.",
+      "evidence": "Her name was Fay Fuller",
+      "category": "detail"
+    },
+    {
+      "id": "l17",
+      "number": 17,
+      "type": "completion",
+      "prompt": "The mountain became a national park in ______. ONE NUMBER.",
+      "answers": [
+        "1899"
+      ],
+      "maxWords": 1,
+      "explanation": "The law was signed in March of that year.",
+      "evidence": "In March of 1899",
+      "category": "completion"
+    },
+    {
+      "id": "l18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "What share of annual climbers reach the top successfully?",
+      "options": [
+        "About half",
+        "Almost all",
+        "Fewer than one in a hundred"
+      ],
+      "answers": [
+        "About half"
+      ],
+      "explanation": "The National Park Service estimate is about half.",
+      "evidence": "only about half of the climbers successfully reach the top",
+      "category": "detail"
+    },
+    {
+      "id": "l19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "What might a volcanic eruption rapidly melt?",
+      "options": [
+        "The mountain's glaciers",
+        "All nearby buildings",
+        "The park's roads"
+      ],
+      "answers": [
+        "The mountain's glaciers"
+      ],
+      "explanation": "The report discusses ice melting from volcanic heat.",
+      "evidence": "melt the rivers of ice that are part of the mountain",
+      "category": "detail"
+    },
+    {
+      "id": "l20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What could melting ice create?",
+      "options": [
+        "Rivers of mud and rock",
+        "New coral reefs",
+        "A dry valley"
+      ],
+      "answers": [
+        "Rivers of mud and rock"
+      ],
+      "explanation": "The hazard is a flow of mud and rock.",
+      "evidence": "produce flowing rivers of mud and rock",
+      "category": "detail"
+    }
+  ]
+}

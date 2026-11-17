@@ -1,0 +1,178 @@
+{
+  "id": "reading-2",
+  "title": "What a weather balloon brings back",
+  "text": "A. A weather report at ground level tells us only part of the atmospheric story. Air higher above us may be colder, drier or moving in a different direction. Forecasts therefore need measurements through a deep column of air. One way to obtain them is to release a balloon carrying a small instrument package called a radiosonde. The package rises through the atmosphere while sending observations back to a station on the ground.\n\nB. A radiosonde measures temperature, pressure and humidity as it climbs. A battery-powered radio transmitter sends the measurements to a receiver. Tracking the instrument's position with GPS also helps estimate the speed and direction of winds at different heights. The balloon is therefore more than a floating thermometer: it provides a vertical profile of several conditions that influence weather.\n\nC. A profile is valuable because conditions change with altitude. Imagine two days with similar temperatures at a town's surface. On one day, air above the town may be stable; on the other, moisture and wind higher up may favour a storm. A single ground reading would hide that difference. The balloon's sequence of measurements helps forecasters see how layers of air relate, though it is still only one sample along a moving path.\n\nD. During a flight, the package crosses the lower atmosphere and can reach the stratosphere. The balloon expands as outside pressure decreases. Eventually it bursts and the instrument returns toward Earth, usually under a small parachute. A recovered package is a reminder that the data came from a physical journey, not a computer drawing. The exact path depends on the winds it encountered.\n\nE. Forecasters combine radiosonde reports with surface stations, satellites and other observations. A weather model uses these inputs to estimate how atmospheric conditions may develop. If one balloon misses a local feature, other instruments may help fill the gap. Conversely, satellite images alone may not supply the same direct vertical measurements. The sources of data complement one another rather than producing a perfect forecast independently.\n\nF. Upper-air observations are also useful when studying how the atmosphere changes over many years, provided instruments and methods are compared carefully. A trend cannot be inferred from one dramatic balloon flight. The lasting value of the radiosonde lies in repeated, well described measurements: they connect the air near the ground with conditions high above it and give forecasters a more complete starting point.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.noaa.gov/jetstream/upperair/radiosondes",
+    "attribution": "Original project passage informed by NOAA's guide to radiosondes and upper-air observations. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "What does a radiosonde travel with?",
+      "options": [
+        "A weather balloon",
+        "A submarine",
+        "A railway carriage"
+      ],
+      "answers": [
+        "A weather balloon"
+      ],
+      "explanation": "Paragraph A describes the package's carrier.",
+      "evidence": "a balloon carrying a small instrument package called a radiosonde",
+      "category": "detail"
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "tfng",
+      "prompt": "Ground-level weather measurements describe the entire atmosphere.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The opening says they tell only part of the story.",
+      "evidence": "only part of the atmospheric story",
+      "category": "tfng"
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "Which group of properties does a radiosonde measure directly as it climbs?",
+      "options": [
+        "Temperature, pressure and humidity",
+        "Traffic, noise and sunlight",
+        "Soil chemistry and ocean salinity"
+      ],
+      "answers": [
+        "Temperature, pressure and humidity"
+      ],
+      "explanation": "The measurements are listed in paragraph B.",
+      "evidence": "measures temperature, pressure and humidity",
+      "category": "detail"
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "completion",
+      "prompt": "The package sends readings through a battery-powered radio ______. ONE WORD.",
+      "answers": [
+        "transmitter"
+      ],
+      "maxWords": 1,
+      "explanation": "The transmission device is named.",
+      "evidence": "battery-powered radio transmitter",
+      "category": "completion"
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "What does GPS tracking help estimate?",
+      "options": [
+        "Winds at different heights",
+        "The age of clouds",
+        "How many balloons have ever flown"
+      ],
+      "answers": [
+        "Winds at different heights"
+      ],
+      "explanation": "Position changes provide wind information.",
+      "evidence": "estimate the speed and direction of winds at different heights",
+      "category": "detail"
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "Why is a vertical profile useful?",
+      "options": [
+        "Conditions change with altitude",
+        "Air is identical at every height",
+        "Only surface temperature controls storms"
+      ],
+      "answers": [
+        "Conditions change with altitude"
+      ],
+      "explanation": "Paragraph C compares contrasting upper-air conditions.",
+      "evidence": "conditions change with altitude",
+      "category": "detail"
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "tfng",
+      "prompt": "One balloon flight samples every point in the surrounding region.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage calls it one moving-path sample.",
+      "evidence": "only one sample along a moving path",
+      "category": "tfng"
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "What causes the balloon to expand during ascent?",
+      "options": [
+        "Lower outside pressure",
+        "A larger battery",
+        "More rain at ground level"
+      ],
+      "answers": [
+        "Lower outside pressure"
+      ],
+      "explanation": "Paragraph D identifies falling external pressure.",
+      "evidence": "outside pressure decreases",
+      "category": "detail"
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "How do satellite observations and radiosondes relate?",
+      "options": [
+        "They complement each other",
+        "They always provide identical information",
+        "The radiosonde replaces every satellite"
+      ],
+      "answers": [
+        "They complement each other"
+      ],
+      "explanation": "The passage describes combined evidence.",
+      "evidence": "The sources of data complement one another",
+      "category": "detail"
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "Why are repeated measurements important for long-term study?",
+      "options": [
+        "One flight cannot establish a trend",
+        "Every flight follows the same path",
+        "A balloon never reaches high altitude"
+      ],
+      "answers": [
+        "One flight cannot establish a trend"
+      ],
+      "explanation": "The conclusion rejects trend claims from one event.",
+      "evidence": "A trend cannot be inferred from one dramatic balloon flight",
+      "category": "detail"
+    }
+  ]
+}
