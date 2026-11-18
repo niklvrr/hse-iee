@@ -1,0 +1,182 @@
+{
+  "id": "reading-3",
+  "title": "Learning online after sixty",
+  "text": "A. A city library announces a self-paced digital course for older residents. The lessons are available at any hour, but the people they are meant to help may not yet feel confident using the website. One person does not know how to create an account; another can open a video but cannot find the captions. Flexible timing is useful only after the first barriers to entry have been removed.\n\nB. In 2026 the UNESCO Institute for Lifelong Learning described online modules for city officials working on digital inclusion for older adults. The modules were based on international research and examples. Their intended learners are city representatives and practitioners, not older residents themselves. That distinction matters: a course about designing access does not by itself provide access to every person who needs it.\n\nC. A local programme can begin with a short, supported first session. A volunteer or librarian helps each learner sign in, adjust text size and find a lesson. The learner then practises the same steps alone. A printed card with the steps provides a reminder at home. The goal is not to keep the helper beside the learner forever, but to make independent use possible.\n\nD. Course design should allow more than one route through the material. Some adults prefer to read; others need audio or a demonstration. A video without captions can exclude someone with hearing loss. A page that depends on precise mouse movement can be difficult for a person with limited hand control. Simple navigation and clear labels help many learners, not only older ones.\n\nE. Support must continue after registration. If a password fails on the second week, the learner needs a way back that does not require another complicated login. A telephone number or a staffed library desk can solve a small problem before it ends participation. Providers can also ask which lesson people could not finish and why, instead of treating every unfinished course as lack of motivation.\n\nF. The value of online study for older adults lies in choice, confidence and access to everyday services. It should be measured by what learners can do after the course, not only by certificates issued. A flexible course succeeds when people can enter it, return to it and use what they learned without constant help.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.uil.unesco.org/en/articles/new-online-course-helps-cities-advance-digital-learning-older-adults",
+    "attribution": "Original project passage informed by the linked source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "Why may flexible hours be insufficient at first?",
+      "answers": [
+        "Learners may face entry barriers"
+      ],
+      "explanation": "The passage says: \"first barriers to entry have been removed\".",
+      "evidence": "first barriers to entry have been removed",
+      "category": "detail",
+      "options": [
+        "Learners may face entry barriers",
+        "The course has too many classrooms",
+        "Libraries close early"
+      ]
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "Who are the intended learners of the UNESCO modules?",
+      "answers": [
+        "City officials and practitioners"
+      ],
+      "explanation": "The passage says: \"city representatives and practitioners\".",
+      "evidence": "city representatives and practitioners",
+      "category": "detail",
+      "options": [
+        "City officials and practitioners",
+        "Only older residents",
+        "Primary-school children"
+      ]
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "What does a course about access fail to guarantee by itself?",
+      "answers": [
+        "Actual access for every resident"
+      ],
+      "explanation": "The passage says: \"does not by itself provide access to every person\".",
+      "evidence": "does not by itself provide access to every person",
+      "category": "detail",
+      "options": [
+        "Actual access for every resident",
+        "Research examples",
+        "A course certificate"
+      ]
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "What can happen in a supported first session?",
+      "answers": [
+        "Practice signing in and using a lesson"
+      ],
+      "explanation": "The passage says: \"helps each learner sign in\".",
+      "evidence": "helps each learner sign in",
+      "category": "detail",
+      "options": [
+        "Practice signing in and using a lesson",
+        "Only final testing",
+        "A paid interview"
+      ]
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "Why give a learner a printed card?",
+      "answers": [
+        "To remind them of the steps"
+      ],
+      "explanation": "The passage says: \"provides a reminder at home\".",
+      "evidence": "provides a reminder at home",
+      "category": "detail",
+      "options": [
+        "To remind them of the steps",
+        "To replace the whole course",
+        "To advertise the library"
+      ]
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "What does the programme aim to make possible?",
+      "answers": [
+        "Independent use"
+      ],
+      "explanation": "The passage says: \"make independent use possible\".",
+      "evidence": "make independent use possible",
+      "category": "detail",
+      "options": [
+        "Independent use",
+        "Permanent dependence on helpers",
+        "Only classroom study"
+      ]
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "Who might be excluded by a video without captions?",
+      "answers": [
+        "A learner with hearing loss"
+      ],
+      "explanation": "The passage says: \"exclude someone with hearing loss\".",
+      "evidence": "exclude someone with hearing loss",
+      "category": "detail",
+      "options": [
+        "A learner with hearing loss",
+        "A learner with a slow printer",
+        "Every teacher"
+      ]
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "What can help after a password problem?",
+      "answers": [
+        "A phone line or staffed desk"
+      ],
+      "explanation": "The passage says: \"A telephone number or a staffed library desk\".",
+      "evidence": "A telephone number or a staffed library desk",
+      "category": "detail",
+      "options": [
+        "A phone line or staffed desk",
+        "A new exam fee",
+        "Deleting the account"
+      ]
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "Why should providers ask about unfinished lessons?",
+      "answers": [
+        "To find practical barriers"
+      ],
+      "explanation": "The passage says: \"which lesson people could not finish and why\".",
+      "evidence": "which lesson people could not finish and why",
+      "category": "detail",
+      "options": [
+        "To find practical barriers",
+        "To blame learners",
+        "To remove all lessons"
+      ]
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What is a stronger success measure than certificate counts?",
+      "answers": [
+        "What learners can do afterward"
+      ],
+      "explanation": "The passage says: \"what learners can do after the course\".",
+      "evidence": "what learners can do after the course",
+      "category": "detail",
+      "options": [
+        "What learners can do afterward",
+        "The number of advertisements",
+        "Video length"
+      ]
+    }
+  ]
+}

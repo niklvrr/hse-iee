@@ -1,0 +1,182 @@
+{
+  "id": "reading-3",
+  "title": "Clean air inside a classroom",
+  "text": "A. A classroom can look clean while its air contains dust, moisture or chemicals from cleaning products. A pleasant smell is not a reliable test. Students and teachers spend many hours indoors, so a school needs a plan for where pollutants come from and how air moves through the building. Opening a window may help at some times, but it may be unwise when smoke or heavy traffic pollution is outside.\n\nB. The United States Environmental Protection Agency's 2026 guidance for healthier schools begins with controlling sources. That can mean fixing a leak before mould grows, storing chemicals properly and choosing a less harmful cleaning method. If a source remains, a larger fan may only move the problem around. Source control should therefore be considered before adding equipment.\n\nC. Ventilation brings outdoor air into a building and removes stale indoor air. It depends on working systems, clear air intakes and maintenance. A blocked vent or a poorly fitted filter may reduce the benefit. Staff need a schedule for inspections rather than waiting until someone complains. A building can have good equipment on paper and still perform badly if it is not cared for.\n\nD. Filtration can supplement source control and ventilation. EPA advises choosing filters that the heating and cooling system can handle; a high-rated filter that blocks airflow is not automatically an improvement. Portable cleaners may help in rooms that need extra support, but the device should fit the room's size and use proven technology. Some devices produce ozone, creating a new concern instead of solving the old one.\n\nE. Monitoring and feedback are useful, but a single sensor reading should not stand in for a full inspection. A teacher can report a persistent smell, condensation or a room that is always stuffy. Facilities staff can then check the source, ventilation and moisture together. Explaining what was found builds trust and helps people understand why one measure was chosen.\n\nF. Healthy classroom air is a continuing task. Schools need to prevent pollution, maintain airflow and check whether their actions worked. Buying a cleaner is one possible step, not a complete plan. The most reliable approach joins building maintenance with clear reporting from the people who use the rooms each day.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.epa.gov/system/files/documents/2026-05/sensible-steps-to-healthier-school-environments-may-2026.pdf",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "Why is a pleasant smell an unreliable test?",
+      "answers": [
+        "Pollutants may still be present"
+      ],
+      "explanation": "The passage says: \"A pleasant smell is not a reliable test\".",
+      "evidence": "A pleasant smell is not a reliable test",
+      "category": "detail",
+      "options": [
+        "Pollutants may still be present",
+        "It proves ventilation works",
+        "It removes dust"
+      ]
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "What does the EPA guidance put first?",
+      "answers": [
+        "Controlling pollution sources"
+      ],
+      "explanation": "The passage says: \"begins with controlling sources\".",
+      "evidence": "begins with controlling sources",
+      "category": "detail",
+      "options": [
+        "Controlling pollution sources",
+        "Buying new computers",
+        "Closing all windows"
+      ]
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "Why fix a leak quickly?",
+      "answers": [
+        "To prevent mould"
+      ],
+      "explanation": "The passage says: \"before mould grows\".",
+      "evidence": "before mould grows",
+      "category": "detail",
+      "options": [
+        "To prevent mould",
+        "To increase noise",
+        "To raise room temperature"
+      ]
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "What does ventilation bring into a building?",
+      "answers": [
+        "Outdoor air"
+      ],
+      "explanation": "The passage says: \"brings outdoor air into a building\".",
+      "evidence": "brings outdoor air into a building",
+      "category": "detail",
+      "options": [
+        "Outdoor air",
+        "Only dust",
+        "Cleaning chemicals"
+      ]
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "Why inspect systems regularly?",
+      "answers": [
+        "Equipment can fail in use"
+      ],
+      "explanation": "The passage says: \"a schedule for inspections\".",
+      "evidence": "a schedule for inspections",
+      "category": "detail",
+      "options": [
+        "Equipment can fail in use",
+        "All filters last forever",
+        "Sensors replace maintenance"
+      ]
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "Can a very restrictive filter always improve air?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says: \"blocks airflow is not automatically an improvement\".",
+      "evidence": "blocks airflow is not automatically an improvement",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes",
+        "Only in winter"
+      ]
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "How should a portable cleaner be chosen?",
+      "answers": [
+        "For room size and proven technology"
+      ],
+      "explanation": "The passage says: \"fit the room's size and use proven technology\".",
+      "evidence": "fit the room's size and use proven technology",
+      "category": "detail",
+      "options": [
+        "For room size and proven technology",
+        "Only by its color",
+        "Only by price"
+      ]
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "What can ozone-producing devices do?",
+      "answers": [
+        "Create a new air concern"
+      ],
+      "explanation": "The passage says: \"Some devices produce ozone\".",
+      "evidence": "Some devices produce ozone",
+      "category": "detail",
+      "options": [
+        "Create a new air concern",
+        "Guarantee clean air",
+        "Fix a leak"
+      ]
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "What can a teacher report?",
+      "answers": [
+        "Persistent smells or condensation"
+      ],
+      "explanation": "The passage says: \"persistent smell, condensation\".",
+      "evidence": "persistent smell, condensation",
+      "category": "detail",
+      "options": [
+        "Persistent smells or condensation",
+        "Only exam scores",
+        "Only outdoor traffic"
+      ]
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "Why is buying one cleaner insufficient?",
+      "answers": [
+        "Air quality needs ongoing maintenance"
+      ],
+      "explanation": "The passage says: \"not a complete plan\".",
+      "evidence": "not a complete plan",
+      "category": "detail",
+      "options": [
+        "Air quality needs ongoing maintenance",
+        "Cleaners never work",
+        "Schools need no ventilation"
+      ]
+    }
+  ]
+}

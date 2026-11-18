@@ -1,0 +1,182 @@
+{
+  "id": "reading-1",
+  "title": "The farm inside the city",
+  "text": "A. A visitor may imagine urban farming as a few boxes of vegetables on a roof. In practice, food production in and around a city takes many forms. A community garden may supply neighbours with herbs; a larger site outside the centre may grow crops for a local market. Some projects also process, distribute or sell what they grow. The location alone does not tell us the scale or purpose of the work.\n\nB. The Food and Agriculture Organization uses the term urban and peri-urban agriculture for production and related activities within cities and their surrounding regions. 'Peri-urban' refers to the area around a city, where land may be less crowded but connected to city markets. This wider definition matters because a food system includes transport, storage and sales, not only planting. A tomato harvested nearby helps little if it spoils before reaching a buyer.\n\nC. Advocates sometimes claim that every empty plot should become a farm. Land has competing uses. A small plot might be needed for housing, a public path or flood protection. A garden can still be valuable for learning and social contact even if its harvest is too small to feed a district. A city should state which result it expects rather than counting every green plot as a solution to food insecurity.\n\nD. Water and labour also matter. Crops need a reliable supply in dry periods, and someone must maintain the site when the first enthusiastic group moves away. A school garden may depend on teachers during term time and need another arrangement over the summer. A commercial farm may need buyers and a predictable route to market. These practical details decide whether a project lasts.\n\nE. The effect on prices is not automatic. Food grown close to consumers may avoid some travel, but city land, water and labour can be expensive. A local product can cost more than food brought from a larger farm. This does not make it worthless; freshness, training or employment may justify the effort. It does mean that 'local' is not the same as 'cheap'.\n\nF. Good planning asks what the project will produce, who will benefit and how it will be maintained. Urban farming can contribute to a broader food system without replacing regional farms or ordinary food shops. Its strongest role differs from place to place, and the measure of success should match that role.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.fao.org/urban-peri-urban-agriculture/en/",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "Does urban farming refer only to roof boxes?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says: \"takes many forms\".",
+      "evidence": "takes many forms",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes",
+        "Only in winter"
+      ]
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "What does peri-urban describe?",
+      "answers": [
+        "Areas around a city"
+      ],
+      "explanation": "The passage says: \"the area around a city\".",
+      "evidence": "the area around a city",
+      "category": "detail",
+      "options": [
+        "Areas around a city",
+        "The centre of a roof",
+        "A distant ocean"
+      ]
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "Why include storage and sales in a food-system view?",
+      "answers": [
+        "Harvest must reach buyers"
+      ],
+      "explanation": "The passage says: \"includes transport, storage and sales\".",
+      "evidence": "includes transport, storage and sales",
+      "category": "detail",
+      "options": [
+        "Harvest must reach buyers",
+        "They replace all planting",
+        "They prove a crop is cheap"
+      ]
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "Why might an empty plot not become a farm?",
+      "answers": [
+        "Land has competing uses"
+      ],
+      "explanation": "The passage says: \"Land has competing uses\".",
+      "evidence": "Land has competing uses",
+      "category": "detail",
+      "options": [
+        "Land has competing uses",
+        "No plants grow in cities",
+        "Markets cannot open"
+      ]
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "Can a small garden be valuable without feeding a district?",
+      "answers": [
+        "Yes"
+      ],
+      "explanation": "The passage says: \"valuable for learning and social contact\".",
+      "evidence": "valuable for learning and social contact",
+      "category": "detail",
+      "options": [
+        "Yes",
+        "No",
+        "Only if it is commercial"
+      ]
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "What can threaten a school garden in summer?",
+      "answers": [
+        "Lack of maintenance"
+      ],
+      "explanation": "The passage says: \"need another arrangement over the summer\".",
+      "evidence": "need another arrangement over the summer",
+      "category": "detail",
+      "options": [
+        "Lack of maintenance",
+        "Too many teachers",
+        "A short harvest"
+      ]
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "What does a commercial farm need beyond crops?",
+      "answers": [
+        "Buyers and a market route"
+      ],
+      "explanation": "The passage says: \"buyers and a predictable route to market\".",
+      "evidence": "buyers and a predictable route to market",
+      "category": "detail",
+      "options": [
+        "Buyers and a market route",
+        "Only a roof",
+        "A school timetable"
+      ]
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "Is local produce always cheaper?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says that local food is not necessarily cheap.",
+      "evidence": "not the same as 'cheap'",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes",
+        "Only if it is fresh"
+      ]
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "What could justify a higher local price?",
+      "answers": [
+        "Training or employment benefits"
+      ],
+      "explanation": "The passage says: \"training or employment\".",
+      "evidence": "training or employment",
+      "category": "detail",
+      "options": [
+        "Training or employment benefits",
+        "A longer supply chain",
+        "Unused land"
+      ]
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What should a project's success measure match?",
+      "answers": [
+        "Its intended role"
+      ],
+      "explanation": "The passage says: \"the measure of success should match that role\".",
+      "evidence": "the measure of success should match that role",
+      "category": "detail",
+      "options": [
+        "Its intended role",
+        "Only its area",
+        "Only its name"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": "reading-1",
+  "title": "The discussion board that earns its place",
+  "text": "A. An online course can deliver a lecture at any hour, but a lecture alone does not tell a teacher whether students have understood it. Many courses add a discussion board. If the only instruction is to write a comment before Friday, students may post brief answers that nobody reads. The board then becomes an attendance record rather than a place to test ideas. A useful discussion needs a question that connects to the course goal and a reason for participants to respond to one another.\n\nB. A 2024 study of adult learners examined four kinds of discussion activity in a fully asynchronous course. The activities included video-based text discussion, student-generated cases, memes made by students and debate. The researchers reported that each encouraged interaction in a different way. Participants judged the student-generated case activity the most effective of the four, while debate was rated the least effective. That result describes the study setting; it is not a rule that every debate in every online class will fail.\n\nC. A case gives learners a problem to work through. In a course for new managers, one participant might describe a conflict over a work schedule. Others can ask what information is missing and suggest a response. The author can then explain which advice could be used. This exchange requires more thought than repeating a definition. It also lets adults connect study to situations they recognize from work or family life.\n\nD. Asynchronous discussion offers flexibility because people need not be online together. It also has a cost: a question can sit unanswered for days. The teacher can reduce that delay by setting a response window and by showing what a helpful reply looks like. Students still need enough time to read and think. Too many required posts can turn conversation into a race to meet a number.\n\nE. The format of a task matters less than its purpose. A short video can provide a common example; a written case can invite several solutions. A meme may be memorable but should not be used merely because it is fashionable. The teacher should ask what thinking the task is meant to reveal and whether a learner with a slow connection can take part.\n\nF. Completion rates alone cannot show whether a discussion worked. A course may retain students who still feel isolated or confused. Teachers can read the exchanges, ask learners what helped and compare later work with the ideas discussed. A good board has a clear task, timely replies and evidence that learners changed or sharpened their thinking.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://eric.ed.gov/?ff1=subAdult+Students&id=EJ1417634&q=source%3A%22Journal+of+Continuing+Higher+Education%22",
+    "attribution": "Original project passage informed by the linked source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "What can an unguided course forum become?",
+      "answers": [
+        "An attendance record"
+      ],
+      "explanation": "The passage says: \"an attendance record rather than a place to test ideas\".",
+      "evidence": "an attendance record rather than a place to test ideas",
+      "category": "detail",
+      "options": [
+        "An attendance record",
+        "A laboratory",
+        "A library"
+      ]
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "Which activity did the adult learners rate most effective?",
+      "answers": [
+        "Student-generated cases"
+      ],
+      "explanation": "The passage says: \"student-generated case activity the most effective\".",
+      "evidence": "student-generated case activity the most effective",
+      "category": "detail",
+      "options": [
+        "Student-generated cases",
+        "Debate",
+        "Timed quizzes"
+      ]
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "Which activity was rated least effective in the study?",
+      "answers": [
+        "Debate"
+      ],
+      "explanation": "The passage says: \"debate was rated the least effective\".",
+      "evidence": "debate was rated the least effective",
+      "category": "detail",
+      "options": [
+        "Debate",
+        "Student-generated cases",
+        "Video lectures"
+      ]
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "Why should the study result not be treated as universal?",
+      "answers": [
+        "It describes one setting"
+      ],
+      "explanation": "The passage says: \"describes the study setting\".",
+      "evidence": "describes the study setting",
+      "category": "detail",
+      "options": [
+        "It describes one setting",
+        "It used no adults",
+        "It examined no discussions"
+      ]
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "What can a workplace case invite students to do?",
+      "answers": [
+        "Explore a realistic problem"
+      ],
+      "explanation": "The passage says: \"gives learners a problem to work through\".",
+      "evidence": "gives learners a problem to work through",
+      "category": "detail",
+      "options": [
+        "Explore a realistic problem",
+        "Memorize only a definition",
+        "Avoid replying to peers"
+      ]
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "What is a benefit of asynchronous discussion?",
+      "answers": [
+        "People can join at different times"
+      ],
+      "explanation": "The passage says: \"people need not be online together\".",
+      "evidence": "people need not be online together",
+      "category": "detail",
+      "options": [
+        "People can join at different times",
+        "Everyone must join live",
+        "No teacher is needed"
+      ]
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "What is one risk of asynchronous discussion?",
+      "answers": [
+        "A question may remain unanswered"
+      ],
+      "explanation": "The passage says: \"a question can sit unanswered for days\".",
+      "evidence": "a question can sit unanswered for days",
+      "category": "detail",
+      "options": [
+        "A question may remain unanswered",
+        "All comments disappear",
+        "Video cannot be used"
+      ]
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "What can a teacher demonstrate to improve replies?",
+      "answers": [
+        "A helpful example"
+      ],
+      "explanation": "The passage says: \"showing what a helpful reply looks like\".",
+      "evidence": "showing what a helpful reply looks like",
+      "category": "detail",
+      "options": [
+        "A helpful example",
+        "A faster router",
+        "A compulsory meme"
+      ]
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "Why can too many required posts hurt discussion?",
+      "answers": [
+        "They reward counting over conversation"
+      ],
+      "explanation": "The passage says: \"turn conversation into a race to meet a number\".",
+      "evidence": "turn conversation into a race to meet a number",
+      "category": "detail",
+      "options": [
+        "They reward counting over conversation",
+        "They reduce all reading",
+        "They ban cases"
+      ]
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What should evaluation examine beyond completion?",
+      "answers": [
+        "Whether ideas developed"
+      ],
+      "explanation": "The passage says: \"changed or sharpened their thinking\".",
+      "evidence": "changed or sharpened their thinking",
+      "category": "detail",
+      "options": [
+        "Whether ideas developed",
+        "Only login totals",
+        "Only course fees"
+      ]
+    }
+  ]
+}

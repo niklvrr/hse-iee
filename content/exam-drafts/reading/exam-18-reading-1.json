@@ -1,0 +1,182 @@
+{
+  "id": "reading-1",
+  "title": "A clean-looking sky can mislead",
+  "text": "A. People often judge air quality by looking out of a window. A brown cloud can be a warning, but a blue sky does not prove that the air is harmless. Some pollutants are too small or too dispersed to see. Their concentration also changes during the day and from one street to another. A resident deciding whether to exercise outdoors therefore needs more than a visual impression.\n\nB. The World Health Organization's 2021 air quality guidelines discuss six major pollutants. They include fine and coarse particulate matter, ground-level ozone, nitrogen dioxide, sulfur dioxide and carbon monoxide. These substances have different sources and effects. Fine particles can travel deep into the lungs; ozone is formed by chemical reactions in sunlight rather than simply leaving one pipe. A single description such as 'dirty air' hides these differences.\n\nC. The guidelines give health-based levels for both long and short periods of exposure. This distinction matters because a brief smoky day and years of moderate pollution are different problems. A person can avoid a strenuous run during a bad afternoon, but only cleaner transport, industry and heating can change a neighbourhood's average exposure over years. Personal choices and public policy answer different parts of the problem.\n\nD. WHO also provides interim targets. These allow places with high pollution to set steps toward lower concentrations instead of pretending that a difficult final target can be reached immediately. The guideline values themselves are not legally binding. Governments may use them to inform laws, but a country must decide how its own monitoring and enforcement will work.\n\nE. A good monitoring network needs careful placement. A sensor beside a busy road may show higher readings than one in a quiet park. Neither reading alone describes the entire city. Reports should explain where data came from, which pollutant was measured and how long the average covers. Otherwise two numbers that look comparable may describe different conditions.\n\nF. Clear information helps residents, but it should not place the whole burden on them. A warning can guide a day's activity. Sustained improvement requires reducing emissions at their sources and checking whether the changes reach people who live near traffic or other major sources.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.who.int/publications/b/59593",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "Why can a blue sky give false reassurance?",
+      "answers": [
+        "Some pollutants are invisible"
+      ],
+      "explanation": "The passage says: \"a blue sky does not prove that the air is harmless\".",
+      "evidence": "a blue sky does not prove that the air is harmless",
+      "category": "detail",
+      "options": [
+        "Some pollutants are invisible",
+        "All clean air is brown",
+        "Ozone is always visible"
+      ]
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "How many major pollutants are discussed in the WHO guidelines?",
+      "answers": [
+        "Six"
+      ],
+      "explanation": "The passage says: \"six major pollutants\".",
+      "evidence": "six major pollutants",
+      "category": "detail",
+      "options": [
+        "Six",
+        "Three",
+        "Ten"
+      ]
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "Which pollutant can form in sunlight?",
+      "answers": [
+        "Ozone"
+      ],
+      "explanation": "The passage says: \"ozone is formed by chemical reactions in sunlight\".",
+      "evidence": "ozone is formed by chemical reactions in sunlight",
+      "category": "detail",
+      "options": [
+        "Ozone",
+        "Carbon monoxide",
+        "Coarse dust"
+      ]
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "What can fine particles do?",
+      "answers": [
+        "Travel deep into the lungs"
+      ],
+      "explanation": "The passage says: \"travel deep into the lungs\".",
+      "evidence": "travel deep into the lungs",
+      "category": "detail",
+      "options": [
+        "Travel deep into the lungs",
+        "Always remain on windows",
+        "Turn into rain instantly"
+      ]
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "Why do the guidelines give short and long exposure levels?",
+      "answers": [
+        "Exposure times pose different problems"
+      ],
+      "explanation": "The passage says: \"both long and short periods of exposure\".",
+      "evidence": "both long and short periods of exposure",
+      "category": "detail",
+      "options": [
+        "Exposure times pose different problems",
+        "All pollution lasts one hour",
+        "Only annual averages matter"
+      ]
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "What can a person change on a bad afternoon?",
+      "answers": [
+        "Strenuous outdoor activity"
+      ],
+      "explanation": "The passage says: \"avoid a strenuous run during a bad afternoon\".",
+      "evidence": "avoid a strenuous run during a bad afternoon",
+      "category": "detail",
+      "options": [
+        "Strenuous outdoor activity",
+        "The city's industry overnight",
+        "The WHO guideline"
+      ]
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "Are WHO guideline values legally binding by themselves?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says: \"not legally binding\".",
+      "evidence": "not legally binding",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes, worldwide",
+        "Only in parks"
+      ]
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "What is the purpose of interim targets?",
+      "answers": [
+        "Provide steps toward cleaner air"
+      ],
+      "explanation": "The passage says: \"set steps toward lower concentrations\".",
+      "evidence": "set steps toward lower concentrations",
+      "category": "detail",
+      "options": [
+        "Provide steps toward cleaner air",
+        "Replace monitoring",
+        "Prove current air is safe"
+      ]
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "Why should a report name the sensor location?",
+      "answers": [
+        "Readings vary by location"
+      ],
+      "explanation": "The passage says: \"where data came from\".",
+      "evidence": "where data came from",
+      "category": "detail",
+      "options": [
+        "Readings vary by location",
+        "All sensors are identical",
+        "The location determines the color"
+      ]
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What is needed for sustained improvement?",
+      "answers": [
+        "Reducing emissions at source"
+      ],
+      "explanation": "The passage says: \"reducing emissions at their sources\".",
+      "evidence": "reducing emissions at their sources",
+      "category": "detail",
+      "options": [
+        "Reducing emissions at source",
+        "Only checking an app",
+        "Avoiding every walk"
+      ]
+    }
+  ]
+}

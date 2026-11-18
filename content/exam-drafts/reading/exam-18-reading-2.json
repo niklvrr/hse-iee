@@ -1,0 +1,182 @@
+{
+  "id": "reading-2",
+  "title": "What the air-quality number means for a run",
+  "text": "A. A runner checks an air-quality index before going out. The number is higher than yesterday's, but what should change? An index turns measurements of pollutants into a simpler public message. It can help people plan an activity, though it is not a diagnosis of any one person's health. The same reading can matter differently to a child with asthma and an adult with no breathing condition.\n\nB. The United States Air Quality Index uses categories and advice about outdoor activity. When air is good, most people can exercise as planned. As the index rises, people who are more sensitive may need to reduce long or heavy exertion. A walk can be less demanding than a fast run. Moving a workout to another time may help if conditions improve later in the day.\n\nC. Exertion matters because hard exercise usually means breathing faster and taking in more air. A short trip to a shop is not the same exposure as two hours of intense sport. Duration matters too. Advice that simply says 'go inside' may be unrealistic for a person whose job is outdoors. Employers and event organizers can change schedules and provide breaks when conditions are poor.\n\nD. The index is a summary, not a picture of every street. A nearby fire, a traffic queue or a change in wind can alter local conditions. People should look at the time and location of the reading. If a monitoring station is far away, the number may be a useful warning but less precise for the path they plan to take.\n\nE. Some people misunderstand a lower number as permission to ignore symptoms. Someone who coughs or feels short of breath should respond to what is happening to them, even if the published category is moderate. Conversely, an alarming photograph of haze does not replace a measurement. The index and personal circumstances should be considered together.\n\nF. Air-quality advice works best when it offers practical choices. Change the pace, shorten the session or choose a better time. Schools and sports clubs can plan alternatives before a polluted day arrives. The aim is to make activity safer while recognizing that many people cannot simply stop going outside.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www3.epa.gov/airnow/mobile/AQItable.htm",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "What does an air-quality index simplify?",
+      "answers": [
+        "Pollutant measurements"
+      ],
+      "explanation": "The passage says: \"turns measurements of pollutants into a simpler public message\".",
+      "evidence": "turns measurements of pollutants into a simpler public message",
+      "category": "detail",
+      "options": [
+        "Pollutant measurements",
+        "A medical diagnosis",
+        "Running speed"
+      ]
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "Can one index value affect everyone identically?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says: \"matter differently to a child with asthma\".",
+      "evidence": "matter differently to a child with asthma",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes",
+        "Only adults"
+      ]
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "Who may need to reduce heavy exertion as the index rises?",
+      "answers": [
+        "More sensitive people"
+      ],
+      "explanation": "The passage says: \"people who are more sensitive may need to reduce\".",
+      "evidence": "people who are more sensitive may need to reduce",
+      "category": "detail",
+      "options": [
+        "More sensitive people",
+        "Only professional athletes",
+        "Only drivers"
+      ]
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "Which activity is less demanding in the example?",
+      "answers": [
+        "A walk"
+      ],
+      "explanation": "The passage says: \"A walk can be less demanding\".",
+      "evidence": "A walk can be less demanding",
+      "category": "detail",
+      "options": [
+        "A walk",
+        "A fast run",
+        "Two hours of sport"
+      ]
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "Why does hard exercise change exposure?",
+      "answers": [
+        "Breathing becomes faster"
+      ],
+      "explanation": "The passage says: \"breathing faster and taking in more air\".",
+      "evidence": "breathing faster and taking in more air",
+      "category": "detail",
+      "options": [
+        "Breathing becomes faster",
+        "Air becomes heavier",
+        "The index disappears"
+      ]
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "What can outdoor employers adjust?",
+      "answers": [
+        "Schedules and breaks"
+      ],
+      "explanation": "The passage says: \"change schedules and provide breaks\".",
+      "evidence": "change schedules and provide breaks",
+      "category": "detail",
+      "options": [
+        "Schedules and breaks",
+        "The wind direction",
+        "WHO law"
+      ]
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "What might make a distant station less precise?",
+      "answers": [
+        "Local conditions vary"
+      ],
+      "explanation": "The passage says: \"monitoring station is far away\".",
+      "evidence": "monitoring station is far away",
+      "category": "detail",
+      "options": [
+        "Local conditions vary",
+        "Its screen is small",
+        "It measures no pollutants"
+      ]
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "Should a person ignore coughing because the index is moderate?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says: \"respond to what is happening to them\".",
+      "evidence": "respond to what is happening to them",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes",
+        "Only during winter"
+      ]
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "What can sports clubs prepare?",
+      "answers": [
+        "Alternatives for polluted days"
+      ],
+      "explanation": "The passage says: \"plan alternatives before a polluted day arrives\".",
+      "evidence": "plan alternatives before a polluted day arrives",
+      "category": "detail",
+      "options": [
+        "Alternatives for polluted days",
+        "Only a photo of haze",
+        "More traffic"
+      ]
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What is the aim of practical AQI advice?",
+      "answers": [
+        "Safer activity choices"
+      ],
+      "explanation": "The passage says: \"make activity safer\".",
+      "evidence": "make activity safer",
+      "category": "detail",
+      "options": [
+        "Safer activity choices",
+        "Eliminate all outdoor work",
+        "Diagnose illness"
+      ]
+    }
+  ]
+}

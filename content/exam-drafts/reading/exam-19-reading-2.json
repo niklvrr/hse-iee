@@ -1,0 +1,182 @@
+{
+  "id": "reading-2",
+  "title": "Before the first seed goes in",
+  "text": "A. A group finds a sunny vacant lot and plans a community garden. They buy seeds and collect tools. Before planting, however, they need to know what happened on the land. A former workshop or an old painted building nearby could have left contaminants in the soil. A productive-looking plant does not prove that the ground beneath it is suitable for growing food.\n\nB. The United States Department of Agriculture's National Agricultural Library recommends investigating a site's history and testing soil at new gardening locations. Lead and other heavy metals are particular concerns. Testing helps the group make a decision based on evidence instead of a guess. A single sample may not describe a large site, so the plan should reflect where people intend to plant and whether conditions vary across the lot.\n\nC. If the soil is unsuitable, the group may use raised beds with clean imported soil or containers. These methods separate roots from some risky ground, but they do not remove the need for careful design and maintenance. New soil can be contaminated later if dirty dust blows onto it. A barrier, clean paths and washing facilities may be part of the plan.\n\nD. Rules can shape the garden too. Local zoning determines where food growing is permitted and may restrict keeping animals. The group should check whether it can place beds, a shed or a water connection on the site. A permission that lasts only one year may be poor security for a project that needs several seasons to develop.\n\nE. The people who live nearby should have a say. They may want access to the harvest, space for children or a path through the lot. A garden run by a small closed group can occupy public land without serving the wider neighbourhood. Clear agreements about plots, tools and maintenance reduce disputes and make it easier for new volunteers to join.\n\nF. A safe urban garden begins with questions about soil, rules and people. Seeds are the visible part, but they are not the first decision. Taking time to learn a site's history and set responsibilities can protect both the harvest and the long-term value of the shared space.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.nal.usda.gov/farms-and-agricultural-production-systems/urban-agriculture",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "What should gardeners learn before planting on a vacant lot?",
+      "answers": [
+        "The site's history"
+      ],
+      "explanation": "The passage says: \"know what happened on the land\".",
+      "evidence": "know what happened on the land",
+      "category": "detail",
+      "options": [
+        "The site's history",
+        "Only seed prices",
+        "Only the weather"
+      ]
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "Can a healthy-looking plant prove soil is safe?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says: \"does not prove that the ground beneath it is suitable\".",
+      "evidence": "does not prove that the ground beneath it is suitable",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes",
+        "Only in sunlight"
+      ]
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "Which contaminants are a specific concern?",
+      "answers": [
+        "Lead and other heavy metals"
+      ],
+      "explanation": "The passage says: \"Lead and other heavy metals\".",
+      "evidence": "Lead and other heavy metals",
+      "category": "detail",
+      "options": [
+        "Lead and other heavy metals",
+        "Only salt",
+        "Only leaves"
+      ]
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "Why might one soil sample be insufficient?",
+      "answers": [
+        "Conditions can vary across a site"
+      ],
+      "explanation": "The passage says: \"whether conditions vary across the lot\".",
+      "evidence": "whether conditions vary across the lot",
+      "category": "detail",
+      "options": [
+        "Conditions can vary across a site",
+        "Samples never work",
+        "Plots are identical"
+      ]
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "What can gardeners use when ground soil is unsuitable?",
+      "answers": [
+        "Raised beds or containers"
+      ],
+      "explanation": "The passage says: \"raised beds with clean imported soil or containers\".",
+      "evidence": "raised beds with clean imported soil or containers",
+      "category": "detail",
+      "options": [
+        "Raised beds or containers",
+        "Only deeper holes",
+        "More fertilizer"
+      ]
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "Why is new soil not the end of safety work?",
+      "answers": [
+        "Contamination can return"
+      ],
+      "explanation": "The passage says: \"New soil can be contaminated later\".",
+      "evidence": "New soil can be contaminated later",
+      "category": "detail",
+      "options": [
+        "Contamination can return",
+        "It never holds water",
+        "It is always too cold"
+      ]
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "What does local zoning affect?",
+      "answers": [
+        "Where growing is permitted"
+      ],
+      "explanation": "The passage says: \"determines where food growing is permitted\".",
+      "evidence": "determines where food growing is permitted",
+      "category": "detail",
+      "options": [
+        "Where growing is permitted",
+        "The color of seeds",
+        "The length of summer"
+      ]
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "Why might one-year permission be difficult?",
+      "answers": [
+        "The project needs several seasons"
+      ],
+      "explanation": "The passage says: \"needs several seasons to develop\".",
+      "evidence": "needs several seasons to develop",
+      "category": "detail",
+      "options": [
+        "The project needs several seasons",
+        "All gardens last one week",
+        "No water is needed"
+      ]
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "Why include nearby residents in decisions?",
+      "answers": [
+        "The site should serve the neighbourhood"
+      ],
+      "explanation": "The passage says: \"people who live nearby should have a say\".",
+      "evidence": "people who live nearby should have a say",
+      "category": "detail",
+      "options": [
+        "The site should serve the neighbourhood",
+        "Only farmers may enter",
+        "To avoid soil tests"
+      ]
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What can reduce disputes?",
+      "answers": [
+        "Clear agreements"
+      ],
+      "explanation": "The passage says: \"Clear agreements about plots, tools and maintenance\".",
+      "evidence": "Clear agreements about plots, tools and maintenance",
+      "category": "detail",
+      "options": [
+        "Clear agreements",
+        "Unmarked plots",
+        "Closed membership"
+      ]
+    }
+  ]
+}
