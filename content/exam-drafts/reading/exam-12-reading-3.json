@@ -1,0 +1,174 @@
+{
+  "id": "reading-3",
+  "title": "How a destination talks to its visitors",
+  "text": "A. Before arriving at a historic place, a traveller may see a photograph and a promise of a memorable visit. That image may be useful, but it gives little guidance about how the place works today. A heritage site can also be a home, a place of worship or a working landscape. Communication should help visitors understand these present-day uses before they make choices that affect other people.\n\nB. A message begins with a decision about what people need to know. Site staff, local guides and residents may each notice a different problem. A guide may see groups stopping in a doorway; residents may find that late-night noise is the larger issue. UNESCO's tourism guidance recommends involving the host community and tourism businesses when deciding what to tell visitors. A rule written without this knowledge may be technically correct yet miss the behaviour that causes most harm.\n\nC. Timing can be as important as wording. A sign beside a narrow stairway reaches people after they have already entered it. Information on a booking page or transit map can allow them to choose a quieter time or an accessible route. Once on site, short signs can explain why a path is closed rather than merely ordering people away. Visitors are more likely to cooperate when they understand the purpose of a request.\n\nD. Different visitors need different formats. A long text panel may help someone who wants detailed history, while a simple map can help a person who speaks another language. A guide can answer questions that a sign cannot predict. Digital messages are useful before a trip, but a phone signal or battery cannot be assumed at every site. Managers should test whether people can find the information when they actually need it.\n\nE. Communication also shapes movement. If every advertisement shows one famous viewpoint, many people may head to that spot at the same time. A site can tell visitors about less sensitive areas and explain what they will find there. This can spread groups across a day without pretending that every part of the site can bear the same pressure. It may also let local guides share stories that a standard photograph leaves out.\n\nF. Managers should listen after sending a message. Questions from visitors can reveal unclear directions. Complaints from residents can show where a campaign has encouraged the wrong behaviour. Staff can then change the wording, placement or channel and check the effect. Communication is successful when people can make informed choices and the site remains usable for those whose lives are connected to it.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://whc.unesco.org/en/sustainabletourismtoolkit/guide5/",
+    "attribution": "Original project passage informed by the linked official guidance. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "Why can a promotional photograph be insufficient?",
+      "answers": [
+        "It says little about how the place works today"
+      ],
+      "explanation": "The passage gives the answer in the cited sentence.",
+      "evidence": "it gives little guidance about how the place works today",
+      "category": "inference",
+      "options": [
+        "It says little about how the place works today",
+        "It always shows the wrong building",
+        "It cannot be viewed before arrival"
+      ]
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "Who may notice different visitor problems?",
+      "answers": [
+        "Site staff, guides and residents"
+      ],
+      "explanation": "The passage gives the answer in the cited sentence.",
+      "evidence": "Site staff, local guides and residents may each notice a different problem",
+      "category": "detail",
+      "options": [
+        "Site staff, guides and residents",
+        "Only ticket vendors",
+        "Only first-time tourists"
+      ]
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "completion",
+      "prompt": "A guide may see groups stopping in a ______. ONE WORD.",
+      "answers": [
+        "doorway"
+      ],
+      "explanation": "The missing word appears in the cited sentence.",
+      "evidence": "groups stopping in a doorway",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "What can information on a booking page help a visitor choose?",
+      "answers": [
+        "A quieter time or accessible route"
+      ],
+      "explanation": "The passage gives the answer in the cited sentence.",
+      "evidence": "choose a quieter time or an accessible route",
+      "category": "detail",
+      "options": [
+        "A quieter time or accessible route",
+        "A different country only",
+        "A new building material"
+      ]
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "The passage suggests explaining why a path is closed.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "The passage gives the answer in the cited sentence.",
+      "evidence": "explain why a path is closed rather than merely ordering people away",
+      "category": "tfng",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "What might help a visitor who speaks another language?",
+      "answers": [
+        "A simple map"
+      ],
+      "explanation": "The passage gives the answer in the cited sentence.",
+      "evidence": "a simple map can help a person who speaks another language",
+      "category": "detail",
+      "options": [
+        "A simple map",
+        "A longer legal notice",
+        "An unlabelled photograph"
+      ]
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "Digital messages are assumed to work at every site.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage gives the answer in the cited sentence.",
+      "evidence": "a phone signal or battery cannot be assumed at every site",
+      "category": "tfng",
+      "options": [
+        "FALSE",
+        "TRUE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "What can happen if all advertising shows one viewpoint?",
+      "answers": [
+        "Many visitors go there at once"
+      ],
+      "explanation": "The passage gives the answer in the cited sentence.",
+      "evidence": "many people may head to that spot at the same time",
+      "category": "detail",
+      "options": [
+        "Many visitors go there at once",
+        "All visitors avoid the site",
+        "The viewpoint becomes physically larger"
+      ]
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "completion",
+      "prompt": "Questions from visitors may reveal unclear ______. ONE WORD.",
+      "answers": [
+        "directions"
+      ],
+      "explanation": "The missing word appears in the cited sentence.",
+      "evidence": "reveal unclear directions",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What should managers do after changing the message?",
+      "answers": [
+        "Check its effect"
+      ],
+      "explanation": "The passage gives the answer in the cited sentence.",
+      "evidence": "change the wording, placement or channel and check the effect",
+      "category": "inference",
+      "options": [
+        "Check its effect",
+        "Remove every visitor sign",
+        "Stop listening to residents"
+      ]
+    }
+  ]
+}

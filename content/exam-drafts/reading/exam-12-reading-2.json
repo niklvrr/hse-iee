@@ -1,0 +1,174 @@
+{
+  "id": "reading-2",
+  "title": "What a visitor limit can and cannot do",
+  "text": "A. A crowded trail can give the impression that a park simply has too many visitors. Yet the number that matters may change with the place, season and activity. Ten people at a narrow viewpoint might prevent others from passing; ten people on a wide path might have little effect. Park managers use visitor management to protect resources and the visitor experience. They first ask which conditions they want to maintain, then look for signs that those conditions are being lost.\n\nB. A limit is sometimes described as a single number printed on a gate. In practice, visitor capacity is the amount and type of use that an area can accommodate while still achieving desired conditions. The phrase 'type of use' matters. A group taking photographs, a group camping overnight and a guided school party can place different demands on one site. Capacity is therefore linked to a management goal, not only to the physical area available.\n\nC. Managers need evidence before choosing a response. They can count people at busy times, observe queues, record damage to a path and ask visitors where they felt crowded. The data should be read together. A long queue at one entrance might reflect a slow ticket check rather than pressure across the whole park. A trail that looks quiet may still suffer erosion after repeated use in wet weather. Neither a photograph nor a single total tells the whole story.\n\nD. The National Park Service's visitor use guidance describes several kinds of tools. Information about peak times can encourage visitors to come at another hour or try a different route. Parking design can influence how many people reach a starting point at once. Where voluntary changes are not enough, permits can pace entry. Managers may combine these tools; a permit without clear information can leave visitors confused and move congestion to roads outside the park.\n\nE. A decision also has social effects. A reservation system may help protect a fragile place but make spontaneous local visits harder. Online booking can be difficult for people with limited internet access. Staff should therefore check who can obtain a place and whether alternative arrangements are needed. Restrictions need a clear reason and a way for visitors to understand them. If users see no connection between a rule and the condition it protects, compliance may weaken.\n\nF. Visitor management is an ongoing task. After changing signs, parking or entry rules, managers should measure the same conditions again. A successful measure reduces the problem it was designed to address without creating a larger one elsewhere. If the trail recovers but neighbouring streets become crowded with cars, the plan needs another adjustment. The useful question is not whether the park has found a permanent magic number. It is whether its chosen conditions are being maintained.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://visitorusemanagement.nps.gov/Home/Faq",
+    "attribution": "Original project passage informed by the linked official guidance. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "Why might ten people be a problem at one site but not another?",
+      "answers": [
+        "The space and activity differ"
+      ],
+      "explanation": "The passage gives the answer in the cited sentence.",
+      "evidence": "Ten people at a narrow viewpoint might prevent others from passing; ten people on a wide path might have little effect",
+      "category": "inference",
+      "options": [
+        "The space and activity differ",
+        "Every visitor has the same effect",
+        "Only the season matters"
+      ]
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "What do managers first identify before setting a response?",
+      "answers": [
+        "Conditions they want to maintain"
+      ],
+      "explanation": "The passage gives the answer in the cited sentence.",
+      "evidence": "which conditions they want to maintain",
+      "category": "detail",
+      "options": [
+        "Conditions they want to maintain",
+        "The colour of a new gate",
+        "A fixed number for all parks"
+      ]
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "completion",
+      "prompt": "Visitor capacity includes the amount and ______ of use. ONE WORD.",
+      "answers": [
+        "type"
+      ],
+      "explanation": "The missing word appears in the cited sentence.",
+      "evidence": "amount and type of use",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "A long entrance queue always means the entire park is overcrowded.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage gives the answer in the cited sentence.",
+      "evidence": "might reflect a slow ticket check rather than pressure across the whole park",
+      "category": "tfng",
+      "options": [
+        "FALSE",
+        "TRUE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "What might repeated use during wet weather cause?",
+      "answers": [
+        "Trail erosion"
+      ],
+      "explanation": "The passage gives the answer in the cited sentence.",
+      "evidence": "suffer erosion after repeated use in wet weather",
+      "category": "detail",
+      "options": [
+        "Trail erosion",
+        "A shorter ticket queue",
+        "Wider parking spaces"
+      ]
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "What can information about peak times encourage?",
+      "answers": [
+        "A visit at another hour"
+      ],
+      "explanation": "The passage gives the answer in the cited sentence.",
+      "evidence": "come at another hour or try a different route",
+      "category": "detail",
+      "options": [
+        "A visit at another hour",
+        "A ban on all guided parties",
+        "An increase in path damage"
+      ]
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "Which measure can pace entry when voluntary changes fail?",
+      "answers": [
+        "Permits"
+      ],
+      "explanation": "The passage gives the answer in the cited sentence.",
+      "evidence": "permits can pace entry",
+      "category": "detail",
+      "options": [
+        "Permits",
+        "Photographs",
+        "Picnic tables"
+      ]
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "Who may find an online reservation system difficult?",
+      "answers": [
+        "People with limited internet access"
+      ],
+      "explanation": "The passage gives the answer in the cited sentence.",
+      "evidence": "people with limited internet access",
+      "category": "detail",
+      "options": [
+        "People with limited internet access",
+        "Only park staff",
+        "Only people with cars"
+      ]
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "completion",
+      "prompt": "After changing entry rules, managers should measure the same ______ again. ONE WORD.",
+      "answers": [
+        "conditions"
+      ],
+      "explanation": "The missing word appears in the cited sentence.",
+      "evidence": "measure the same conditions again",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "How does the passage define a successful measure?",
+      "answers": [
+        "It reduces its target problem without a larger new one"
+      ],
+      "explanation": "The passage gives the answer in the cited sentence.",
+      "evidence": "reduces the problem it was designed to address without creating a larger one elsewhere",
+      "category": "inference",
+      "options": [
+        "It reduces its target problem without a larger new one",
+        "It produces the largest possible visitor count",
+        "It eliminates all future decisions"
+      ]
+    }
+  ]
+}
