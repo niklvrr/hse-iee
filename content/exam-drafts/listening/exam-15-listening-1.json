@@ -1,0 +1,185 @@
+{
+  "id": "listening-1",
+  "title": "English Professor in Panama City Helps Families, Schools",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2020/10/02/4e5ab640-f996-43e0-9138-e170a902b488.mp3?download=1",
+  "audioSha256": "68e3b5b3d787acbd60f529e9b5a47eba4db73e8617010fb3d3bb09b8ca41fba4",
+  "durationSeconds": 404.636735,
+  "transcriptFile": "exam-15-listening-1.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/english-professor-in-panama-city-helps-families-schools-/5606373.html",
+    "attribution": "Alice Bryant, VOA Learning English. Audio and transcript credited under VOA public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "What does Joel Alvarez use at the start of his Friday class?",
+      "answers": [
+        "Disco lights and music"
+      ],
+      "explanation": "The report says: \"disco lights and music ready\".",
+      "evidence": "disco lights and music ready",
+      "category": "detail",
+      "options": [
+        "Disco lights and music",
+        "A bicycle",
+        "A whiteboard only"
+      ]
+    },
+    {
+      "id": "l2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "What subject does Alvarez teach at the university?",
+      "answers": [
+        "English"
+      ],
+      "explanation": "The report says: \"an English class at the University of Panama\".",
+      "evidence": "an English class at the University of Panama",
+      "category": "detail",
+      "options": [
+        "English",
+        "Chemistry",
+        "History"
+      ]
+    },
+    {
+      "id": "l3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "How do students compete during his classes?",
+      "answers": [
+        "In grammar games"
+      ],
+      "explanation": "The report says: \"play competitive grammar games in teams\".",
+      "evidence": "play competitive grammar games in teams",
+      "category": "detail",
+      "options": [
+        "In grammar games",
+        "In bicycle races",
+        "In cooking contests"
+      ]
+    },
+    {
+      "id": "l4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "What does the winning team get?",
+      "answers": [
+        "Their favorite songs"
+      ],
+      "explanation": "The report says: \"gets to hear their favorite songs\".",
+      "evidence": "gets to hear their favorite songs",
+      "category": "detail",
+      "options": [
+        "Their favorite songs",
+        "Free bicycles",
+        "A cash prize"
+      ]
+    },
+    {
+      "id": "l5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "Whom has Alvarez helped during the coronavirus crisis?",
+      "answers": [
+        "Families needing food"
+      ],
+      "explanation": "The report says: \"families who need food and other assistance\".",
+      "evidence": "families who need food and other assistance",
+      "category": "detail",
+      "options": [
+        "Families needing food",
+        "Tourists needing hotels",
+        "Professional athletes"
+      ]
+    },
+    {
+      "id": "l6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "How does he obtain supplies?",
+      "answers": [
+        "He gathers donations and shops"
+      ],
+      "explanation": "The report says: \"requests and gathers donations\".",
+      "evidence": "requests and gathers donations",
+      "category": "detail",
+      "options": [
+        "He gathers donations and shops",
+        "He grows everything himself",
+        "He imports them from abroad"
+      ]
+    },
+    {
+      "id": "l7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "What does he tell parents during visits?",
+      "answers": [
+        "Keep children learning"
+      ],
+      "explanation": "The report says: \"their children to continue their education\".",
+      "evidence": "their children to continue their education",
+      "category": "detail",
+      "options": [
+        "Keep children learning",
+        "Stop schoolwork",
+        "Move to another city"
+      ]
+    },
+    {
+      "id": "l8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "What type of institution did his group help in July?",
+      "answers": [
+        "A home for elderly people"
+      ],
+      "explanation": "The report says: \"a local home for ​the elderly\".",
+      "evidence": "a local home for ​the elderly",
+      "category": "detail",
+      "options": [
+        "A home for elderly people",
+        "A sports stadium",
+        "A university library"
+      ]
+    },
+    {
+      "id": "l9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "How does Alvarez teach children who lack computers?",
+      "answers": [
+        "Small video-call groups on phones"
+      ],
+      "explanation": "The report says: \"do have cell phones. So, Alvarez teaches them in small groups over video calls\".",
+      "evidence": "do have cell phones. So, Alvarez teaches them in small groups over video calls",
+      "category": "detail",
+      "options": [
+        "Small video-call groups on phones",
+        "Printed newspapers only",
+        "Radio advertisements"
+      ]
+    },
+    {
+      "id": "l10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What future school activity does he plan?",
+      "answers": [
+        "Reading circles"
+      ],
+      "explanation": "The report says: \"start a reading circle program\".",
+      "evidence": "start a reading circle program",
+      "category": "detail",
+      "options": [
+        "Reading circles",
+        "Bicycle races",
+        "Music festivals"
+      ]
+    }
+  ]
+}

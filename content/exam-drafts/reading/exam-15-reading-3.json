@@ -1,0 +1,182 @@
+{
+  "id": "reading-3",
+  "title": "When helping others helps the helper",
+  "text": "A. A retired person who volunteers at a library may gain a regular reason to leave home and meet others. It is tempting to turn that example into a simple promise: volunteering improves health. Research needs a more careful statement. People who already feel well may be more able to volunteer, and a difficult role can bring fatigue as well as satisfaction. A good programme considers both the benefit to a community and the experience of the person giving time.\n\nB. A 2026 systematic review examined 182 papers about volunteering and health among older adults. It found many possible benefits across social, psychological and physical areas, while also noting some minor harms. A systematic review brings studies together; it does not mean every participant will experience the same result. The quality of the studies and the kind of volunteer role still matter.\n\nC. Social connection is one possible benefit. A regular shift can introduce people to colleagues and visitors whom they would not otherwise meet. A role with clear responsibilities can also provide a sense of purpose after paid work ends. Yet an isolated volunteer needs a welcoming team, not only a place on a schedule. If nobody explains the task or notices their absence, the programme may offer little connection.\n\nD. The workload must fit the volunteer. Carrying boxes for hours may be unsuitable for a person with a health condition, while reading with children or helping with telephone calls may be manageable. Choice matters. An organization should ask what a person wants to do and what support is needed, then make it possible to change roles. Praising sacrifice while ignoring exhaustion is a poor way to keep volunteers.\n\nE. Health is not the only reason to support volunteering. The primary purpose might be to help library visitors, protect a local river or deliver meals. If managers judge a project only by how happy volunteers report feeling, they can miss whether recipients got reliable help. Evaluation should ask both sides about the experience and record where the work created strain.\n\nF. The careful conclusion is practical. Volunteering can provide contact, purpose and activity for some older adults. Those gains depend on safe tasks, suitable hours and an organization that listens. The same review that reports benefits is a reminder to look for burdens rather than assuming that unpaid work is always harmless.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13131962/",
+    "attribution": "Original project passage informed by the linked source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "Why must a health claim be cautious?",
+      "answers": [
+        "Healthier people may be more able to volunteer"
+      ],
+      "explanation": "The passage says: \"already feel well may be more able to volunteer\".",
+      "evidence": "already feel well may be more able to volunteer",
+      "category": "detail",
+      "options": [
+        "Healthier people may be more able to volunteer",
+        "All roles are easy",
+        "All volunteers are retired"
+      ]
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "How many papers did the review examine?",
+      "answers": [
+        "182"
+      ],
+      "explanation": "The passage says: \"examined 182 papers\".",
+      "evidence": "examined 182 papers",
+      "category": "detail",
+      "options": [
+        "182",
+        "18",
+        "1,820"
+      ]
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "What harms did the review note?",
+      "answers": [
+        "Some minor harms"
+      ],
+      "explanation": "The passage says: \"some minor harms\".",
+      "evidence": "some minor harms",
+      "category": "detail",
+      "options": [
+        "Some minor harms",
+        "No possible harms",
+        "Only severe injuries"
+      ]
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "What is a systematic review?",
+      "answers": [
+        "A synthesis of studies"
+      ],
+      "explanation": "The passage says: \"brings studies together\".",
+      "evidence": "brings studies together",
+      "category": "detail",
+      "options": [
+        "A synthesis of studies",
+        "A single interview",
+        "An attendance register"
+      ]
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "What can a regular shift offer?",
+      "answers": [
+        "New social contacts"
+      ],
+      "explanation": "The passage says: \"introduce people to colleagues and visitors\".",
+      "evidence": "introduce people to colleagues and visitors",
+      "category": "detail",
+      "options": [
+        "New social contacts",
+        "Guaranteed income",
+        "Free housing"
+      ]
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "What is needed besides a place on the schedule?",
+      "answers": [
+        "A welcoming team"
+      ],
+      "explanation": "The passage says: \"needs a welcoming team\".",
+      "evidence": "needs a welcoming team",
+      "category": "detail",
+      "options": [
+        "A welcoming team",
+        "A longer shift",
+        "A larger building"
+      ]
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "Why should workload vary by person?",
+      "answers": [
+        "Health and capacity differ"
+      ],
+      "explanation": "The passage says: \"unsuitable for a person with a health condition\".",
+      "evidence": "unsuitable for a person with a health condition",
+      "category": "detail",
+      "options": [
+        "Health and capacity differ",
+        "All tasks are identical",
+        "Only paid staff can lift boxes"
+      ]
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "What should organizations allow volunteers to change?",
+      "answers": [
+        "Their roles"
+      ],
+      "explanation": "The passage says: \"make it possible to change roles\".",
+      "evidence": "make it possible to change roles",
+      "category": "detail",
+      "options": [
+        "Their roles",
+        "Their age",
+        "The research findings"
+      ]
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "Why should evaluation ask recipients too?",
+      "answers": [
+        "To check whether help was reliable"
+      ],
+      "explanation": "The passage says: \"whether recipients got reliable help\".",
+      "evidence": "whether recipients got reliable help",
+      "category": "detail",
+      "options": [
+        "To check whether help was reliable",
+        "To count only happy volunteers",
+        "To avoid recording strain"
+      ]
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What conditions support possible gains?",
+      "answers": [
+        "Safe tasks and suitable hours"
+      ],
+      "explanation": "The passage says: \"safe tasks, suitable hours\".",
+      "evidence": "safe tasks, suitable hours",
+      "category": "detail",
+      "options": [
+        "Safe tasks and suitable hours",
+        "Unlimited hours",
+        "No supervision"
+      ]
+    }
+  ]
+}
