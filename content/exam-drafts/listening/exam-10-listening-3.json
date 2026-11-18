@@ -1,0 +1,181 @@
+{
+  "id": "listening-3",
+  "title": "From Monkeys to Potatoes",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2017/12/01/71c611e5-78ac-4e88-8d4c-dce409db054d_hq.mp3?download=1",
+  "audioSha256": "18b7271dbf93eb95aa495f6598d5c7423e0df3b33735e76f3bfee420251c222c",
+  "durationSeconds": 504.21551,
+  "transcriptFile": "exam-10-listening-3.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/words-and-their-stories-from-monkeys-to-potatoes/4141925.html",
+    "attribution": "Anna Matteo, VOA Learning English. Audio and transcript reused with credit under VOA public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "What does monkeying around mean?",
+      "answers": [
+        "To waste time rather than do something serious"
+      ],
+      "explanation": "The narrator defines the idiom.",
+      "evidence": "to simply waste time",
+      "category": "detail",
+      "options": [
+        "To waste time rather than do something serious",
+        "To visit a zoo",
+        "To train an animal"
+      ]
+    },
+    {
+      "id": "l22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "How does a person who is as sick as a dog feel?",
+      "answers": [
+        "Very unwell"
+      ],
+      "explanation": "The idiom is explained in the dog example.",
+      "evidence": "really, really sick",
+      "category": "detail",
+      "options": [
+        "Very unwell",
+        "Very hungry",
+        "Very excited"
+      ]
+    },
+    {
+      "id": "l23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "What does letting the cat out of the bag mean?",
+      "answers": [
+        "To reveal a secret"
+      ],
+      "explanation": "The narrator gives a direct definition.",
+      "evidence": "to reveal a secret",
+      "category": "detail",
+      "options": [
+        "To reveal a secret",
+        "To adopt a pet",
+        "To end a picnic"
+      ]
+    },
+    {
+      "id": "l24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "The origin of the cat-out-of-the-bag idiom is known exactly.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The speaker says the origin is unknown.",
+      "evidence": "the origin of “to let the cat out of the bag” is also unknown",
+      "category": "tfng",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "l25",
+      "number": 25,
+      "type": "completion",
+      "prompt": "When someone bugs you, they ______ you. ONE WORD.",
+      "answers": [
+        "bother"
+      ],
+      "explanation": "The speaker defines the verb.",
+      "evidence": "we bother them",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "l26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "What does wearing many hats describe?",
+      "answers": [
+        "Doing several different roles"
+      ],
+      "explanation": "The workplace example illustrates the idiom.",
+      "evidence": "you do many different things",
+      "category": "detail",
+      "options": [
+        "Doing several different roles",
+        "Buying many hats",
+        "Working outdoors only"
+      ]
+    },
+    {
+      "id": "l27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "What is a couch potato?",
+      "answers": [
+        "A person who spends the day inactive on the couch"
+      ],
+      "explanation": "The food idiom is explained.",
+      "evidence": "sit on the couch all day and do nothing but watch television",
+      "category": "detail",
+      "options": [
+        "A person who spends the day inactive on the couch",
+        "A skilled gardener",
+        "A kind of vegetable farmer"
+      ]
+    },
+    {
+      "id": "l28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "What does the apple-does-not-fall-far idiom suggest?",
+      "answers": [
+        "A child resembles the parents"
+      ],
+      "explanation": "The narrator defines the phrase.",
+      "evidence": "a child acts or looks a lot like the parents",
+      "category": "detail",
+      "options": [
+        "A child resembles the parents",
+        "Every child enjoys fruit",
+        "Trees grow near houses"
+      ]
+    },
+    {
+      "id": "l29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "What kind of conversation is a heart-to-heart?",
+      "answers": [
+        "A serious conversation about a difficult subject"
+      ],
+      "explanation": "The narrator gives a typical use.",
+      "evidence": "an uncomfortable or unpleasant topic",
+      "category": "detail",
+      "options": [
+        "A serious conversation about a difficult subject",
+        "A brief weather report",
+        "A discussion about clothes"
+      ]
+    },
+    {
+      "id": "l30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What does the speaker recommend for improving English rather than simply buying products?",
+      "answers": [
+        "Study and practice"
+      ],
+      "explanation": "The final example gives this advice.",
+      "evidence": "they must simply study and practice",
+      "category": "detail",
+      "options": [
+        "Study and practice",
+        "Buy more software only",
+        "Stop learning"
+      ]
+    }
+  ]
+}

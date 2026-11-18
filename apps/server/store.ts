@@ -177,7 +177,7 @@ export class Store {
       }),
       recommendations:recommend(exercises,attempts.filter(a=>a.status!=='active').map(a=>({skill:a.skill as Skill,percent:a.result?.percent??null}))),
       backups:fs.existsSync(path.join(this.dir,'backups'))?fs.readdirSync(path.join(this.dir,'backups')).filter(f=>f.endsWith('.json')):[],
-      content:{completeExams:9,requiredExams:30,localAudio:0,streamedAudio:27,status:'PARTIALLY COMPLETE'},
+      content:{completeExams:10,requiredExams:30,localAudio:0,streamedAudio:30,status:'PARTIALLY COMPLETE'},
       storagePath:this.dir,
     };
   }

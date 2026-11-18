@@ -1,0 +1,178 @@
+{
+  "id": "reading-3",
+  "title": "A language beneath the fingertips",
+  "text": "A. A written page is often imagined as something read with the eyes. Braille offers another route into language: a reader feels patterns of raised dots with the fingertips. Its history is a reminder that access to information depends on design as well as individual effort. A person who cannot see a printed line needs a system that can express words, not merely a description of what a sighted reader sees.\n\nB. Louis Braille was born in France in 1809 and lost his sight as a young child after an injury. He attended a school for blind students in Paris. Printed materials that pupils could read by touch were limited and often difficult to produce. As a teenager, Braille began developing a more compact system. His invention was built around a small cell of raised dots that a fingertip could recognise without tracing a large letter shape.\n\nC. The familiar braille cell has six positions arranged in two columns. Different combinations can represent letters, punctuation and other symbols. A cell is small enough to be read in a single movement of a finger. Because the pattern is a code rather than a raised copy of a printed letter, it can be adapted for different languages and purposes. Braille also worked on ways to write music and mathematics, subjects for which ordinary prose is not enough.\n\nD. The system did not become universal immediately. Producing books required skilled transcription and equipment, and communities had to agree on conventions. As braille spread, codes for particular languages and disciplines developed. Some use contractions, in which a compact pattern stands for more than one printed character. Such choices can reduce the length of a book but require readers and producers to learn the same rules.\n\nE. Later technology changed the forms in which braille could be used. Embossed paper remains important, yet electronic devices can raise and lower pins to display changing braille cells. Digital text can be converted for a refreshable display, allowing one device to present many documents. Conversion still needs attention to formatting and symbols: a mathematical expression or a table cannot always be understood by simply turning every printed character into an isolated cell.\n\nF. Braille is one way of accessing information, alongside audio and other tools. A spoken recording can convey a story, but a tactile code lets a reader inspect spelling, punctuation or a formula directly. The two methods can complement each other. The deeper lesson of Braille's invention is that independent reading and writing require a usable representation of language. Once such a representation exists, education and participation become possible in new ways.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.loc.gov/exhibits/louis-braille/overview.html",
+    "attribution": "Original project passage informed by the Library of Congress Louis Braille exhibition. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "What does a braille reader feel?",
+      "answers": [
+        "Raised-dot patterns"
+      ],
+      "explanation": "Paragraph A explains tactile reading.",
+      "evidence": "patterns of raised dots with the fingertips",
+      "category": "detail",
+      "options": [
+        "Raised-dot patterns",
+        "Projected colours",
+        "Magnetic pulses"
+      ]
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "In which country was Louis Braille born?",
+      "answers": [
+        "France"
+      ],
+      "explanation": "Paragraph B gives his birthplace.",
+      "evidence": "born in France in 1809",
+      "category": "detail",
+      "options": [
+        "France",
+        "Italy",
+        "Canada"
+      ]
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "Where did Braille study?",
+      "answers": [
+        "Paris"
+      ],
+      "explanation": "Paragraph B names the city.",
+      "evidence": "a school for blind students in Paris",
+      "category": "detail",
+      "options": [
+        "Paris",
+        "London",
+        "Rome"
+      ]
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "How many positions are in the familiar braille cell?",
+      "answers": [
+        "Six"
+      ],
+      "explanation": "Paragraph C describes the cell.",
+      "evidence": "six positions arranged in two columns",
+      "category": "detail",
+      "options": [
+        "Six",
+        "Four",
+        "Twelve"
+      ]
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "completion",
+      "prompt": "The positions are arranged in two ______. ONE WORD.",
+      "answers": [
+        "columns"
+      ],
+      "explanation": "Paragraph C specifies the arrangement.",
+      "evidence": "arranged in two columns",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "Braille developed ways to write music and mathematics.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Paragraph C mentions both disciplines.",
+      "evidence": "ways to write music and mathematics",
+      "category": "tfng",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "What can a contraction represent?",
+      "answers": [
+        "More than one printed character"
+      ],
+      "explanation": "Paragraph D defines this coding choice.",
+      "evidence": "more than one printed character",
+      "category": "detail",
+      "options": [
+        "More than one printed character",
+        "Only a blank page",
+        "A sound recording"
+      ]
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "What changes on a refreshable braille display?",
+      "answers": [
+        "Pins that form braille cells"
+      ],
+      "explanation": "Paragraph E explains the device.",
+      "evidence": "raise and lower pins to display changing braille cells",
+      "category": "detail",
+      "options": [
+        "Pins that form braille cells",
+        "The reader's fingerprints",
+        "Ink on paper"
+      ]
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "Every table is perfectly converted by replacing printed characters one by one.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph E warns that layout and symbols need care.",
+      "evidence": "cannot always be understood by simply turning every printed character into an isolated cell",
+      "category": "tfng",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What advantage of tactile code over a recording is mentioned?",
+      "answers": [
+        "Inspecting spelling and punctuation directly"
+      ],
+      "explanation": "Paragraph F compares the methods.",
+      "evidence": "inspect spelling, punctuation or a formula directly",
+      "category": "inference",
+      "options": [
+        "Inspecting spelling and punctuation directly",
+        "Playing music without a device",
+        "Making books waterproof"
+      ]
+    }
+  ]
+}
