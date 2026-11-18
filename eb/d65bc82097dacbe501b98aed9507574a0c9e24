@@ -1,0 +1,36 @@
+README.md
+  s_fe0fd92ea6db40::t_c52b7a9601126b 70
+tests/e2e/app.spec.ts
+  s_fe0fd92ea6db40::t_588aa495da27f8 53,55,58,68,71
+content/exam-drafts/listening/exam-13-listening-1.json
+  s_fe0fd92ea6db40::t_adeeb0f0150ef5 1-181
+vercel.json
+  s_fe0fd92ea6db40::t_374f06302066d9 4
+CLOUD_IMPLEMENTATION_STATUS.md
+  s_fe0fd92ea6db40::t_c5598b00ef577e 3,37
+content/exam-drafts/listening/exam-13-listening-2.json
+  s_fe0fd92ea6db40::t_adeeb0f0150ef5 1-181
+content/exam-drafts/README.md
+  s_fe0fd92ea6db40::t_b9a8c12f269583 7,11
+IMPLEMENTATION_STATUS.md
+  s_fe0fd92ea6db40::t_652e6aabf2d460 7-9,15-16,30-31,59,67
+  s_fe0fd92ea6db40::t_f4b8cac06cd20f 37-38
+content/exam-drafts/listening/exam-13-listening-3.json
+  s_fe0fd92ea6db40::t_adeeb0f0150ef5 1-181
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ebd65bc82097dacbe501b98aed9507574a0c9e24",
+  "prompts": {},
+  "sessions": {
+    "s_fe0fd92ea6db40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e7cb-3147-7e30-9a3f-1ccd2f4d1272",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}
