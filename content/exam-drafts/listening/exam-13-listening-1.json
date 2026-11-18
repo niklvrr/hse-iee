@@ -1,0 +1,181 @@
+{
+  "id": "listening-1",
+  "title": "NASA Seeks Public Help to Train AI for Mars Rovers",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2021/11/10/588df77e-7de2-4084-810c-938d77f70db8.mp3?download=1",
+  "audioSha256": "1cdac957d65eb4da811d002154fb4d3a68e8e75617d2cf0061e4370363c8f2a2",
+  "durationSeconds": 378.462041,
+  "transcriptFile": "exam-13-listening-1.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/nasa-seeks-public-s-help-to-train-ai-for-mars-rovers/6307692.html",
+    "attribution": "Bryan Lynn, VOA Learning English, based on NASA reports. Audio and transcript credited under VOA public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "What does NASA want the public to identify?",
+      "answers": [
+        "Important images from Mars explorers"
+      ],
+      "explanation": "The report says: \"identify important images captured by Mars explorers\".",
+      "evidence": "identify important images captured by Mars explorers",
+      "category": "detail",
+      "options": [
+        "Important images from Mars explorers",
+        "New airports",
+        "Ocean currents"
+      ]
+    },
+    {
+      "id": "l2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "What is the project designed to train?",
+      "answers": [
+        "An artificial intelligence system"
+      ],
+      "explanation": "The report says: \"teach an artificial intelligence, AI, system\".",
+      "evidence": "teach an artificial intelligence, AI, system",
+      "category": "detail",
+      "options": [
+        "An artificial intelligence system",
+        "A human pilot",
+        "A weather balloon"
+      ]
+    },
+    {
+      "id": "l3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "Which rover is described as NASA’s latest Mars explorer?",
+      "answers": [
+        "Perseverance"
+      ],
+      "explanation": "The report says: \"Perseverance, NASA’s latest Mars rover\".",
+      "evidence": "Perseverance, NASA’s latest Mars rover",
+      "category": "detail",
+      "options": [
+        "Perseverance",
+        "Curiosity",
+        "Opportunity"
+      ]
+    },
+    {
+      "id": "l4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "What must people do before the algorithms can work?",
+      "answers": [
+        "Train them"
+      ],
+      "explanation": "The report says: \"algorithms must be trained by humans\".",
+      "evidence": "algorithms must be trained by humans",
+      "category": "detail",
+      "options": [
+        "Train them",
+        "Delete their images",
+        "Send them to the Moon"
+      ]
+    },
+    {
+      "id": "l5",
+      "number": 5,
+      "type": "completion",
+      "prompt": "Perseverance can send ______ of images to Earth in a day. ONE WORD.",
+      "answers": [
+        "hundreds"
+      ],
+      "explanation": "The report says: \"send hundreds of images to Earth\".",
+      "evidence": "send hundreds of images to Earth",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "l6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "How long may the team have to prepare new instructions?",
+      "answers": [
+        "A matter of hours"
+      ],
+      "explanation": "The report says: \"a matter of hours to develop the next set of instructions\".",
+      "evidence": "a matter of hours to develop the next set of instructions",
+      "category": "detail",
+      "options": [
+        "A matter of hours",
+        "Several months",
+        "Exactly one week"
+      ]
+    },
+    {
+      "id": "l7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "What is the public project called?",
+      "answers": [
+        "AI4Mars"
+      ],
+      "explanation": "The report says: \"public project, called AI4Mars\".",
+      "evidence": "public project, called AI4Mars",
+      "category": "detail",
+      "options": [
+        "AI4Mars",
+        "SWOT",
+        "Reef Check"
+      ]
+    },
+    {
+      "id": "l8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "What do volunteers draw around features in the images?",
+      "answers": [
+        "Lines"
+      ],
+      "explanation": "The report says: \"make lines around features in the images\".",
+      "evidence": "make lines around features in the images",
+      "category": "detail",
+      "options": [
+        "Lines",
+        "Circles only",
+        "Numbers only"
+      ]
+    },
+    {
+      "id": "l9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "What might a trained rover select automatically?",
+      "answers": [
+        "Science targets"
+      ],
+      "explanation": "The report says: \"automatically select science targets to drive to\".",
+      "evidence": "automatically select science targets to drive to",
+      "category": "detail",
+      "options": [
+        "Science targets",
+        "The next human astronaut",
+        "Weather forecasts"
+      ]
+    },
+    {
+      "id": "l10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "Which earlier rover supplied images for the previous project?",
+      "answers": [
+        "Curiosity"
+      ],
+      "explanation": "The report says: \"images collected by the Curiosity rover\".",
+      "evidence": "images collected by the Curiosity rover",
+      "category": "detail",
+      "options": [
+        "Curiosity",
+        "Spirit only",
+        "A lunar rover"
+      ]
+    }
+  ]
+}

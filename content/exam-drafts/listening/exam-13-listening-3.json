@@ -1,0 +1,181 @@
+{
+  "id": "listening-3",
+  "title": "Citizen Scientists Monitor Coastal Reefs",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2014/12/09/bcf34e38-5d95-4711-8086-e19fd6d112f4.mp3?download=1",
+  "audioSha256": "73fd17e1e6a64554f680e36c3edf80eb6f3481cb120c6860959067b4ce662a48",
+  "durationSeconds": 283.115102,
+  "transcriptFile": "exam-13-listening-3.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/scientists-warn-of-threat-to-coastal-reefs/2551656.html",
+    "attribution": "Deyanne Moses and Jeri Watson, VOA Learning English. Audio and transcript credited under VOA public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "Which activity is named as a threat to reefs?",
+      "answers": [
+        "Overfishing"
+      ],
+      "explanation": "The report says: \"overfishing – catching too many fish\".",
+      "evidence": "overfishing – catching too many fish",
+      "category": "detail",
+      "options": [
+        "Overfishing",
+        "Tree planting",
+        "Astronomy"
+      ]
+    },
+    {
+      "id": "l22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "What kind of organisation is Reef Check?",
+      "answers": [
+        "An international non-profit group"
+      ],
+      "explanation": "The report says: \"an international non-profit group\".",
+      "evidence": "an international non-profit group",
+      "category": "detail",
+      "options": [
+        "An international non-profit group",
+        "A private airline",
+        "A national bank"
+      ]
+    },
+    {
+      "id": "l23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "Who is trained to examine California reefs and kelp forests?",
+      "answers": [
+        "Volunteer divers"
+      ],
+      "explanation": "The report says: \"hundreds of other volunteer divers are trained to examine\".",
+      "evidence": "hundreds of other volunteer divers are trained to examine",
+      "category": "detail",
+      "options": [
+        "Volunteer divers",
+        "Only airline staff",
+        "Only school principals"
+      ]
+    },
+    {
+      "id": "l24",
+      "number": 24,
+      "type": "completion",
+      "prompt": "The group documented a ______-percent decrease in more than 20 fish populations. Write a number.",
+      "answers": [
+        "25"
+      ],
+      "explanation": "The report says: \"a 25-percent decrease in more than 20 different fish populations\".",
+      "evidence": "a 25-percent decrease in more than 20 different fish populations",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "l25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "Where does Stephen Campbell watch rocky reefs?",
+      "answers": [
+        "Around the Channel Islands"
+      ],
+      "explanation": "The report says: \"rocky reefs around the Channel Islands\".",
+      "evidence": "rocky reefs around the Channel Islands",
+      "category": "detail",
+      "options": [
+        "Around the Channel Islands",
+        "Near Lake Michigan",
+        "Along the Arctic coast"
+      ]
+    },
+    {
+      "id": "l26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "What is restricted in the Marine Protected Area at some times?",
+      "answers": [
+        "Fishing"
+      ],
+      "explanation": "The report says: \"fishing is banned during some times\".",
+      "evidence": "fishing is banned during some times",
+      "category": "detail",
+      "options": [
+        "Fishing",
+        "Walking",
+        "Boat travel"
+      ]
+    },
+    {
+      "id": "l27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "How often do the volunteers examine reef conditions?",
+      "answers": [
+        "Year round"
+      ],
+      "explanation": "The report says: \"examine reef conditions year round\".",
+      "evidence": "examine reef conditions year round",
+      "category": "detail",
+      "options": [
+        "Year round",
+        "Only once a decade",
+        "Only in winter"
+      ]
+    },
+    {
+      "id": "l28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "How much coastline are citizen scientists helping to watch?",
+      "answers": [
+        "More than 1,600 kilometres"
+      ],
+      "explanation": "The report says: \"more than 1,600 kilometers of coastline\".",
+      "evidence": "more than 1,600 kilometers of coastline",
+      "category": "detail",
+      "options": [
+        "More than 1,600 kilometres",
+        "Less than 10 kilometres",
+        "Exactly 100 kilometres"
+      ]
+    },
+    {
+      "id": "l29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "Who receives information about reef diversity?",
+      "answers": [
+        "Decision-makers"
+      ],
+      "explanation": "The report says: \"giving that information to decision-makers\".",
+      "evidence": "giving that information to decision-makers",
+      "category": "detail",
+      "options": [
+        "Decision-makers",
+        "Only hotel owners",
+        "Only astronauts"
+      ]
+    },
+    {
+      "id": "l30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What positive sign did the report mention?",
+      "answers": [
+        "Some recovery in protected areas"
+      ],
+      "explanation": "The report says: \"hopeful signs of recovery in California’s Marine Protected Areas\".",
+      "evidence": "hopeful signs of recovery in California’s Marine Protected Areas",
+      "category": "detail",
+      "options": [
+        "Some recovery in protected areas",
+        "An end to all reef threats",
+        "A complete return of every fish"
+      ]
+    }
+  ]
+}
