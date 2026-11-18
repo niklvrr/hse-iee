@@ -1,0 +1,178 @@
+{
+  "id": "reading-1",
+  "title": "Why a city stays warm after sunset",
+  "text": "A. On a hot evening, the temperature can remain uncomfortable long after sunset in a city centre. The same evening may feel cooler near a park or beyond the edge of town. This difference is called an urban heat island. It does not mean that the city has its own separate climate. It means that buildings, roads, vegetation and human activity alter the way heat is absorbed, stored and released across nearby places.\n\nB. Many paved and roofed surfaces take in sunlight during the day and release the stored heat slowly. Grass, trees and water behave differently. Leaves give shade, and plants use water in a process that can cool the surrounding air. Replacing a field with dark pavement removes those cooling effects while adding a surface that can stay warm. The gap can become especially noticeable after sunset, when the pavement is still giving up the heat it collected earlier.\n\nC. Street design also matters. Tall buildings can obstruct wind that might otherwise carry warm air away. Narrow streets may hold heat between walls. Cars, air conditioners and industrial equipment add waste heat directly. A heat island is therefore not explained by a single material or one vehicle. Weather can strengthen or weaken it: calm, clear conditions favour stronger differences, while wind and cloud cover can reduce them.\n\nD. Scientists distinguish between the temperature of a surface and that of the air above it. A roof seen from a thermal sensor can be much hotter than the air a pedestrian breathes. Both measurements are useful, but they answer different questions. The first helps identify where materials absorb and emit heat; the second helps assess conditions people experience. A map of rooftop temperatures should not be read as if it were automatically a map of air temperature.\n\nE. The effects extend beyond personal comfort. Extra heat can raise demand for air conditioning, especially on hot afternoons. Higher electricity demand can increase costs and, depending on the power source, pollution. Heat can also make outdoor work and travel riskier for some people. Water flowing off a hot road or roof may enter a stream warmer than before, affecting aquatic life. These consequences show why heat islands are also a planning issue.\n\nF. Responses must match the place. Trees provide shade where they can grow and be maintained. A reflective roof may absorb less sunlight, while a green roof may offer plant cover. Parks and water can make local pockets of cooler air. None is a universal solution: the amount of shade, available water, building form and local weather all influence results. Comparing measurements before and after a change can show whether the intended cooling actually occurred.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.epa.gov/heatislands/what-are-heat-islands",
+    "attribution": "Original project passage informed by US EPA heat-island guidance. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "What is the name for a city being warmer than nearby areas?",
+      "answers": [
+        "An urban heat island"
+      ],
+      "explanation": "Paragraph A gives the term.",
+      "evidence": "called an urban heat island",
+      "category": "detail",
+      "options": [
+        "An urban heat island",
+        "A solar eclipse",
+        "A sea breeze"
+      ]
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "What do many paved surfaces do after collecting sunlight?",
+      "answers": [
+        "Release heat slowly"
+      ],
+      "explanation": "Paragraph B explains delayed heating.",
+      "evidence": "release the stored heat slowly",
+      "category": "detail",
+      "options": [
+        "Release heat slowly",
+        "Turn into vegetation",
+        "Produce rain"
+      ]
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "completion",
+      "prompt": "Leaves can cool an area partly by giving ______. ONE WORD.",
+      "answers": [
+        "shade"
+      ],
+      "explanation": "Paragraph B names a cooling effect.",
+      "evidence": "Leaves give shade",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "Why can the temperature gap be noticeable after sunset?",
+      "answers": [
+        "Pavement releases heat stored earlier"
+      ],
+      "explanation": "Paragraph B explains the timing.",
+      "evidence": "pavement is still giving up the heat it collected earlier",
+      "category": "inference",
+      "options": [
+        "Pavement releases heat stored earlier",
+        "The Sun becomes hotter at night",
+        "Trees stop existing at night"
+      ]
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "Tall buildings can obstruct wind that would remove warm air.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Paragraph C states the effect directly.",
+      "evidence": "Tall buildings can obstruct wind",
+      "category": "tfng",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "Which equipment can add waste heat directly?",
+      "answers": [
+        "Air conditioners and industrial equipment"
+      ],
+      "explanation": "Paragraph C names these sources.",
+      "evidence": "air conditioners and industrial equipment add waste heat directly",
+      "category": "detail",
+      "options": [
+        "Air conditioners and industrial equipment",
+        "Only tree roots",
+        "Satellites in orbit"
+      ]
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "A thermal image of rooftops always shows the exact air temperature people breathe.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph D distinguishes surface and air temperatures.",
+      "evidence": "they answer different questions",
+      "category": "tfng",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "When can extra heat increase demand for cooling?",
+      "answers": [
+        "On hot afternoons"
+      ],
+      "explanation": "Paragraph E gives the timing.",
+      "evidence": "especially on hot afternoons",
+      "category": "detail",
+      "options": [
+        "On hot afternoons",
+        "Only during snowfall",
+        "Only before sunrise"
+      ]
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "Hot runoff from roads and roofs may affect which environment?",
+      "answers": [
+        "A stream"
+      ],
+      "explanation": "Paragraph E describes the water impact.",
+      "evidence": "enter a stream warmer than before",
+      "category": "detail",
+      "options": [
+        "A stream",
+        "The upper atmosphere",
+        "A desert cave"
+      ]
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What should planners compare to judge a cooling measure?",
+      "answers": [
+        "Measurements before and after the change"
+      ],
+      "explanation": "Paragraph F recommends evaluation.",
+      "evidence": "Comparing measurements before and after a change",
+      "category": "inference",
+      "options": [
+        "Measurements before and after the change",
+        "Only the colour of the plan",
+        "Only the number of cars"
+      ]
+    }
+  ]
+}

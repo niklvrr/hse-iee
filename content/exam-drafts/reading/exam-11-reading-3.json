@@ -1,0 +1,178 @@
+{
+  "id": "reading-3",
+  "title": "A timeline hidden inside a tree",
+  "text": "A. The rings inside a tree trunk look like a series of circles, but researchers read them as a record of changing conditions. In many temperate places, a tree adds a new growth ring each year. Counting rings can help estimate its age. Measuring their width, colour and shape can reveal more: the tree may have grown well in one period and struggled in another. The pattern is evidence, not a simple diary with one clear meaning for every mark.\n\nB. To examine a living tree, an ecologist can take a narrow core with a specialised tool. The small sample contains a sequence of rings without requiring the whole tree to be cut down. A broad ring may be associated with favourable growing conditions, such as sufficient water. A narrow one may reflect stress. Yet weather is not the only influence. Insects, competition with nearby trees and changes in available light can also alter growth.\n\nC. Fire can leave a scar, while an insect outbreak may change several years of growth. Researchers therefore avoid explaining an unusual ring from one tree alone. They compare samples from trees in the same area and consider other evidence. A pattern shared by many trees is more persuasive as a signal of regional conditions than an isolated narrow ring. Careful interpretation is necessary because each tree has its own history.\n\nD. Trees that lived at different times can still contribute to one chronology. If their ring patterns overlap, researchers can match the years they shared. Then the older sequence extends the record further back. This method is called crossdating. Timbers preserved in an old building may carry a pattern that can be linked to living trees and other historical wood. The result can help place a construction event within a longer timeline.\n\nE. The method has been useful to archaeologists as well as ecologists. Wooden beams from an ancient settlement can sometimes be dated by matching their rings with an established chronology. A date for the wood is valuable, but it must be interpreted carefully: the year a tree grew a ring is not automatically the year people built a wall. Reused timber or a delay between cutting and construction can complicate the conclusion.\n\nF. A forest's average tree age can also hide an important story. One old tree among much younger neighbours may have survived while the surrounding land was cleared and later regrew. Looking only at an average would miss that history. Ring evidence becomes most useful when joined with maps, documents and knowledge of the site. Each core is a small physical sample, but comparing many samples can reveal larger changes in climate and human land use.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://home.nps.gov/articles/000/tree-rings.htm",
+    "attribution": "Original project passage informed by US National Park Service tree-ring research. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "What can counting annual rings help estimate?",
+      "answers": [
+        "A tree's age"
+      ],
+      "explanation": "Paragraph A gives this familiar use.",
+      "evidence": "estimate its age",
+      "category": "detail",
+      "options": [
+        "A tree's age",
+        "The exact height of a mountain",
+        "The number of birds nearby"
+      ]
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "What sample can be taken from a living tree without cutting it down?",
+      "answers": [
+        "A narrow core"
+      ],
+      "explanation": "Paragraph B describes the sampling method.",
+      "evidence": "a narrow core",
+      "category": "detail",
+      "options": [
+        "A narrow core",
+        "The entire trunk",
+        "All its leaves"
+      ]
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "Which condition may be associated with a broad ring?",
+      "answers": [
+        "Sufficient water"
+      ],
+      "explanation": "Paragraph B offers one example.",
+      "evidence": "sufficient water",
+      "category": "detail",
+      "options": [
+        "Sufficient water",
+        "A complete lack of light",
+        "A fire every day"
+      ]
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "Only weather can change the width of a growth ring.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph B lists other causes.",
+      "evidence": "weather is not the only influence",
+      "category": "tfng",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "completion",
+      "prompt": "A fire can leave a ______ in a tree. ONE WORD.",
+      "answers": [
+        "scar"
+      ],
+      "explanation": "Paragraph C names a fire mark.",
+      "evidence": "Fire can leave a scar",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "Why do researchers compare trees in the same area?",
+      "answers": [
+        "A shared pattern is stronger evidence of regional conditions"
+      ],
+      "explanation": "Paragraph C explains the value of multiple samples.",
+      "evidence": "A pattern shared by many trees is more persuasive",
+      "category": "inference",
+      "options": [
+        "A shared pattern is stronger evidence of regional conditions",
+        "Every tree has exactly the same history",
+        "One tree never forms rings"
+      ]
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "What is it called when overlapping ring patterns are matched?",
+      "answers": [
+        "Crossdating"
+      ],
+      "explanation": "Paragraph D names the method.",
+      "evidence": "This method is called crossdating",
+      "category": "detail",
+      "options": [
+        "Crossdating",
+        "Stratification",
+        "Irrigation"
+      ]
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "Which source of old wood may extend a ring chronology?",
+      "answers": [
+        "Timber in an old building"
+      ],
+      "explanation": "Paragraph D gives a historical source.",
+      "evidence": "Timbers preserved in an old building",
+      "category": "detail",
+      "options": [
+        "Timber in an old building",
+        "A modern plastic pipe",
+        "A fresh leaf"
+      ]
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "The date of a ring always proves the year a wall was built.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph E warns against this inference.",
+      "evidence": "not automatically the year people built a wall",
+      "category": "tfng",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What might one older tree among younger neighbours suggest?",
+      "answers": [
+        "It survived a period of land clearing"
+      ],
+      "explanation": "Paragraph F gives this interpretation.",
+      "evidence": "survived while the surrounding land was cleared and later regrew",
+      "category": "inference",
+      "options": [
+        "It survived a period of land clearing",
+        "All trees are the same age",
+        "The forest has no history"
+      ]
+    }
+  ]
+}

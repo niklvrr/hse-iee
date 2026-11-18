@@ -1,0 +1,185 @@
+{
+  "id": "listening-2",
+  "title": "West Africa’s First Underwater Museum Brings Attention to Environment",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2022/06/21/10070000-0aff-0242-2277-08da53b72dc2_hq.mp3?download=1",
+  "audioSha256": "8d8e48c9d8ee39cf2ab0cb1b1369f7d6efd6725991ca56d169c6b6c0a1592200",
+  "durationSeconds": 256.914286,
+  "transcriptFile": "exam-11-listening-2.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/west-africa-s-first-underwater-museum-brings-attention-to-environment/6626973.html",
+    "attribution": "Annika Hammerschlag reported for VOA; Gregory Stachel adapted for VOA Learning English. Audio and transcript reused with credit under VOA public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "Off which city are the underwater sculptures located?",
+      "answers": [
+        "Dakar"
+      ],
+      "explanation": "The opening places them near Dakar.",
+      "evidence": "coast of Dakar, Senegal",
+      "category": "detail",
+      "options": [
+        "Dakar",
+        "Cairo",
+        "Lisbon"
+      ]
+    },
+    {
+      "id": "l12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "How many sculptures are described?",
+      "answers": [
+        "Eight"
+      ],
+      "explanation": "The report gives the number.",
+      "evidence": "eight sculptures rising from the ocean floor",
+      "category": "detail",
+      "options": [
+        "Eight",
+        "Three",
+        "Twenty"
+      ]
+    },
+    {
+      "id": "l13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "About how deep below the surface are the works?",
+      "answers": [
+        "Five metres"
+      ],
+      "explanation": "The introduction gives the depth.",
+      "evidence": "five meters below",
+      "category": "detail",
+      "options": [
+        "Five metres",
+        "Fifty metres",
+        "One hundred metres"
+      ]
+    },
+    {
+      "id": "l14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "Which two nationalities are the artists?",
+      "answers": [
+        "Dutch and Italian"
+      ],
+      "explanation": "The artists are introduced by nationality.",
+      "evidence": "Dutch and Italian artists",
+      "category": "detail",
+      "options": [
+        "Dutch and Italian",
+        "French and Japanese",
+        "American and Canadian"
+      ]
+    },
+    {
+      "id": "l15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "Why could VOA not visit the works on its planned trip?",
+      "answers": [
+        "Poor weather"
+      ],
+      "explanation": "The report notes the visit was prevented by weather.",
+      "evidence": "because of poor weather",
+      "category": "detail",
+      "options": [
+        "Poor weather",
+        "A missing museum ticket",
+        "A broken camera"
+      ]
+    },
+    {
+      "id": "l16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "What issue does the project hope to bring attention to?",
+      "answers": [
+        "Pollution"
+      ],
+      "explanation": "The stated goal is environmental awareness.",
+      "evidence": "attention to the pollution that surrounds the sculptures",
+      "category": "detail",
+      "options": [
+        "Pollution",
+        "Rail transport",
+        "Online shopping"
+      ]
+    },
+    {
+      "id": "l17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "A 2015 ban on single-use plastic was fully enforced.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The report says the law was never enforced.",
+      "evidence": "it was never enforced",
+      "category": "tfng",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "l18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "What material are the underwater sculptures made from?",
+      "answers": [
+        "Clay"
+      ],
+      "explanation": "The report identifies the material.",
+      "evidence": "made of a material called clay",
+      "category": "detail",
+      "options": [
+        "Clay",
+        "Ice",
+        "Steel"
+      ]
+    },
+    {
+      "id": "l19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "What sea creatures are named as covering the sculptures?",
+      "answers": [
+        "Barnacles, shellfish and urchins"
+      ],
+      "explanation": "The report lists the organisms.",
+      "evidence": "barnacles, shellfish and urchins",
+      "category": "detail",
+      "options": [
+        "Barnacles, shellfish and urchins",
+        "Only whales and dolphins",
+        "Only sharks and tuna"
+      ]
+    },
+    {
+      "id": "l20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What do organizers plan to add over time?",
+      "answers": [
+        "New sculptures by local artists"
+      ],
+      "explanation": "The closing states the plan.",
+      "evidence": "create new sculptures that will be added",
+      "category": "detail",
+      "options": [
+        "New sculptures by local artists",
+        "A road over the water",
+        "A hotel on the seabed"
+      ]
+    }
+  ]
+}

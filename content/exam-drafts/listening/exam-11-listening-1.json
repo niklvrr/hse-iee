@@ -1,0 +1,181 @@
+{
+  "id": "listening-1",
+  "title": "Learning English Expressions or Idioms",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2024/08/28/01000000-c0a8-0242-611e-08dcc7612658_hq.mp3?download=1",
+  "audioSha256": "2b926b69ac950e003c33d51a448f257d71d1e056b89ad799c53145a87025f9a6",
+  "durationSeconds": 232.150204,
+  "transcriptFile": "exam-11-listening-1.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/learning-english-expressions-or-idioms/7759223.html",
+    "attribution": "Andrew Smith, VOA Learning English. Audio and transcript reused with credit under VOA public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "How many words can form an idiom, at minimum?",
+      "answers": [
+        "Two"
+      ],
+      "explanation": "The definition says two or more.",
+      "evidence": "two or more words",
+      "category": "detail",
+      "options": [
+        "Two",
+        "One",
+        "Ten"
+      ]
+    },
+    {
+      "id": "l2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "Why might the meaning of an idiom be difficult to guess?",
+      "answers": [
+        "The individual words may not reveal it"
+      ],
+      "explanation": "The speaker warns against literal interpretation.",
+      "evidence": "cannot be understood just by knowing each of the words",
+      "category": "detail",
+      "options": [
+        "The individual words may not reveal it",
+        "It must contain a number",
+        "It is always written in Latin"
+      ]
+    },
+    {
+      "id": "l3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "Which expression is used as the first example?",
+      "answers": [
+        "Think outside the box"
+      ],
+      "explanation": "The teacher begins with this expression.",
+      "evidence": "think outside the box",
+      "category": "detail",
+      "options": [
+        "Think outside the box",
+        "Break the ice",
+        "On the same page"
+      ]
+    },
+    {
+      "id": "l4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "What extra information can make an idiom easier to understand?",
+      "answers": [
+        "The surrounding sentences"
+      ],
+      "explanation": "The speaker recommends using context.",
+      "evidence": "they usually say more than one sentence",
+      "category": "inference",
+      "options": [
+        "The surrounding sentences",
+        "Only the spelling of one word",
+        "The size of the font"
+      ]
+    },
+    {
+      "id": "l5",
+      "number": 5,
+      "type": "completion",
+      "prompt": "Thinking outside the box means thinking in ______ ways. ONE WORD.",
+      "answers": [
+        "creative"
+      ],
+      "explanation": "The teacher explains the expression.",
+      "evidence": "think in new or creative ways",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "l6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "How should learners avoid translating idioms?",
+      "answers": [
+        "Word for word"
+      ],
+      "explanation": "The advice warns against literal translation.",
+      "evidence": "avoid translating the idioms directly, word-for-word",
+      "category": "detail",
+      "options": [
+        "Word for word",
+        "Using a dictionary at all",
+        "After hearing the context"
+      ]
+    },
+    {
+      "id": "l7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "An unrelated group of words in a conversation may be an idiom.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "One clue is apparent irrelevance to the subject.",
+      "evidence": "seem very unrelated to a subject under discussion",
+      "category": "tfng",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "l8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "Who can help learners understand an idiom's tone?",
+      "answers": [
+        "Native speakers"
+      ],
+      "explanation": "The speaker recommends asking experienced speakers.",
+      "evidence": "ask native speakers about them",
+      "category": "detail",
+      "options": [
+        "Native speakers",
+        "Only computer programmers",
+        "Only museum staff"
+      ]
+    },
+    {
+      "id": "l9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "Which is likely harder for learners, understanding idioms or using them in speech?",
+      "answers": [
+        "Using them in speaking"
+      ],
+      "explanation": "The speaker compares receptive and productive use.",
+      "evidence": "easier for you to understand idioms than to use them in speaking",
+      "category": "detail",
+      "options": [
+        "Using them in speaking",
+        "Understanding them",
+        "Finding them in a book"
+      ]
+    },
+    {
+      "id": "l10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What does throw in the towel mean in the lesson?",
+      "answers": [
+        "To give up"
+      ],
+      "explanation": "The lesson immediately explains the idiom.",
+      "evidence": "in other words, do not give up",
+      "category": "detail",
+      "options": [
+        "To give up",
+        "To dry a towel",
+        "To become proud"
+      ]
+    }
+  ]
+}
