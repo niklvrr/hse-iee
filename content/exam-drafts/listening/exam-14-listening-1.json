@@ -1,0 +1,185 @@
+{
+  "id": "listening-1",
+  "title": "Proposed Living Space at California University Causes Big Debate",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2021/11/11/b2784b9a-2afc-4b91-af2c-b525e059d967.mp3?download=1",
+  "audioSha256": "28c775eba85f07e76b58b447181914a146e7f6cfafa2ae3670282167f904d15d",
+  "durationSeconds": 528.822857,
+  "transcriptFile": "exam-14-listening-1.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/proposed-living-space-at-california-university-causes-big-debate-/6309394.html",
+    "attribution": "Dan Friedell, VOA Learning English. Audio and transcript credited under VOA public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "Who funded the proposed dorm?",
+      "answers": [
+        "Charles Munger"
+      ],
+      "explanation": "The report says: \"Charles Munger recently gave $200 million\".",
+      "evidence": "Charles Munger recently gave $200 million",
+      "category": "detail",
+      "options": [
+        "Charles Munger",
+        "Nolan Gray",
+        "Matt Poldberg"
+      ]
+    },
+    {
+      "id": "l2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "How many students could live there?",
+      "answers": [
+        "4,500"
+      ],
+      "explanation": "The report says: \"beds for 4,500 students\".",
+      "evidence": "beds for 4,500 students",
+      "category": "detail",
+      "options": [
+        "4,500",
+        "1,300",
+        "25,000"
+      ]
+    },
+    {
+      "id": "l3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "What will most sleeping areas lack?",
+      "answers": [
+        "Windows"
+      ],
+      "explanation": "The report says: \"will not have windows\".",
+      "evidence": "will not have windows",
+      "category": "detail",
+      "options": [
+        "Windows",
+        "Beds",
+        "Doors"
+      ]
+    },
+    {
+      "id": "l4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "What does Munger emphasize in the design?",
+      "answers": [
+        "Public spaces"
+      ],
+      "explanation": "The report says: \"more importance on public spaces\".",
+      "evidence": "more importance on public spaces",
+      "category": "detail",
+      "options": [
+        "Public spaces",
+        "Private gardens",
+        "Parking"
+      ]
+    },
+    {
+      "id": "l5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "Why did an architect leave the project?",
+      "answers": [
+        "He objected to the design"
+      ],
+      "explanation": "The report says an architect dropped out and called the project disturbing.",
+      "evidence": "one of its architects dropped out",
+      "category": "detail",
+      "options": [
+        "He objected to the design",
+        "He retired",
+        "He lost funding"
+      ]
+    },
+    {
+      "id": "l6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "What did Munger compare windowless rooms to?",
+      "answers": [
+        "Cruise ship rooms"
+      ],
+      "explanation": "The report says: \"rooms on large vacation boats known as cruise ships\".",
+      "evidence": "rooms on large vacation boats known as cruise ships",
+      "category": "detail",
+      "options": [
+        "Cruise ship rooms",
+        "Hospital rooms",
+        "School rooms"
+      ]
+    },
+    {
+      "id": "l7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "What does UCSB lack?",
+      "answers": [
+        "Low-cost housing"
+      ],
+      "explanation": "The report says: \"does not have enough low-cost housing\".",
+      "evidence": "does not have enough low-cost housing",
+      "category": "detail",
+      "options": [
+        "Low-cost housing",
+        "Applicants",
+        "Sports fields"
+      ]
+    },
+    {
+      "id": "l8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "Where does the university pay for some students to live?",
+      "answers": [
+        "Hotels"
+      ],
+      "explanation": "The report says: \"the university pays hotels\".",
+      "evidence": "the university pays hotels",
+      "category": "detail",
+      "options": [
+        "Hotels",
+        "Cruise ships",
+        "Libraries"
+      ]
+    },
+    {
+      "id": "l9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "According to Iyer, what has not grown with enrollment?",
+      "answers": [
+        "Housing"
+      ],
+      "explanation": "The report says: \"it has not been building more housing\".",
+      "evidence": "it has not been building more housing",
+      "category": "detail",
+      "options": [
+        "Housing",
+        "Tuition",
+        "The coastline"
+      ]
+    },
+    {
+      "id": "l10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "How does UCSB describe Munger Hall as a solution?",
+      "answers": [
+        "Partial"
+      ],
+      "explanation": "The report says: \"partial fulfillment of our responsibility\".",
+      "evidence": "partial fulfillment of our responsibility",
+      "category": "detail",
+      "options": [
+        "Partial",
+        "Permanent and complete",
+        "Unnecessary"
+      ]
+    }
+  ]
+}

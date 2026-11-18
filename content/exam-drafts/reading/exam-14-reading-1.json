@@ -1,0 +1,174 @@
+{
+  "id": "reading-1",
+  "title": "What does a rent figure leave out?",
+  "text": "A. A person comparing two homes may begin with the advertised rent. That is a useful starting point, but it is not the household's whole housing cost. The monthly bill may also include utilities, fees or insurance. A low rent can become difficult to manage when winter heating costs are high. A household therefore needs to compare the amount it must actually pay with the income it can rely on, not with a hopeful estimate of future earnings.\n\nB. In the United States, housing researchers often describe a household as cost burdened when housing costs take more than 30 percent of its income. A household paying more than half is usually described as severely cost burdened. These measures help compare groups and track changes over time. They are not a perfect test of comfort. Two families with the same percentage may have very different amounts left for food, travel and medical care, especially if one earns far less.\n\nC. The location of a cheaper home can change its real cost. A long journey to work may require a car, fuel and time. A home near a reliable train might have a higher rent but lower travel expenses. The comparison depends on each person's work, caring duties and available transport. This is why a city cannot judge a housing plan by the number of low-priced units alone. It must ask whether people can reach the services they use.\n\nD. The size and condition of a home matter too. An overcrowded flat may be inexpensive per person yet make study, sleep or privacy difficult. Poor insulation may increase energy bills. A damp room can create problems that an attractive listing photograph does not show. Repairs and maintenance affect owners as well as renters. Housing affordability is therefore connected to housing quality, not only to the price printed in an advertisement.\n\nE. Averages can hide local differences. If a city reports one median rent, it may combine small rooms far from jobs with larger homes near them. A useful report should separate housing types and neighbourhoods and compare them with household incomes. It should also explain what its cost measure includes. Without that information, a falling average could merely reflect a growing number of very small homes rather than better choices for families.\n\nF. No single number settles whether a particular home is affordable for a particular person. The 30-percent measure gives a warning sign, while details about transport, energy, size and security explain the daily experience behind it. A good decision uses both: a clear comparable indicator and a close look at the people whose housing choices are limited.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://archives.hud.gov/budget/fy26/app.cfm",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "What should a household compare with reliable income?",
+      "answers": [
+        "The amount it must actually pay"
+      ],
+      "explanation": "The passage says: \"the amount it must actually pay with the income it can rely on\".",
+      "evidence": "the amount it must actually pay with the income it can rely on",
+      "category": "inference",
+      "options": [
+        "The amount it must actually pay",
+        "Only the advertised rent",
+        "An estimate of next year’s salary"
+      ]
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "completion",
+      "prompt": "The monthly housing bill may include utilities, fees or ______. ONE WORD.",
+      "answers": [
+        "insurance"
+      ],
+      "explanation": "The passage says: \"utilities, fees or insurance\".",
+      "evidence": "utilities, fees or insurance",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "When is a household commonly called cost burdened?",
+      "answers": [
+        "When housing takes over 30 percent of income"
+      ],
+      "explanation": "The passage says: \"more than 30 percent of its income\".",
+      "evidence": "more than 30 percent of its income",
+      "category": "detail",
+      "options": [
+        "When housing takes over 30 percent of income",
+        "When housing takes 10 percent",
+        "When it owns two homes"
+      ]
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "What share is associated with severe cost burden?",
+      "answers": [
+        "More than half of income"
+      ],
+      "explanation": "The passage says: \"paying more than half is usually described as severely cost burdened\".",
+      "evidence": "paying more than half is usually described as severely cost burdened",
+      "category": "detail",
+      "options": [
+        "More than half of income",
+        "Less than a tenth",
+        "Exactly one quarter"
+      ]
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "The same cost percentage always leaves families with the same money for other needs.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage says: \"very different amounts left for food, travel and medical care\".",
+      "evidence": "very different amounts left for food, travel and medical care",
+      "category": "tfng",
+      "options": [
+        "FALSE",
+        "TRUE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "Why could a home with higher rent cost less overall?",
+      "answers": [
+        "It may reduce travel expenses"
+      ],
+      "explanation": "The passage says: \"higher rent but lower travel expenses\".",
+      "evidence": "higher rent but lower travel expenses",
+      "category": "inference",
+      "options": [
+        "It may reduce travel expenses",
+        "It always includes free food",
+        "It has more rooms"
+      ]
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "What should a city ask besides counting low-priced homes?",
+      "answers": [
+        "Whether residents can reach services"
+      ],
+      "explanation": "The passage says: \"whether people can reach the services they use\".",
+      "evidence": "whether people can reach the services they use",
+      "category": "detail",
+      "options": [
+        "Whether residents can reach services",
+        "Whether all buildings look alike",
+        "Whether the street name is short"
+      ]
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "completion",
+      "prompt": "Poor ______ may increase energy bills. ONE WORD.",
+      "answers": [
+        "insulation"
+      ],
+      "explanation": "The passage says: \"Poor insulation may increase energy bills\".",
+      "evidence": "Poor insulation may increase energy bills",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "What can a citywide median rent conceal?",
+      "answers": [
+        "Differences between housing types and neighbourhoods"
+      ],
+      "explanation": "The passage says: \"separate housing types and neighbourhoods\".",
+      "evidence": "separate housing types and neighbourhoods",
+      "category": "detail",
+      "options": [
+        "Differences between housing types and neighbourhoods",
+        "The colour of every roof",
+        "The number of bus drivers"
+      ]
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What is the 30-percent measure described as?",
+      "answers": [
+        "A warning sign"
+      ],
+      "explanation": "The passage says: \"The 30-percent measure gives a warning sign\".",
+      "evidence": "The 30-percent measure gives a warning sign",
+      "category": "detail",
+      "options": [
+        "A warning sign",
+        "A complete decision rule",
+        "An insurance payment"
+      ]
+    }
+  ]
+}
