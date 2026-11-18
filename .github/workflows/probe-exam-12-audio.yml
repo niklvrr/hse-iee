@@ -2,6 +2,8 @@ name: Probe exam 12 audio
 on:
   push:
     branches: [codex/exam-12-content]
+  pull_request:
+    branches: [main]
 permissions:
   contents: read
 jobs:
