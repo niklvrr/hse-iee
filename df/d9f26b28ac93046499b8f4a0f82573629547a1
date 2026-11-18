@@ -1,0 +1,55 @@
+IMPLEMENTATION_STATUS.md
+  s_fe0fd92ea6db40::t_4bdbcbc2c356f6 7-9,15-16,29-31,55,63-64
+  s_fe0fd92ea6db40::t_3549166d283748 37-38
+CLOUD_IMPLEMENTATION_STATUS.md
+  s_fe0fd92ea6db40::t_8687cfe4aec39a 3,37
+packages/shared/content.ts
+  s_fe0fd92ea6db40::t_e6384a4c3f5f72 6
+tests/e2e/voa-live.spec.ts
+  s_fe0fd92ea6db40::t_e6384a4c3f5f72 5
+content/exam-drafts/listening/transcripts/exam-11-listening-1.txt
+  s_fe0fd92ea6db40::t_901b64516e7774 17-22
+  s_fe0fd92ea6db40::t_63f828fd36efa2 1-16,23-33
+content/exam-drafts/reading/exam-11-reading-1.json
+  s_fe0fd92ea6db40::t_942010d3344462 1-178
+content/exam-drafts/reading/exam-11-reading-2.json
+  s_fe0fd92ea6db40::t_942010d3344462 1-174
+content/exam-drafts/listening/exam-11-listening-1.json
+  s_fe0fd92ea6db40::t_5acd011f6366f3 1-181
+tests/api.test.ts
+  s_fe0fd92ea6db40::t_e6384a4c3f5f72 14
+apps/server/store.ts
+  s_fe0fd92ea6db40::t_e6384a4c3f5f72 180
+content/exam-drafts/listening/exam-11-listening-2.json
+  s_fe0fd92ea6db40::t_5acd011f6366f3 1-185
+content/exam-drafts/listening/exam-11-listening-3.json
+  s_fe0fd92ea6db40::t_5acd011f6366f3 1-181
+tests/e2e/app.spec.ts
+  s_fe0fd92ea6db40::t_e6384a4c3f5f72 53,55,58,66
+README.md
+  s_fe0fd92ea6db40::t_8687cfe4aec39a 70
+content/exam-drafts/listening/transcripts/exam-11-listening-3.txt
+  s_fe0fd92ea6db40::t_63f828fd36efa2 1-29
+content/exam-drafts/listening/transcripts/exam-11-listening-2.txt
+  s_fe0fd92ea6db40::t_63f828fd36efa2 1-25
+content/exam-drafts/README.md
+  s_fe0fd92ea6db40::t_8687cfe4aec39a 7,9,11
+content/exam-drafts/reading/exam-11-reading-3.json
+  s_fe0fd92ea6db40::t_942010d3344462 1-178
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "dfd9f26b28ac93046499b8f4a0f82573629547a1",
+  "prompts": {},
+  "sessions": {
+    "s_fe0fd92ea6db40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e7cb-3147-7e30-9a3f-1ccd2f4d1272",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}
