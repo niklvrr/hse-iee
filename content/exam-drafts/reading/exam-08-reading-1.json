@@ -1,0 +1,174 @@
+{
+  "id": "reading-1",
+  "title": "When the sea rises with a storm",
+  "text": "A. A coastal forecast may mention high waves, a high tide and a storm surge in the same sentence. These terms describe different things. Storm surge is an unusual rise of seawater above the level that the normal astronomical tide would have produced. It is primarily driven by a storm's winds pushing water toward land. A large wave may break and disappear in seconds; a surge raises the underlying water level over a much wider area and can keep low ground flooded.\n\nB. The actual water level seen on shore is called the storm tide when the surge combines with the normal tide. If a cyclone arrives around the time of a naturally high tide, the two effects add together. The normal tide itself follows the gravitational influence of the Moon and Sun; it is not created by the storm. Keeping these definitions separate helps explain why two storms with similar winds can produce different water levels at the same beach.\n\nC. Wind speed matters, yet it is only one part of the forecast. A storm with a broad field of strong winds can push water over a larger stretch of coast. Its forward speed and the angle at which it approaches shore also affect the result. The shape of a bay can funnel water inward, while the depth and slope of the sea floor influence how readily it piles up. Forecasters therefore cannot simply convert a hurricane's category into one precise flood height for every town.\n\nD. Shallow coastal water offers less room for the wind-driven flow to circulate beneath the surface. As a storm moves into this shallower region, water can accumulate near the shoreline. The raised level can push inland through river mouths and bays as well as across beaches. This is why a place beyond the open coast can still face dangerous flooding. On nearly flat land, even a moderate rise may travel a long way inland.\n\nE. Surge forecasts are useful for decisions, but they carry uncertainty. A small change in a storm's track can shift which communities face the strongest onshore winds. Local landforms also matter at scales that a single regional number cannot show. People should read location-specific warnings and evacuation instructions, rather than assuming that a previous storm provides an exact template. Waves may ride on top of the already raised water and increase the damage to structures.\n\nF. The distinction between surge and storm tide is more than vocabulary. It tells a planner which height comes from the storm and which comes from the predictable tide. It also tells residents why a flood risk can change as the time of landfall changes. Measuring, modelling and communicating both components lets a community prepare for the total water level it might actually experience.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://oceanservice.noaa.gov/facts/stormsurge-stormtide.html",
+    "attribution": "Original project passage informed by NOAA Ocean Service's storm surge explainer. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "What is storm surge?",
+      "options": [
+        "An unusual seawater rise above the predicted tide",
+        "A single breaking wave",
+        "The Moon's regular gravitational tide"
+      ],
+      "answers": [
+        "An unusual seawater rise above the predicted tide"
+      ],
+      "explanation": "Storm surge is defined against the normal tide.",
+      "evidence": "an unusual rise of seawater above the level that the normal astronomical tide would have produced",
+      "category": "detail"
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "tfng",
+      "prompt": "A storm surge is the same as one large wave.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage distinguishes a short-lived wave from a broad water-level rise.",
+      "evidence": "A large wave may break and disappear in seconds; a surge raises the underlying water level",
+      "category": "tfng"
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "completion",
+      "prompt": "The total observed water level during a storm is called the storm ______. ONE WORD.",
+      "answers": [
+        "tide"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph B names the combined level.",
+      "evidence": "called the storm tide when the surge combines",
+      "category": "completion"
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "What causes the normal astronomical tide?",
+      "options": [
+        "The gravitational influence of the Moon and Sun",
+        "The storm's wind alone",
+        "The shape of buildings"
+      ],
+      "answers": [
+        "The gravitational influence of the Moon and Sun"
+      ],
+      "explanation": "The ordinary tide has a separate cause.",
+      "evidence": "gravitational influence of the Moon and Sun",
+      "category": "detail"
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "Which storm characteristic can spread pushed water across a larger coast?",
+      "options": [
+        "A broad field of strong winds",
+        "A small eye alone",
+        "A short storm name"
+      ],
+      "answers": [
+        "A broad field of strong winds"
+      ],
+      "explanation": "The width of the wind field affects the coast exposed.",
+      "evidence": "broad field of strong winds can push water over a larger stretch",
+      "category": "detail"
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "tfng",
+      "prompt": "A hurricane category gives the exact flood height for every coastal town.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The text rules out one exact height based on category.",
+      "evidence": "cannot simply convert a hurricane's category into one precise flood height",
+      "category": "tfng"
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "Why can a community beyond an open beach still flood?",
+      "options": [
+        "Raised water can move through rivers and bays",
+        "Only waves travel inland",
+        "All rivers flow directly uphill"
+      ],
+      "answers": [
+        "Raised water can move through rivers and bays"
+      ],
+      "explanation": "The passage describes inland routes for raised water.",
+      "evidence": "push inland through river mouths and bays",
+      "category": "detail"
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "completion",
+      "prompt": "A small change in the storm's ______ can alter the area of greatest risk. ONE WORD.",
+      "answers": [
+        "track"
+      ],
+      "maxWords": 1,
+      "explanation": "Forecast location depends on the path.",
+      "evidence": "A small change in a storm's track",
+      "category": "completion"
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "What should residents follow when making evacuation decisions?",
+      "options": [
+        "Location-specific warnings and instructions",
+        "Only memories of a previous storm",
+        "The hurricane's name"
+      ],
+      "answers": [
+        "Location-specific warnings and instructions"
+      ],
+      "explanation": "Paragraph E advises local guidance.",
+      "evidence": "read location-specific warnings and evacuation instructions",
+      "category": "detail"
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "Why distinguish surge from storm tide?",
+      "options": [
+        "To separate the storm contribution from the predictable tide",
+        "To ignore the total water level",
+        "To prove waves never cause damage"
+      ],
+      "answers": [
+        "To separate the storm contribution from the predictable tide"
+      ],
+      "explanation": "The final paragraph explains the practical difference.",
+      "evidence": "which height comes from the storm and which comes from the predictable tide",
+      "category": "inference"
+    }
+  ]
+}

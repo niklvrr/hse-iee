@@ -1,0 +1,185 @@
+{
+  "id": "listening-2",
+  "title": "How to Make a Complaint",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2018/11/13/54eeaaa5-f7b9-4572-ae60-81fdb12fccb4_hq.mp3?download=1",
+  "audioSha256": "802d9303271bef2adac658b7e37225a4089487e47210ced1b52766b284ed2d04",
+  "durationSeconds": 441.104,
+  "transcriptFile": "exam-07-listening-2.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/how-to-make-a-complaint-in-english/4657004.html",
+    "attribution": "Alice Bryant, VOA Learning English. Audio and transcript: VOA Learning English; reused with credit under VOA's public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "What happens to the clothes in the opening example?",
+      "options": [
+        "A shirt gets a hole and pants change colour",
+        "The clothes are lost at an airport",
+        "A jacket becomes too small"
+      ],
+      "answers": [
+        "A shirt gets a hole and pants change colour"
+      ],
+      "explanation": "The dry cleaner's work damages two items.",
+      "evidence": "a hole in your favorite shirt and your pants have changed color",
+      "category": "detail"
+    },
+    {
+      "id": "l12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "What are the three suggested complaint steps?",
+      "options": [
+        "Explain, state feelings, ask for action",
+        "Accuse, threaten, leave",
+        "Pay, wait, apologise"
+      ],
+      "answers": [
+        "Explain, state feelings, ask for action"
+      ],
+      "explanation": "The programme gives a three-step sequence.",
+      "evidence": "explaining the problem; stating your feelings; and asking for action",
+      "category": "detail"
+    },
+    {
+      "id": "l13",
+      "number": 13,
+      "type": "tfng",
+      "prompt": "Polite complaint language in English is usually indirect.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "The lesson explicitly describes it this way.",
+      "evidence": "polite language is usually indirect",
+      "category": "tfng"
+    },
+    {
+      "id": "l14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "Why might 'You didn't bring my drink' be ineffective?",
+      "options": [
+        "It may sound too direct and critical",
+        "It is impossible to understand",
+        "It asks for a refund"
+      ],
+      "answers": [
+        "It may sound too direct and critical"
+      ],
+      "explanation": "The server may become defensive.",
+      "evidence": "may be too direct. It may sound critical",
+      "category": "detail"
+    },
+    {
+      "id": "l15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "Which opener politely points out a possible error?",
+      "options": [
+        "There seems to be a mistake",
+        "You are always wrong",
+        "Give me money now"
+      ],
+      "answers": [
+        "There seems to be a mistake"
+      ],
+      "explanation": "The phrase appears in the billing example.",
+      "evidence": "There seems to be a mistake",
+      "category": "detail"
+    },
+    {
+      "id": "l16",
+      "number": 16,
+      "type": "tfng",
+      "prompt": "Stating feelings is necessary for every minor complaint.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The speaker says that step is often unnecessary.",
+      "evidence": "This step is often not necessary",
+      "category": "tfng"
+    },
+    {
+      "id": "l17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "What continuing issue is used in the feelings example?",
+      "options": [
+        "A mouse problem in an apartment",
+        "A missing airport bag",
+        "A broken school bell"
+      ],
+      "answers": [
+        "A mouse problem in an apartment"
+      ],
+      "explanation": "The building manager hears about mice.",
+      "evidence": "there is still a mouse problem in my apartment",
+      "category": "detail"
+    },
+    {
+      "id": "l18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "What important step do some people forget?",
+      "options": [
+        "Asking for action",
+        "Explaining the problem",
+        "Saying hello"
+      ],
+      "answers": [
+        "Asking for action"
+      ],
+      "explanation": "The report warns about omitting step three.",
+      "evidence": "forget step 3",
+      "category": "detail"
+    },
+    {
+      "id": "l19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "What can a customer ask if another person must handle the issue?",
+      "options": [
+        "Could I please speak with the manager?",
+        "Can I leave the building?",
+        "Where is the train station?"
+      ],
+      "answers": [
+        "Could I please speak with the manager?"
+      ],
+      "explanation": "The lesson gives a manager request.",
+      "evidence": "Could I please speak with the manager?",
+      "category": "detail"
+    },
+    {
+      "id": "l20",
+      "number": 20,
+      "type": "tfng",
+      "prompt": "The report tells us exactly how the damaged-clothing dispute ends.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "It says the outcome is unknown.",
+      "evidence": "we don’t know how this dispute ends",
+      "category": "tfng"
+    }
+  ]
+}

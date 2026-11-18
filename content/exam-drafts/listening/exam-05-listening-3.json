@@ -1,0 +1,181 @@
+{
+  "id": "listening-3",
+  "title": "Grammar and Cleaning Verbs",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2023/08/09/01000000-0aff-0242-34be-08db99110b8a_hq.mp3?download=1",
+  "audioSha256": "bd74e82c28761bed25de878aba257e93384739b30f526f06e24b23d43a40c80f",
+  "durationSeconds": 291.213,
+  "transcriptFile": "exam-05-listening-3.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/grammar-and-cleaning/7216842.html",
+    "attribution": "John Russell, VOA Learning English. Audio and transcript: VOA Learning English; reused with credit under VOA's public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "Which word is the broadest term for the activities in the lesson?",
+      "options": [
+        "Clean",
+        "Sweep",
+        "Dust"
+      ],
+      "answers": [
+        "Clean"
+      ],
+      "explanation": "The speaker calls clean the general term.",
+      "evidence": "“Clean” is the widest in meaning",
+      "category": "detail"
+    },
+    {
+      "id": "l22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "What tool is used when someone sweeps?",
+      "options": [
+        "A broom",
+        "A vacuum cleaner",
+        "A wet cloth"
+      ],
+      "answers": [
+        "A broom"
+      ],
+      "explanation": "The definition of sweep names a broom.",
+      "evidence": "remove dust or dirt with a broom",
+      "category": "detail"
+    },
+    {
+      "id": "l23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "Which verb means cleaning with water and soap?",
+      "options": [
+        "Wash",
+        "Dust",
+        "Vacuum"
+      ],
+      "answers": [
+        "Wash"
+      ],
+      "explanation": "The lesson gives a direct definition.",
+      "evidence": "clean something with water and soap",
+      "category": "detail"
+    },
+    {
+      "id": "l24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "What might someone use when dusting a surface?",
+      "options": [
+        "A cloth",
+        "A hose",
+        "A shovel"
+      ],
+      "answers": [
+        "A cloth"
+      ],
+      "explanation": "The dusting example mentions a cloth.",
+      "evidence": "wiping the surface, often with cloth",
+      "category": "detail"
+    },
+    {
+      "id": "l25",
+      "number": 25,
+      "type": "completion",
+      "prompt": "A transitive verb takes a direct ______. ONE WORD.",
+      "answers": [
+        "object"
+      ],
+      "maxWords": 1,
+      "explanation": "This is the grammar definition in the report.",
+      "evidence": "Transitive means to take a direct object",
+      "category": "completion"
+    },
+    {
+      "id": "l26",
+      "number": 26,
+      "type": "tfng",
+      "prompt": "An intransitive use requires a direct object.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The speaker defines intransitive as not taking an object.",
+      "evidence": "Intransitive means to not take a direct object",
+      "category": "tfng"
+    },
+    {
+      "id": "l27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "In 'I am cleaning my house', which words form the object?",
+      "options": [
+        "My house",
+        "I",
+        "Am cleaning"
+      ],
+      "answers": [
+        "My house"
+      ],
+      "explanation": "The programme labels my house as object.",
+      "evidence": "the object, “my house",
+      "category": "detail"
+    },
+    {
+      "id": "l28",
+      "number": 28,
+      "type": "tfng",
+      "prompt": "The sentence 'I am cleaning' contains no object.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "The report says this explicitly.",
+      "evidence": "In this example, we do not have an object",
+      "category": "tfng"
+    },
+    {
+      "id": "l29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "Why may a speaker omit the object?",
+      "options": [
+        "Speaker and listener already share the context",
+        "The verb is always passive",
+        "The speaker has forgotten the verb"
+      ],
+      "answers": [
+        "Speaker and listener already share the context"
+      ],
+      "explanation": "Shared information can make the object unnecessary.",
+      "evidence": "If the speaker and listener both know what is being discussed, then the object is not necessary",
+      "category": "detail"
+    },
+    {
+      "id": "l30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "Which sentence uses 'dust' with the bookshelf as its object?",
+      "options": [
+        "I am dusting the bookshelf.",
+        "I am sweeping.",
+        "I vacuumed."
+      ],
+      "answers": [
+        "I am dusting the bookshelf."
+      ],
+      "explanation": "The report provides the practice answer.",
+      "evidence": "I am dusting the bookshelf",
+      "category": "detail"
+    }
+  ]
+}

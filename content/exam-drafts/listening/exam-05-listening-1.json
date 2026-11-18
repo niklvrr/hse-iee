@@ -1,0 +1,177 @@
+{
+  "id": "listening-1",
+  "title": "Jazz History in New Orleans",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2016/04/29/7d0bc85c-4e07-4d07-b100-db7703b11bc6_hq.mp3?download=1",
+  "audioSha256": "44bb163906b2c0fe902eb0c3516a27aa483f0dfdf769e53841d1e23575bd9d67",
+  "durationSeconds": 548.336,
+  "transcriptFile": "exam-05-listening-1.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/americas-national-parks-new-orleans-jazz-national-historical-park/3308628.html",
+    "attribution": "Ashley Thompson, with VOA Learning English archives and National Park Service material. Audio and transcript: VOA Learning English; reused with credit under VOA's public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "Where is New Orleans located?",
+      "options": [
+        "At the mouth of the Mississippi River",
+        "On the Hudson River",
+        "Beside Lake Superior"
+      ],
+      "answers": [
+        "At the mouth of the Mississippi River"
+      ],
+      "explanation": "The introduction locates the city.",
+      "evidence": "at the mouth of the Mississippi River",
+      "category": "detail"
+    },
+    {
+      "id": "l2",
+      "number": 2,
+      "type": "completion",
+      "prompt": "The first Jazz and Heritage Festival took place in ______. ONE NUMBER.",
+      "answers": [
+        "1970"
+      ],
+      "maxWords": 1,
+      "explanation": "The report dates the first festival.",
+      "evidence": "took place in 1970",
+      "category": "completion"
+    },
+    {
+      "id": "l3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "About how many people attended the first festival?",
+      "options": [
+        "350",
+        "80,000",
+        "One million"
+      ],
+      "answers": [
+        "350"
+      ],
+      "explanation": "The 350 figure belongs to 1970.",
+      "evidence": "about 350 people attended the five-day celebration",
+      "category": "detail"
+    },
+    {
+      "id": "l4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "Which city district contains some national historical park sites?",
+      "options": [
+        "The French Quarter",
+        "Manhattan",
+        "Capitol Hill"
+      ],
+      "answers": [
+        "The French Quarter"
+      ],
+      "explanation": "The French Quarter is identified as part of the park route.",
+      "evidence": "the French Quarter",
+      "category": "detail"
+    },
+    {
+      "id": "l5",
+      "number": 5,
+      "type": "completion",
+      "prompt": "Louis Armstrong was born in New Orleans in ______. ONE NUMBER.",
+      "answers": [
+        "1901"
+      ],
+      "maxWords": 1,
+      "explanation": "The speaker gives his birth year.",
+      "evidence": "Armstrong was born in New Orleans in 1901",
+      "category": "completion"
+    },
+    {
+      "id": "l6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "Which band did Armstrong join by the age of 18?",
+      "options": [
+        "Kid Ory Band",
+        "Preservation Hall Jazz Band",
+        "Louis Armstrong and his Orchestra"
+      ],
+      "answers": [
+        "Kid Ory Band"
+      ],
+      "explanation": "The early band was Kid Ory's.",
+      "evidence": "he joined the Kid Ory Band",
+      "category": "detail"
+    },
+    {
+      "id": "l7",
+      "number": 7,
+      "type": "tfng",
+      "prompt": "Congo Square contributed sounds to the development of jazz.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "The programme connects dances and drumming with jazz.",
+      "evidence": "The sounds played a role in the development of jazz",
+      "category": "tfng"
+    },
+    {
+      "id": "l8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "What occupies the former J&M Recording Studio site today?",
+      "options": [
+        "A laundromat",
+        "A coin factory",
+        "A school"
+      ],
+      "answers": [
+        "A laundromat"
+      ],
+      "explanation": "The former studio's later use is stated.",
+      "evidence": "Today, the spot is a laundromat",
+      "category": "detail"
+    },
+    {
+      "id": "l9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "What instrument of Armstrong's is displayed at the Mint?",
+      "options": [
+        "His first cornet",
+        "His first piano",
+        "His last guitar"
+      ],
+      "answers": [
+        "His first cornet"
+      ],
+      "explanation": "The museum shows the first cornet.",
+      "evidence": "Louis Armstrong’s first cornet",
+      "category": "detail"
+    },
+    {
+      "id": "l10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "Why did the Jaffes create Preservation Hall?",
+      "options": [
+        "To protect traditional jazz sounds",
+        "To produce coins",
+        "To train mountain climbers"
+      ],
+      "answers": [
+        "To protect traditional jazz sounds"
+      ],
+      "explanation": "The report gives preservation as their aim.",
+      "evidence": "to protect and preserve the city’s traditional jazz sounds",
+      "category": "detail"
+    }
+  ]
+}

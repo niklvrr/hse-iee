@@ -1,0 +1,181 @@
+{
+  "id": "listening-1",
+  "title": "Restore and Recover",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2022/01/20/a6443f7d-0abd-4f0d-86bd-637307e3a038_hq.mp3?download=1",
+  "audioSha256": "91d9178b035c3bf2849ecc8a46a5e9c8f0db9ef05e51c4b0a7b403b5558acefa",
+  "durationSeconds": 244.741224,
+  "transcriptFile": "exam-10-listening-1.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/restore-and-recover/6405298.html",
+    "attribution": "Dr. Jill Robbins, VOA Learning English. Audio and transcript: VOA Learning English; reused with credit under VOA public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "Where is the reader who asks the question from?",
+      "answers": [
+        "China"
+      ],
+      "explanation": "The introduction names the reader's country.",
+      "evidence": "a reader in China",
+      "category": "detail",
+      "options": [
+        "China",
+        "India",
+        "Mexico"
+      ]
+    },
+    {
+      "id": "l2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "Which pair of verbs is the lesson about?",
+      "answers": [
+        "Restore and recover"
+      ],
+      "explanation": "The reader asks about these two verbs.",
+      "evidence": "the words \"restore\" and \"recover\"",
+      "category": "detail",
+      "options": [
+        "Restore and recover",
+        "Return and repeat",
+        "Research and report"
+      ]
+    },
+    {
+      "id": "l3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "What is the name of the Thai coastal area in the example?",
+      "answers": [
+        "Maya Bay"
+      ],
+      "explanation": "The answer identifies the place.",
+      "evidence": "Maya Bay, in Thailand",
+      "category": "detail",
+      "options": [
+        "Maya Bay",
+        "Tokyo Bay",
+        "Hudson Bay"
+      ]
+    },
+    {
+      "id": "l4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "Why did the government close the area in 2018?",
+      "answers": [
+        "It had become polluted"
+      ],
+      "explanation": "The explanation links excessive visits to pollution.",
+      "evidence": "it became polluted",
+      "category": "detail",
+      "options": [
+        "It had become polluted",
+        "There were no visitors",
+        "The beach had disappeared"
+      ]
+    },
+    {
+      "id": "l5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "What did workers plant on the sea floor?",
+      "answers": [
+        "New coral"
+      ],
+      "explanation": "The example describes reef restoration.",
+      "evidence": "plant new coral on the sea floor",
+      "category": "detail",
+      "options": [
+        "New coral",
+        "Plastic ropes",
+        "Foreign trees"
+      ]
+    },
+    {
+      "id": "l6",
+      "number": 6,
+      "type": "completion",
+      "prompt": "The movie makers removed some native ______. ONE WORD.",
+      "answers": [
+        "plants"
+      ],
+      "explanation": "The text names the vegetation that was removed.",
+      "evidence": "took away some of the plants",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "l7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "What does restore mean in this lesson?",
+      "answers": [
+        "To give back something lost"
+      ],
+      "explanation": "The speaker defines the verb.",
+      "evidence": "to give back something that was lost or taken",
+      "category": "detail",
+      "options": [
+        "To give back something lost",
+        "To predict the weather",
+        "To postpone a visit"
+      ]
+    },
+    {
+      "id": "l8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "What does recover mean here?",
+      "answers": [
+        "To regain something lost"
+      ],
+      "explanation": "The speaker gives a related definition.",
+      "evidence": "to get back or regain something that was lost",
+      "category": "detail",
+      "options": [
+        "To regain something lost",
+        "To plant a new species",
+        "To close a national park"
+      ]
+    },
+    {
+      "id": "l9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "The beach will recover immediately after new plants are introduced.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The example says recovery will take years.",
+      "evidence": "It will take a few years for the beach to recover",
+      "category": "tfng",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "l10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "Which word describes returning something lost, according to the final review?",
+      "answers": [
+        "Restore"
+      ],
+      "explanation": "The review makes the contrast explicit.",
+      "evidence": "when we return something that was lost, we “restore” it",
+      "category": "detail",
+      "options": [
+        "Restore",
+        "Recover",
+        "Forget"
+      ]
+    }
+  ]
+}

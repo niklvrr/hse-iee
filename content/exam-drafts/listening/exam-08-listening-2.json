@@ -1,0 +1,181 @@
+{
+  "id": "listening-2",
+  "title": "Perhaps and Maybe",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2024/09/06/b1ac328a-f0f3-4cc3-b04a-df8586f07a7f_hq.mp3?download=1",
+  "audioSha256": "b97f53101b41323804899e37a1c2fe84ea9661d79798f82b3bee5f462dfca23c",
+  "durationSeconds": 267.833,
+  "transcriptFile": "exam-08-listening-2.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/perhaps-and-maybe/7771274.html",
+    "attribution": "Andrew Smith, VOA Learning English. Audio and transcript: VOA Learning English; reused with credit under VOA's public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "Which country does Renata write from?",
+      "options": [
+        "Brazil",
+        "Canada",
+        "Turkiye"
+      ],
+      "answers": [
+        "Brazil"
+      ],
+      "explanation": "The introduction identifies Renata's country.",
+      "evidence": "Renata in Brazil",
+      "category": "detail"
+    },
+    {
+      "id": "l12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "What do both 'perhaps' and 'maybe' express?",
+      "options": [
+        "A guess or uncertainty",
+        "A legal obligation",
+        "A past habit"
+      ],
+      "answers": [
+        "A guess or uncertainty"
+      ],
+      "explanation": "The lesson gives their shared meaning.",
+      "evidence": "guessing or unsure about something",
+      "category": "detail"
+    },
+    {
+      "id": "l13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "How often is 'maybe' used compared with 'perhaps' in the corpus?",
+      "options": [
+        "More than twice as often",
+        "Exactly equally often",
+        "Less than half as often"
+      ],
+      "answers": [
+        "More than twice as often"
+      ],
+      "explanation": "The report cites corpus usage.",
+      "evidence": "more than twice as often as the word “perhaps",
+      "category": "detail"
+    },
+    {
+      "id": "l14",
+      "number": 14,
+      "type": "completion",
+      "prompt": "The corpus contains over one ______ words. ONE WORD.",
+      "answers": [
+        "billion"
+      ],
+      "maxWords": 1,
+      "explanation": "The corpus size is given explicitly.",
+      "evidence": "over one billion words",
+      "category": "completion"
+    },
+    {
+      "id": "l15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "Which word is used in the beach conversation?",
+      "options": [
+        "Maybe",
+        "Perhaps",
+        "May be"
+      ],
+      "answers": [
+        "Maybe"
+      ],
+      "explanation": "The dialogue uses the informal choice.",
+      "evidence": "Maybe—but I need to check the weather first",
+      "category": "detail"
+    },
+    {
+      "id": "l16",
+      "number": 16,
+      "type": "tfng",
+      "prompt": "In that casual conversation, 'perhaps' would sound less formal than 'maybe'.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The lesson says perhaps may sound too formal.",
+      "evidence": "it might sound too formal, or serious",
+      "category": "tfng"
+    },
+    {
+      "id": "l17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "Which word does the teacher say is often used in writing?",
+      "options": [
+        "Perhaps",
+        "Maybe only",
+        "Neither word"
+      ],
+      "answers": [
+        "Perhaps"
+      ],
+      "explanation": "The lesson contrasts writing with the conversation.",
+      "evidence": "in written English, we often use the word “perhaps”",
+      "category": "detail"
+    },
+    {
+      "id": "l18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "How can 'perhaps' be set between phrases in writing?",
+      "options": [
+        "With commas",
+        "With numbers",
+        "With question marks only"
+      ],
+      "answers": [
+        "With commas"
+      ],
+      "explanation": "The example describes punctuation around perhaps.",
+      "evidence": "use commas to place the word “perhaps”",
+      "category": "detail"
+    },
+    {
+      "id": "l19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "What feeling does a one-word 'Maybe.' convey after a political prediction?",
+      "options": [
+        "Doubt about the prediction",
+        "Complete certainty",
+        "A request for translation"
+      ],
+      "answers": [
+        "Doubt about the prediction"
+      ],
+      "explanation": "The teacher explains its skeptical force.",
+      "evidence": "a feeling that the government officials might be wrong",
+      "category": "inference"
+    },
+    {
+      "id": "l20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "How is 'may be' described?",
+      "options": [
+        "A verb phrase",
+        "An adverb",
+        "A punctuation mark"
+      ],
+      "answers": [
+        "A verb phrase"
+      ],
+      "explanation": "The final distinction names the grammatical class.",
+      "evidence": "the verb phrase “may be.”",
+      "category": "detail"
+    }
+  ]
+}

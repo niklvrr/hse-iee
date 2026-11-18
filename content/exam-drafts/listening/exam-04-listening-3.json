@@ -1,0 +1,182 @@
+{
+  "id": "listening-3",
+  "title": "Stress in Two-Syllable Words",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2021/11/30/e4a016f7-2555-417e-8e54-57cd18b853e5_hq.mp3?download=1",
+  "audioSha256": "f1f8ccdd409012c3dbbdcb9199594fdf62bf973d2bf14204f8c51fb87e5373a7",
+  "durationSeconds": 305.11,
+  "transcriptFile": "exam-04-listening-3.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/verbs-nouns-and-pronunciation-/6333858.html",
+    "attribution": "John Russell, VOA Learning English. Audio and transcript: VOA Learning English; reused with credit under VOA's public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "What is a noun?",
+      "options": [
+        "A name for a person, place, thing or idea",
+        "Only a word for movement",
+        "A mark between words"
+      ],
+      "answers": [
+        "A name for a person, place, thing or idea"
+      ],
+      "explanation": "The lesson defines noun broadly.",
+      "evidence": "A noun is the name of something - a person, place, thing, or idea",
+      "category": "detail"
+    },
+    {
+      "id": "l22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "What does a verb express?",
+      "options": [
+        "An action or state of being",
+        "Only the name of a place",
+        "A number of syllables"
+      ],
+      "answers": [
+        "An action or state of being"
+      ],
+      "explanation": "The definition is given directly.",
+      "evidence": "A verb is a word that expresses an action or state of being",
+      "category": "detail"
+    },
+    {
+      "id": "l23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "What is usually present in a syllable?",
+      "options": [
+        "A vowel sound",
+        "A comma",
+        "A capital letter"
+      ],
+      "answers": [
+        "A vowel sound"
+      ],
+      "explanation": "The lesson explains its sound structure.",
+      "evidence": "A syllable generally has a vowel",
+      "category": "detail"
+    },
+    {
+      "id": "l24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "What can stress involve?",
+      "options": [
+        "Greater loudness or higher pitch",
+        "Silent letters only",
+        "A slower reading speed"
+      ],
+      "answers": [
+        "Greater loudness or higher pitch"
+      ],
+      "explanation": "The definition names both acoustic cues.",
+      "evidence": "Stress means saying something louder or in a higher pitch",
+      "category": "detail"
+    },
+    {
+      "id": "l25",
+      "number": 25,
+      "type": "completion",
+      "prompt": "The noun 'computer' has ______ syllables. ONE NUMBER.",
+      "answers": [
+        "three",
+        "3"
+      ],
+      "maxWords": 1,
+      "explanation": "The syllable count is said explicitly.",
+      "evidence": "It has three syllables",
+      "category": "completion"
+    },
+    {
+      "id": "l26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "Which part of 'computer' receives stress in the example?",
+      "options": [
+        "The middle part",
+        "The first part",
+        "The final part"
+      ],
+      "answers": [
+        "The middle part"
+      ],
+      "explanation": "The speaker singles out the middle part.",
+      "evidence": "stress is on the middle part of the word",
+      "category": "detail"
+    },
+    {
+      "id": "l27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "In the noun 'produce', where is the stress?",
+      "options": [
+        "First syllable",
+        "Second syllable",
+        "No syllable"
+      ],
+      "answers": [
+        "First syllable"
+      ],
+      "explanation": "The lesson contrasts noun and verb.",
+      "evidence": "in the noun produce, the stress is on the first syllable",
+      "category": "detail"
+    },
+    {
+      "id": "l28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "In the verb 'produce', where is the stress?",
+      "options": [
+        "Second syllable",
+        "First syllable",
+        "Both equally"
+      ],
+      "answers": [
+        "Second syllable"
+      ],
+      "explanation": "The verb example shifts stress to the second part.",
+      "evidence": "in the verb produce, the stress is on the second syllable",
+      "category": "detail"
+    },
+    {
+      "id": "l29",
+      "number": 29,
+      "type": "tfng",
+      "prompt": "The lesson says longer words follow the same simple rule without complications.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The speaker limits the simple rule to two-syllable words.",
+      "evidence": "Longer words are a bit more complicated",
+      "category": "tfng"
+    },
+    {
+      "id": "l30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "Which group consists of two-syllable verbs stressed on the second syllable?",
+      "options": [
+        "Produce, succeed and employ",
+        "Building, window and garden",
+        "Ball, window and computer"
+      ],
+      "answers": [
+        "Produce, succeed and employ"
+      ],
+      "explanation": "The closing recap names the verbs.",
+      "evidence": "produce, succeed, and employ. These are all verbs with two syllables",
+      "category": "detail"
+    }
+  ]
+}

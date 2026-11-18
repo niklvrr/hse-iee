@@ -1,0 +1,174 @@
+{
+  "id": "reading-1",
+  "title": "The planet hidden in a dip of light",
+  "text": "A. A planet orbiting a distant star is usually too faint and close to the star in the sky for a simple photograph to reveal it. Astronomers can instead watch the star's brightness. If a planet passes between the star and an observer, a tiny share of the light is blocked. The event is called a transit. It is an indirect clue: the observer records a change in starlight rather than a picture of the planet's surface.\n\nB. A graph of brightness against time is called a light curve. During a transit, the line makes a shallow dip and then returns to its usual level. The depth of the dip can help estimate the planet's size relative to its star. A larger planet generally blocks more light, though a reliable calculation also needs information about the star itself. The shape of a graph matters more than a single dim reading, because a measurement might be affected by an instrument or another event.\n\nC. Repetition gives another clue. If similar dips occur at regular intervals, the time between them suggests the planet's orbital period. A short period means the planet completes its circuit relatively quickly. Astronomers can use that period to learn about the orbit, but it does not by itself reveal whether the planet has oceans, air or life. The method measures a limited set of properties, and further observations are needed for broader claims.\n\nD. A transit is visible only when the orbit is aligned with the observer's line of sight. Many real planets will never pass across their stars from Earth's viewpoint. This selection effect means a transit survey cannot simply count detected objects and call the result a complete inventory. A detection also needs checking: other patterns, including changes in the star or an eclipsing pair of stars, may imitate a planetary dip.\n\nE. Some transits offer a way to study an atmosphere. A small amount of starlight passes through the outer layers of the planet as it crosses the star. Different wavelengths may be affected in different ways. Careful measurements can suggest the presence of certain substances. Such a signal is subtle; researchers must compare observations and rule out alternative explanations before assigning a chemical interpretation.\n\nF. The transit method has found many planets because it turns a difficult visual search into a precise measurement of light over time. Its strength is also its limit: a light curve is evidence about a possible distant world, not a full portrait of it. Scientists combine repeated observations with other methods to improve confidence. The central lesson is that a small, regular change can carry useful information when its source and uncertainty are examined.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://science.nasa.gov/exoplanets/whats-a-transit/",
+    "attribution": "Original project passage informed by NASA Science's explanation of exoplanet transits. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "What is a transit?",
+      "options": [
+        "A planet passing between a star and an observer",
+        "A telescope moving between two buildings",
+        "A star changing into a planet"
+      ],
+      "answers": [
+        "A planet passing between a star and an observer"
+      ],
+      "explanation": "Paragraph A defines the alignment.",
+      "evidence": "passes between the star and an observer",
+      "category": "detail"
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "tfng",
+      "prompt": "The transit method produces a direct photograph of a planet's surface.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "It measures dimming rather than surface images.",
+      "evidence": "rather than a picture of the planet's surface",
+      "category": "tfng"
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "completion",
+      "prompt": "A graph of brightness over time is called a light ______. ONE WORD.",
+      "answers": [
+        "curve"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph B gives the graph's name.",
+      "evidence": "called a light curve",
+      "category": "completion"
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "What can the depth of a transit dip help estimate?",
+      "options": [
+        "Planet size relative to the star",
+        "The age of the telescope",
+        "Whether the planet has forests"
+      ],
+      "answers": [
+        "Planet size relative to the star"
+      ],
+      "explanation": "The dip reflects how much starlight is blocked.",
+      "evidence": "estimate the planet's size relative to its star",
+      "category": "detail"
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "What do regular repeated dips suggest?",
+      "options": [
+        "An orbital period",
+        "An instrument's purchase date",
+        "A planet's spoken language"
+      ],
+      "answers": [
+        "An orbital period"
+      ],
+      "explanation": "The spacing of dips indicates period.",
+      "evidence": "the time between them suggests the planet's orbital period",
+      "category": "detail"
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "tfng",
+      "prompt": "An orbital period alone proves that a planet has life.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage explicitly limits the inference.",
+      "evidence": "does not by itself reveal whether the planet has oceans, air or life",
+      "category": "tfng"
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "Why will some planets never be seen transiting from Earth?",
+      "options": [
+        "Their orbits are not aligned with our viewpoint",
+        "They emit no radio waves",
+        "They all orbit the Sun"
+      ],
+      "answers": [
+        "Their orbits are not aligned with our viewpoint"
+      ],
+      "explanation": "Visibility depends on alignment.",
+      "evidence": "the orbit is aligned with the observer's line of sight",
+      "category": "detail"
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "What can imitate a planetary dip?",
+      "options": [
+        "An eclipsing pair of stars",
+        "A map of the planet",
+        "The name of the star"
+      ],
+      "answers": [
+        "An eclipsing pair of stars"
+      ],
+      "explanation": "Paragraph D gives a false-positive example.",
+      "evidence": "an eclipsing pair of stars",
+      "category": "detail"
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "completion",
+      "prompt": "A transit can sometimes help study a planet's ______. ONE WORD.",
+      "answers": [
+        "atmosphere"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph E discusses light through outer layers.",
+      "evidence": "study an atmosphere",
+      "category": "completion"
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What is the main caution of the passage?",
+      "options": [
+        "A light curve is useful evidence but not a full portrait",
+        "Every dip proves a habitable world",
+        "One measurement always settles the question"
+      ],
+      "answers": [
+        "A light curve is useful evidence but not a full portrait"
+      ],
+      "explanation": "The conclusion stresses evidence and uncertainty.",
+      "evidence": "not a full portrait of it",
+      "category": "detail"
+    }
+  ]
+}

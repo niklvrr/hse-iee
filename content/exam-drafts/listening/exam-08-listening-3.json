@@ -1,0 +1,181 @@
+{
+  "id": "listening-3",
+  "title": "Desert Diversity at Joshua Tree",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2016/07/15/9d675797-73eb-4eac-858d-fb284ae495d1_hq.mp3?download=1",
+  "audioSha256": "e010836193619365526d38b1535783b42e6a920d2721d07caf21461b4d1c302a",
+  "durationSeconds": 389.616,
+  "transcriptFile": "exam-08-listening-3.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/americas-national-parks-joshua-tree-national-park/3420314.html",
+    "attribution": "Ashley Thompson, VOA Learning English, with National Park Service material. Audio and transcript: VOA Learning English; reused with credit under VOA's public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "Which two deserts meet at Joshua Tree National Park?",
+      "answers": [
+        "The Mojave and Colorado deserts"
+      ],
+      "explanation": "The report identifies both deserts.",
+      "evidence": "The Mojave Desert meets up here with the Colorado Desert",
+      "category": "detail",
+      "options": [
+        "The Mojave and Colorado deserts",
+        "The Sahara and Gobi deserts",
+        "The Sonoran and Antarctic deserts"
+      ]
+    },
+    {
+      "id": "l22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "Where is the national park located?",
+      "answers": [
+        "Southeastern California"
+      ],
+      "explanation": "The introduction gives its location.",
+      "evidence": "in southeastern California",
+      "category": "detail",
+      "options": [
+        "Southeastern California",
+        "Northern Alaska",
+        "Eastern Florida"
+      ]
+    },
+    {
+      "id": "l23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "What kind of plant is a Joshua tree?",
+      "answers": [
+        "A succulent in the yucca family"
+      ],
+      "explanation": "The report corrects its misleading name.",
+      "evidence": "succulents that belong to the yucca family",
+      "category": "detail",
+      "options": [
+        "A succulent in the yucca family",
+        "A type of pine tree",
+        "A freshwater grass"
+      ]
+    },
+    {
+      "id": "l24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "How tall can a Joshua tree grow?",
+      "answers": [
+        "Over 12 metres"
+      ],
+      "explanation": "The opening description gives the height.",
+      "evidence": "can grow over 12 meters tall",
+      "category": "detail",
+      "options": [
+        "Over 12 metres",
+        "Only 12 centimetres",
+        "Over 120 metres"
+      ]
+    },
+    {
+      "id": "l25",
+      "number": 25,
+      "type": "completion",
+      "prompt": "The high Mojave Desert is about ______ metres above sea level. ONE NUMBER.",
+      "answers": [
+        "900"
+      ],
+      "explanation": "The report gives its elevation.",
+      "evidence": "It is 900 meters above sea level",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "l26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "Which part of the park does the lower Colorado Desert occupy?",
+      "answers": [
+        "The eastern part"
+      ],
+      "explanation": "The desert is described as lower and eastern.",
+      "evidence": "It makes up the eastern part of the national park",
+      "category": "detail",
+      "options": [
+        "The eastern part",
+        "The western coast",
+        "The central lake"
+      ]
+    },
+    {
+      "id": "l27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "Approximately how many kinds of birds live in the park?",
+      "answers": [
+        "250"
+      ],
+      "explanation": "The bird count follows the wildlife examples.",
+      "evidence": "home to 250 kinds of birds",
+      "category": "detail",
+      "options": [
+        "250",
+        "25",
+        "2,500"
+      ]
+    },
+    {
+      "id": "l28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "How long do the spring blooms usually last?",
+      "answers": [
+        "Just a few weeks"
+      ],
+      "explanation": "The heat ends the bloom.",
+      "evidence": "The blooms last just a few weeks",
+      "category": "detail",
+      "options": [
+        "Just a few weeks",
+        "The entire year",
+        "Only one hour"
+      ]
+    },
+    {
+      "id": "l29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "Who once used the Hidden Valley area to hide?",
+      "answers": [
+        "Cattle-stealing cowboys"
+      ],
+      "explanation": "The account gives a past use of the trail area.",
+      "evidence": "cattle-stealing cowboys to hide out",
+      "category": "detail",
+      "options": [
+        "Cattle-stealing cowboys",
+        "Ship captains",
+        "Lighthouse keepers"
+      ]
+    },
+    {
+      "id": "l30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "Approximately how many climbing routes does the park have?",
+      "answers": [
+        "More than 8,000"
+      ],
+      "explanation": "The report gives the route count.",
+      "evidence": "more than 8,000 climbing routes",
+      "category": "detail",
+      "options": [
+        "More than 8,000",
+        "Fewer than 80",
+        "Exactly 800"
+      ]
+    }
+  ]
+}

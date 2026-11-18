@@ -1,0 +1,174 @@
+{
+  "id": "reading-1",
+  "title": "A helicopter learns to fly on Mars",
+  "text": "A. When a rover arrives on Mars, it moves across the ground. Ingenuity was different: it was a small helicopter carried beneath the Perseverance rover. Its main purpose was to show that powered, controlled flight was possible in the thin Martian atmosphere. This was a technology demonstration, not an aircraft built to transport people or collect the rover's science samples. On 19 April 2021, it completed the first such flight on another planet.\n\nB. The atmosphere on Mars is much thinner than Earth's. A rotor must move enough air to create lift, so a design that works here cannot simply be copied without adjustment. The helicopter also had to operate far from immediate human control. Commands and data travelled between planets, making direct steering during a short flight impractical. Engineers prepared flight instructions in advance and relied on onboard systems to carry them out.\n\nC. Ingenuity's planned programme was modest: no more than five experimental flights over about thirty days. A short initial flight could answer a large question about whether the machine could rise and land safely. Later flights could test more demanding movements. The point was not to set a distance record for its own sake, but to learn what an aerial vehicle might be able to do during future missions.\n\nD. The programme went well beyond its first plan. Ingenuity eventually made 72 flights across almost three years. This does not mean every flight had been anticipated before landing. Engineers used results from earlier flights to decide what could safely be attempted next. A changing mission can produce new value when the team is clear about which goals were planned and which opportunities emerged later.\n\nE. Flight on Mars also has practical limits. An aircraft must manage energy, temperature, communication and the terrain beneath it. A successful takeoff is only one part of the task; safe landing matters just as much. Ingenuity's last flight took place in January 2024. After that, its record remained useful even without another takeoff, because its flights had tested procedures and equipment under real Martian conditions.\n\nF. A future aerial explorer could scout routes or see places a ground vehicle cannot easily reach. Ingenuity itself did not prove that every such mission is ready. It provided evidence that controlled flight can work on Mars and showed how an experimental plan may grow through careful observation. Its story is a lesson in separating a demonstration of possibility from a promise that all later engineering problems are solved.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://science.nasa.gov/mission/mars-2020-perseverance/ingenuity-mars-helicopter/",
+    "attribution": "Original project passage informed by NASA Science's account of the Ingenuity Mars Helicopter. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "How did Ingenuity reach Mars?",
+      "options": [
+        "Beneath the Perseverance rover",
+        "Inside a crewed airplane",
+        "On a ship across an ocean"
+      ],
+      "answers": [
+        "Beneath the Perseverance rover"
+      ],
+      "explanation": "Paragraph A identifies its carrier.",
+      "evidence": "carried beneath the Perseverance rover",
+      "category": "detail"
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "What was Ingenuity's main purpose?",
+      "options": [
+        "Demonstrate powered controlled flight",
+        "Carry astronauts",
+        "Collect all rover samples"
+      ],
+      "answers": [
+        "Demonstrate powered controlled flight"
+      ],
+      "explanation": "Its goal was a technology demonstration.",
+      "evidence": "show that powered, controlled flight was possible",
+      "category": "detail"
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "completion",
+      "prompt": "Its first Martian flight took place on 19 April ______. ONE NUMBER.",
+      "answers": [
+        "2021"
+      ],
+      "maxWords": 1,
+      "explanation": "The date appears in paragraph A.",
+      "evidence": "19 April 2021",
+      "category": "completion"
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "tfng",
+      "prompt": "A helicopter design that works on Earth can be copied unchanged for Mars.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The thin atmosphere requires adjustments.",
+      "evidence": "cannot simply be copied without adjustment",
+      "category": "tfng"
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "Why was direct steering during each short flight impractical?",
+      "options": [
+        "Commands had to travel between planets",
+        "There was no onboard system",
+        "The rover was under water"
+      ],
+      "answers": [
+        "Commands had to travel between planets"
+      ],
+      "explanation": "Communication delay prevents live steering.",
+      "evidence": "Commands and data travelled between planets",
+      "category": "detail"
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "How many experimental flights were originally planned at most?",
+      "options": [
+        "Five",
+        "Seventy-two",
+        "Thirty"
+      ],
+      "answers": [
+        "Five"
+      ],
+      "explanation": "Paragraph C states the initial plan.",
+      "evidence": "no more than five experimental flights",
+      "category": "detail"
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "completion",
+      "prompt": "Ingenuity eventually completed ______ flights. ONE NUMBER.",
+      "answers": [
+        "72"
+      ],
+      "maxWords": 1,
+      "explanation": "The later total is explicit.",
+      "evidence": "made 72 flights",
+      "category": "completion"
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "tfng",
+      "prompt": "All 72 flights had been planned before the spacecraft landed.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage says the mission evolved.",
+      "evidence": "This does not mean every flight had been anticipated before landing",
+      "category": "tfng"
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "What happened in January 2024?",
+      "options": [
+        "Ingenuity made its last flight",
+        "Perseverance first landed",
+        "Ingenuity carried people"
+      ],
+      "answers": [
+        "Ingenuity made its last flight"
+      ],
+      "explanation": "Paragraph E dates the final flight.",
+      "evidence": "last flight took place in January 2024",
+      "category": "detail"
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What does the conclusion say Ingenuity proved?",
+      "options": [
+        "Controlled flight can work on Mars",
+        "Every future aircraft design is solved",
+        "Rovers are no longer needed"
+      ],
+      "answers": [
+        "Controlled flight can work on Mars"
+      ],
+      "explanation": "It demonstrated feasibility, with limits.",
+      "evidence": "controlled flight can work on Mars",
+      "category": "detail"
+    }
+  ]
+}

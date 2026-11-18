@@ -1,0 +1,178 @@
+{
+  "id": "reading-1",
+  "title": "Why the night sky sometimes glows",
+  "text": "A. A bright curtain in a dark sky can seem to have appeared without warning. The northern and southern lights, together called auroras, are the visible result of interactions among particles, Earth's magnetic field and gases high in the atmosphere. They are an example of space weather. An aurora is not a cloud catching sunlight, and it is not a fire burning in the air. Its light comes from tiny collisions that release energy.\n\nB. The Sun continually sends out charged particles in a flow called the solar wind. Earth has a magnetic shield, the magnetosphere, which usually directs much of this flow around the planet. The shield is not a solid wall. Under certain conditions, energy from the solar wind builds up in it and is later released. That release can guide energetic particles toward the upper atmosphere, especially near the polar regions.\n\nC. When those particles meet atoms and molecules in the air, they give the gases extra energy. The gases then release some of that energy as light. Different gases and heights can produce different colours. Green is the most common colour seen from Earth, and excited oxygen around 100 kilometres above the surface is one important source of it. Nitrogen can contribute blue or purple tones. The colour is therefore evidence about a physical process, not merely decoration.\n\nD. Magnetic field lines help explain why the displays are often seen at high latitudes. They guide charged particles toward areas near the poles. Strong disturbances can spread the region where an aurora is visible, but an ordinary polar display does not by itself prove that a severe solar storm is underway. Forecasting visibility involves the state of the Sun, the magnetic environment and local conditions such as darkness and cloud cover.\n\nE. Researchers observe auroras from more than one viewpoint. Cameras on the ground record shapes and colours, while spacecraft measure particles and magnetic fields. Balloons and rockets can investigate regions between those viewpoints. Comparing observations allows scientists to ask how a change in the solar wind becomes a pattern in the sky. A photograph can be striking, but measurements are needed to test an explanation.\n\nF. Aurora-like displays are not limited to Earth. They have also been observed at other planets, including Jupiter and Saturn. Each world has its own atmosphere and magnetic environment, so the details can differ. On Earth, the familiar glow is a reminder that the planet is connected to the Sun by more than daylight and heat. A beautiful night display can also be a trace of energy moving through a large system.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://science.nasa.gov/sun/auroras/",
+    "attribution": "Original project passage informed by NASA Science's aurora explainer. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "What produces the light of an aurora?",
+      "options": [
+        "Energy released after particle collisions",
+        "Clouds reflecting city lights",
+        "Fire burning in the upper air"
+      ],
+      "answers": [
+        "Energy released after particle collisions"
+      ],
+      "explanation": "Paragraph A identifies collisions as the source.",
+      "evidence": "tiny collisions that release energy",
+      "category": "detail"
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "completion",
+      "prompt": "The flow of charged particles from the Sun is called the solar ______. ONE WORD.",
+      "answers": [
+        "wind"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph B names the flow.",
+      "evidence": "called the solar wind",
+      "category": "completion"
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "What is Earth's magnetic shield called?",
+      "options": [
+        "The magnetosphere",
+        "The stratosphere",
+        "The biosphere"
+      ],
+      "answers": [
+        "The magnetosphere"
+      ],
+      "explanation": "The passage gives the name in paragraph B.",
+      "evidence": "the magnetosphere",
+      "category": "detail"
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "tfng",
+      "prompt": "The magnetic shield is a perfectly solid wall.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage explicitly rejects a wall analogy.",
+      "evidence": "The shield is not a solid wall",
+      "category": "tfng"
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "Which gas contributes to the common green aurora?",
+      "options": [
+        "Oxygen",
+        "Helium only",
+        "Carbon dust"
+      ],
+      "answers": [
+        "Oxygen"
+      ],
+      "explanation": "Paragraph C connects oxygen with green light.",
+      "evidence": "excited oxygen around 100 kilometres above the surface",
+      "category": "detail"
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "What can nitrogen add to an auroral display?",
+      "options": [
+        "Blue or purple tones",
+        "Only black shadows",
+        "A permanent white line"
+      ],
+      "answers": [
+        "Blue or purple tones"
+      ],
+      "explanation": "The text names nitrogen's possible colours.",
+      "evidence": "Nitrogen can contribute blue or purple tones",
+      "category": "detail"
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "Why are auroras often visible near the poles?",
+      "options": [
+        "Magnetic field lines guide particles there",
+        "Polar clouds contain fire",
+        "The Sun shines only at the poles"
+      ],
+      "answers": [
+        "Magnetic field lines guide particles there"
+      ],
+      "explanation": "Paragraph D links field lines to polar locations.",
+      "evidence": "guide charged particles toward areas near the poles",
+      "category": "inference"
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "tfng",
+      "prompt": "Any aurora at high latitude proves a severe solar storm.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage says ordinary displays do not prove severity.",
+      "evidence": "does not by itself prove that a severe solar storm is underway",
+      "category": "tfng"
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "Why compare ground cameras with spacecraft measurements?",
+      "options": [
+        "To test how solar changes produce sky patterns",
+        "To make every photograph green",
+        "To replace all magnetic measurements"
+      ],
+      "answers": [
+        "To test how solar changes produce sky patterns"
+      ],
+      "explanation": "The different observations support a causal explanation.",
+      "evidence": "how a change in the solar wind becomes a pattern in the sky",
+      "category": "inference"
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "Which other planets are named as having aurora-like displays?",
+      "options": [
+        "Jupiter and Saturn",
+        "Mercury and Venus",
+        "Mars and Pluto"
+      ],
+      "answers": [
+        "Jupiter and Saturn"
+      ],
+      "explanation": "The conclusion names examples beyond Earth.",
+      "evidence": "including Jupiter and Saturn",
+      "category": "detail"
+    }
+  ]
+}

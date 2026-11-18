@@ -1,0 +1,174 @@
+{
+  "id": "reading-2",
+  "title": "What grows in a cave",
+  "text": "A. A cave may look like a fixed arrangement of rock, yet some of its most striking shapes are slowly built by moving water. Such mineral deposits are called speleothems. They can form on ceilings, walls and floors. Their position provides a clue about the path that water took, but a shape alone does not reveal a precise age or growth rate. Conditions can change, and deposition may stop and start over a long period.\n\nB. Consider a drop that emerges from a crack in the ceiling. It can leave a small amount of dissolved mineral behind before falling. Repeated deposits may extend a hollow, narrow tube downward. This delicate early form is often called a soda straw. If mineral begins to collect on the outside as well, the formation can become a thicker stalactite. Its growth begins at the ceiling, even though gravity pulls water toward the ground.\n\nC. The falling drop may continue the story on the cave floor. Where it lands, more mineral can accumulate in an upward-growing mound or column-shaped stalagmite. A stalagmite does not hang from the roof. If a downward-growing stalactite and an upward-growing stalagmite eventually meet, they form a continuous column. A photograph of such a column shows a connection; it does not tell us how quickly the two features grew.\n\nD. Not all cave water falls as separate drops. Water can run over a sloping floor or down a wall and leave a broad sheet of mineral called flowstone. On an inclined ceiling, a thin sheet may hang like a curtain. This formation is known as a drapery. The difference between a broad coating and a narrow hanging feature reflects the route of the water, not simply a visitor's imagination about what a rock resembles.\n\nE. Some forms are harder to explain by an image of vertical dripping alone. Helictites twist in surprising directions as tiny amounts of water move through narrow internal passages. Other formations can grow where water splashes or seeps through a wall. The variety is a reminder that gravity is important, but the amount of water, its chemistry and its route through rock also shape the result.\n\nF. A visitor can learn much by observing where a formation begins and where water appears to travel. Touching it is unnecessary: careful observation preserves a fragile record for the next person. Cave managers can document locations and changes over time, while avoiding claims that one brief visit proves a growth rate. The most useful question is not merely what a formation looks like, but what sequence of water movement could have built it.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.nps.gov/grba/learn/nature/speleothems-cave-formations.htm",
+    "attribution": "Original project passage informed by the U.S. National Park Service's guide to cave formations. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "What are speleothems?",
+      "options": [
+        "Mineral deposits in caves",
+        "Only living cave animals",
+        "Artificial lights"
+      ],
+      "answers": [
+        "Mineral deposits in caves"
+      ],
+      "explanation": "The first paragraph defines the term.",
+      "evidence": "Such mineral deposits are called speleothems",
+      "category": "detail"
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "tfng",
+      "prompt": "A formation's shape by itself gives its precise age.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage explicitly rejects that inference.",
+      "evidence": "a shape alone does not reveal a precise age",
+      "category": "tfng"
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "completion",
+      "prompt": "A delicate hollow tube hanging from a ceiling is called a soda ______. ONE WORD.",
+      "answers": [
+        "straw"
+      ],
+      "maxWords": 1,
+      "explanation": "This is the named early form.",
+      "evidence": "called a soda straw",
+      "category": "completion"
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "Where does a stalactite begin growing?",
+      "options": [
+        "At the ceiling",
+        "On a river bank",
+        "Only on the cave floor"
+      ],
+      "answers": [
+        "At the ceiling"
+      ],
+      "explanation": "The passage locates its start.",
+      "evidence": "Its growth begins at the ceiling",
+      "category": "detail"
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "Which formation grows upward where drops land?",
+      "options": [
+        "Stalagmite",
+        "Drapery",
+        "Soda straw"
+      ],
+      "answers": [
+        "Stalagmite"
+      ],
+      "explanation": "The floor deposit grows upward.",
+      "evidence": "an upward-growing mound or column-shaped stalagmite",
+      "category": "detail"
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "tfng",
+      "prompt": "A column can form when a stalactite and stalagmite meet.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "The passage describes their eventual connection.",
+      "evidence": "they form a continuous column",
+      "category": "tfng"
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "How does flowstone commonly form?",
+      "options": [
+        "Water runs over a wall or sloping floor",
+        "A single drop freezes in midair",
+        "Visitors stack loose rocks"
+      ],
+      "answers": [
+        "Water runs over a wall or sloping floor"
+      ],
+      "explanation": "Flowing water leaves a sheet of mineral.",
+      "evidence": "Water can run over a sloping floor or down a wall",
+      "category": "detail"
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "completion",
+      "prompt": "A curtain-like formation on an inclined ceiling is a ______. ONE WORD.",
+      "answers": [
+        "drapery"
+      ],
+      "maxWords": 1,
+      "explanation": "The passage names the curtain-like form.",
+      "evidence": "known as a drapery",
+      "category": "completion"
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "What helps explain the twisting shape of helictites?",
+      "options": [
+        "Water moving through narrow internal passages",
+        "Only strong winds inside caves",
+        "A visitor's carving"
+      ],
+      "answers": [
+        "Water moving through narrow internal passages"
+      ],
+      "explanation": "Their internal water pathways affect direction.",
+      "evidence": "water move through narrow internal passages",
+      "category": "detail"
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What does the conclusion advise a visitor to do?",
+      "options": [
+        "Observe where water travels without touching",
+        "Measure age from one photograph",
+        "Remove a sample to identify it"
+      ],
+      "answers": [
+        "Observe where water travels without touching"
+      ],
+      "explanation": "Observation protects the formations.",
+      "evidence": "Touching it is unnecessary: careful observation preserves",
+      "category": "detail"
+    }
+  ]
+}

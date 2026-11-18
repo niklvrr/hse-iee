@@ -1,0 +1,178 @@
+{
+  "id": "reading-1",
+  "title": "How a tsunami warning changes",
+  "text": "A. An offshore earthquake can send a warning centre into action before anyone sees an unusual wave. Seismic instruments first report where the earthquake happened, how deep it was and how strong it was. Those measurements help specialists decide whether a tsunami is possible. They cannot, by themselves, prove that a damaging wave is crossing the ocean. The first public message may therefore be issued while observations are still arriving. A later message can change as the evidence becomes clearer.\n\nB. Far from shore, the DART network supplies a different kind of evidence. A sensor on the sea floor detects changes in water pressure. It sends information to equipment at the surface, which relays it by satellite. This gives warning centres measurements from the open ocean rather than only a forecast based on an earthquake. A wave can be difficult to notice from a boat in deep water, but instruments can still measure a change in sea level.\n\nC. Coastal stations have another job. As the wave approaches land, water-level instruments help confirm when it arrives and how high it is. They complement the deep-ocean systems rather than replacing them. Neither set of instruments can alone describe every local consequence. The shape of the coast and the height of the land matter too. Forecast models combine incoming observations with possible scenarios to estimate arrival times, wave heights and areas that may flood.\n\nD. A warning message is a decision tool, not a photograph of the future. In the United States, information statements, watches, advisories and warnings express different levels of concern. Authorities send messages through several routes, including radio, television and mobile alerts. A person who receives a warning should follow local emergency guidance, since the appropriate route away from danger depends on local roads, elevation and conditions.\n\nE. A model can be revised as new readings arrive. If instruments show that the risk is smaller than first thought, a centre may lower or cancel a message. If measurements suggest greater danger, the message can become more urgent or more specific to certain coasts. This is why an early alert and a later update may differ without either being careless. The centre is using more evidence to refine an estimate under time pressure.\n\nF. Preparedness begins before the earthquake. Communities can map exposed areas, plan evacuation routes and explain alerts to residents and visitors. Scientists can improve sensors and models, but a precise forecast helps only if people know what action to take. The warning system is therefore a chain linking detection, interpretation, communication and local response. Its strength depends on the links working together.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.noaa.gov/explainers/us-tsunami-warning-system",
+    "attribution": "Original project passage informed by NOAA's explanation of the U.S. tsunami warning system. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "tfng",
+      "prompt": "An earthquake measurement alone proves that a damaging tsunami exists.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Seismic data indicates possibility, not proof.",
+      "evidence": "cannot, by themselves, prove that a damaging wave",
+      "category": "tfng"
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "What does a DART sea-floor sensor measure?",
+      "options": [
+        "Changes in water pressure",
+        "Road traffic",
+        "Wind speed only"
+      ],
+      "answers": [
+        "Changes in water pressure"
+      ],
+      "explanation": "The sensor detects a pressure change.",
+      "evidence": "detects changes in water pressure",
+      "category": "detail"
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "completion",
+      "prompt": "DART information is relayed from the surface by ______. ONE WORD.",
+      "answers": [
+        "satellite"
+      ],
+      "maxWords": 1,
+      "explanation": "The passage gives the transmission route.",
+      "evidence": "relays it by satellite",
+      "category": "completion"
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "What do coastal stations help confirm?",
+      "options": [
+        "Arrival time and height",
+        "Earthquake depth alone",
+        "The number of boats at sea"
+      ],
+      "answers": [
+        "Arrival time and height"
+      ],
+      "explanation": "These stations observe the near-shore wave.",
+      "evidence": "confirm when it arrives and how high it is",
+      "category": "detail"
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "tfng",
+      "prompt": "Deep-ocean and coastal instruments perform identical roles.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage says the coastal systems complement DART.",
+      "evidence": "They complement the deep-ocean systems rather than replacing them",
+      "category": "tfng"
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "Why does a forecast model need information about the coast?",
+      "options": [
+        "Local land shape affects flooding",
+        "Every coast has the same height",
+        "Seismic instruments measure roads"
+      ],
+      "answers": [
+        "Local land shape affects flooding"
+      ],
+      "explanation": "Coastal shape and elevation change the impact.",
+      "evidence": "The shape of the coast and the height of the land matter too",
+      "category": "detail"
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "Which is one U.S. tsunami alert level?",
+      "options": [
+        "Advisory",
+        "Guarantee",
+        "All-clear forecast"
+      ],
+      "answers": [
+        "Advisory"
+      ],
+      "explanation": "The passage lists advisory among four alert levels.",
+      "evidence": "information statements, watches, advisories and warnings",
+      "category": "detail"
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "tfng",
+      "prompt": "A later tsunami message may differ because new measurements have arrived.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Updates incorporate newer evidence.",
+      "evidence": "A model can be revised as new readings arrive",
+      "category": "tfng"
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "Who should guide a resident's evacuation route?",
+      "options": [
+        "Local emergency authorities",
+        "The DART buoy itself",
+        "A distant boat captain"
+      ],
+      "answers": [
+        "Local emergency authorities"
+      ],
+      "explanation": "The route depends on local guidance.",
+      "evidence": "follow local emergency guidance",
+      "category": "detail"
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What is the passage's main point?",
+      "options": [
+        "Warnings rely on linked systems and local response",
+        "Earthquakes always cause tsunamis",
+        "Forecasts never change"
+      ],
+      "answers": [
+        "Warnings rely on linked systems and local response"
+      ],
+      "explanation": "The conclusion connects the full warning chain.",
+      "evidence": "a chain linking detection, interpretation, communication and local response",
+      "category": "detail"
+    }
+  ]
+}

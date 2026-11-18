@@ -1,0 +1,174 @@
+{
+  "id": "reading-2",
+  "title": "Two ways to use heat beneath the ground",
+  "text": "A. Heat exists beneath our feet even where the surface feels cold. Geothermal energy is energy drawn from Earth's interior. It can serve several purposes, but two are often confused: generating electricity from a hot underground resource and using relatively stable shallow ground temperatures to help heat or cool a building. Both rely on the ground, yet they use different equipment and temperatures.\n\nB. For electricity generation, a suitable underground system needs heat, fluid and pathways through which the fluid can move. Wells bring hot water or steam toward the surface. The energy can drive a turbine connected to a generator. In some systems, hot underground water transfers heat to a separate liquid that boils more easily; its vapour turns the turbine. The water need not be described as burning fuel. It carries heat from rock to useful machinery.\n\nC. The underground conditions are uneven. A naturally hot reservoir with connected openings can be easier to use than a deep area where hot rock is dry or poorly connected. Engineers are studying enhanced geothermal systems in which they create or improve pathways for fluid in hot rock. That does not make every location suitable at once. Drilling, measuring the resource and managing the flow remain substantial tasks.\n\nD. A geothermal heat pump has another role. A few metres below the surface, ground temperature changes less sharply from season to season than the air does. A heat pump can move heat between a building and the ground. In winter, it draws useful heat toward the building; in summer, it moves excess heat away. It does not require the kind of very hot reservoir used for most geothermal electricity plants.\n\nE. Geothermal power can provide steady output when a resource and plant are well managed. Sunlight and wind are valuable energy sources, but their immediate supply changes with weather and time of day. Heat within Earth is continually available. This advantage does not remove every practical limit. The location of the resource, the cost of wells and the care needed to operate a system all matter when deciding whether a project is worthwhile.\n\nF. The same word, geothermal, thus covers a family of technologies. A town might use underground heat directly for buildings, a home might install a ground-source pump, and a utility might build a power station. To judge any claim about geothermal energy, first ask what temperature, depth and use are involved. A shallow cooling loop and a deep electricity well should not be treated as interchangeable simply because both connect to the ground.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.energy.gov/hgeo/geothermal/geothermal-basics",
+    "attribution": "Original project passage informed by US Department of Energy geothermal guidance. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "What does geothermal energy draw on?",
+      "answers": [
+        "Heat from Earth's interior"
+      ],
+      "explanation": "Paragraph A defines geothermal energy.",
+      "evidence": "energy drawn from Earth's interior",
+      "category": "detail",
+      "options": [
+        "Heat from Earth's interior",
+        "Only direct sunlight",
+        "The movement of ocean tides"
+      ]
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "Which three underground conditions are named for electricity production?",
+      "answers": [
+        "Heat, fluid and pathways"
+      ],
+      "explanation": "Paragraph B lists the requirements.",
+      "evidence": "heat, fluid and pathways",
+      "category": "detail",
+      "options": [
+        "Heat, fluid and pathways",
+        "Wind, light and sand",
+        "Trees, rain and shade"
+      ]
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "What do wells bring toward the surface?",
+      "answers": [
+        "Hot water or steam"
+      ],
+      "explanation": "Paragraph B states what is brought up.",
+      "evidence": "hot water or steam",
+      "category": "detail",
+      "options": [
+        "Hot water or steam",
+        "Cold seawater only",
+        "Coal dust"
+      ]
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "What turns a generator in the described power process?",
+      "answers": [
+        "A turbine"
+      ],
+      "explanation": "Paragraph B identifies the machine.",
+      "evidence": "a turbine connected to a generator",
+      "category": "detail",
+      "options": [
+        "A turbine",
+        "A tree trunk",
+        "A battery"
+      ]
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "completion",
+      "prompt": "Enhanced systems may improve underground pathways for ______. ONE WORD.",
+      "answers": [
+        "fluid"
+      ],
+      "explanation": "Paragraph C names what moves through the pathways.",
+      "evidence": "pathways for fluid in hot rock",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "Enhanced geothermal systems make all locations immediately suitable.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph C states the limitation.",
+      "evidence": "does not make every location suitable at once",
+      "category": "tfng",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "Why can shallow ground assist a heat pump?",
+      "answers": [
+        "Its temperature changes less across seasons"
+      ],
+      "explanation": "Paragraph D explains the stable heat source or sink.",
+      "evidence": "ground temperature changes less sharply from season to season",
+      "category": "inference",
+      "options": [
+        "Its temperature changes less across seasons",
+        "It always contains boiling water",
+        "It produces wind"
+      ]
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "completion",
+      "prompt": "In summer, a ground-source heat pump moves excess heat ______ from a building. ONE WORD.",
+      "answers": [
+        "away"
+      ],
+      "explanation": "Paragraph D describes summer operation.",
+      "evidence": "it moves excess heat away",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "What advantage of geothermal power is compared with sunlight and wind?",
+      "answers": [
+        "Steady output"
+      ],
+      "explanation": "Paragraph E contrasts supply patterns.",
+      "evidence": "provide steady output",
+      "category": "detail",
+      "options": [
+        "Steady output",
+        "No drilling costs",
+        "Zero maintenance"
+      ]
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What should a reader ask first when evaluating a geothermal claim?",
+      "answers": [
+        "Its temperature, depth and use"
+      ],
+      "explanation": "Paragraph F recommends these distinctions.",
+      "evidence": "what temperature, depth and use are involved",
+      "category": "inference",
+      "options": [
+        "Its temperature, depth and use",
+        "Only the name of the investor",
+        "Only the colour of the pipes"
+      ]
+    }
+  ]
+}

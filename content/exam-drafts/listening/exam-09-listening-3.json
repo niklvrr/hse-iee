@@ -1,0 +1,177 @@
+{
+  "id": "listening-3",
+  "title": "Petrified Forest: Ancient and Spectacular",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2016/12/09/792a8791-ae17-4cd4-8b02-386ddcfbedfc_hq.mp3?download=1",
+  "audioSha256": "aacf938a8122a9b09aa950f94277a7eabc0812d3a7023e350332d567e610d0b9",
+  "durationSeconds": 535.745,
+  "transcriptFile": "exam-09-listening-3.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/americas-national-parks-petrified-forest-arizona/3630365.html",
+    "attribution": "Ashley Thompson, VOA Learning English, with National Park Service material. Audio and transcript: VOA Learning English; reused with credit under VOA's public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "Which U.S. state contains Petrified Forest National Park?",
+      "options": [
+        "Arizona",
+        "Florida",
+        "Maine"
+      ],
+      "answers": [
+        "Arizona"
+      ],
+      "explanation": "The opening names the state.",
+      "evidence": "southwestern state of Arizona",
+      "category": "detail"
+    },
+    {
+      "id": "l22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "Which historic road passes through the park?",
+      "options": [
+        "U.S. Route 66",
+        "The Appalachian Trail",
+        "Interstate 1"
+      ],
+      "answers": [
+        "U.S. Route 66"
+      ],
+      "explanation": "The road is identified near the beginning.",
+      "evidence": "historic U.S. Route 66",
+      "category": "detail"
+    },
+    {
+      "id": "l23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "What happened to the ancient trees that gave the park its name?",
+      "options": [
+        "They turned to stone",
+        "They grew underwater today",
+        "They became metal"
+      ],
+      "answers": [
+        "They turned to stone"
+      ],
+      "explanation": "The report explains petrification.",
+      "evidence": "trees that have, over millions of years, turned to stone",
+      "category": "detail"
+    },
+    {
+      "id": "l24",
+      "number": 24,
+      "type": "completion",
+      "prompt": "The fossil trees grew more than ______ million years ago. ONE NUMBER.",
+      "answers": [
+        "200"
+      ],
+      "maxWords": 1,
+      "explanation": "The account gives an approximate age.",
+      "evidence": "They grew over 200 million years ago",
+      "category": "completion"
+    },
+    {
+      "id": "l25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "What is bentonite described as?",
+      "options": [
+        "Clay made from changed volcanic ash",
+        "A species of bird",
+        "A form of fresh water"
+      ],
+      "answers": [
+        "Clay made from changed volcanic ash"
+      ],
+      "explanation": "The mineral is explained with the Painted Desert.",
+      "evidence": "a clay that is the product of changed volcanic ash",
+      "category": "detail"
+    },
+    {
+      "id": "l26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "How far back does evidence of humans in the park reach?",
+      "options": [
+        "13,000 years",
+        "130 years",
+        "One million years"
+      ],
+      "answers": [
+        "13,000 years"
+      ],
+      "explanation": "The human-history section gives the timescale.",
+      "evidence": "dates back 13,000 years",
+      "category": "detail"
+    },
+    {
+      "id": "l27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "What did early Paleoindian groups make from petrified wood?",
+      "options": [
+        "Stone tools",
+        "Glass windows",
+        "Iron railways"
+      ],
+      "answers": [
+        "Stone tools"
+      ],
+      "explanation": "The passage describes use of the wood.",
+      "evidence": "used the petrified wood to create different kinds of stone tools",
+      "category": "detail"
+    },
+    {
+      "id": "l28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "What forced many residents to move in the early 1400s?",
+      "options": [
+        "A long severe drought",
+        "A new railway",
+        "A volcanic eruption in the park"
+      ],
+      "answers": [
+        "A long severe drought"
+      ],
+      "explanation": "The account names the environmental cause.",
+      "evidence": "A long and severe drought in the early 1400s",
+      "category": "detail"
+    },
+    {
+      "id": "l29",
+      "number": 29,
+      "type": "completion",
+      "prompt": "The land became a national park in ______. ONE NUMBER.",
+      "answers": [
+        "1962"
+      ],
+      "maxWords": 1,
+      "explanation": "The protection history gives the date.",
+      "evidence": "became a national park in 1962",
+      "category": "completion"
+    },
+    {
+      "id": "l30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What mineral makes up much of the park's petrified wood?",
+      "options": [
+        "Quartz",
+        "Coal",
+        "Salt"
+      ],
+      "answers": [
+        "Quartz"
+      ],
+      "explanation": "The trail description names the mineral.",
+      "evidence": "made up of quartz",
+      "category": "detail"
+    }
+  ]
+}

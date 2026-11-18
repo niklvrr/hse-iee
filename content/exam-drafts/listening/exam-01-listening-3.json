@@ -1,0 +1,21 @@
+{
+  "id": "listening-3",
+  "title": "Different ways to pass and fail",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2017/09/08/a6d29477-03e4-4fdf-bcfd-bf71197c79c0_hq.mp3?download=1",
+  "audioSha256": "a9026c7e025f074e293ae4ad17676d0a9d3e48cfd6ed22f2a2f66b256c081a30",
+  "durationSeconds": 405.342,
+  "transcriptFile": "exam-01-listening-3.txt",
+  "source": {"sourceId":"voa-learning-english","sourceUrl":"https://learningenglish.voanews.com/a/4021324.html","attribution":"Anna Matteo, VOA Learning English. Audio and transcript: VOA Learning English; reused with credit under VOA's public-domain policy."},
+  "questions": [
+    {"id":"l21","number":21,"type":"tfng","prompt":"The expressions in the programme are used only in classrooms.","options":["TRUE","FALSE","NOT GIVEN"],"answers":["FALSE"],"explanation":"The opening says they are common in class but can also be used in other situations.","evidence":"they can also be used in other situations","category":"tfng"},
+    {"id":"l22","number":22,"type":"choice","prompt":"What does the verb 'bomb' mean in American slang here?","options":["To fail completely","To travel quickly","To become extremely popular"],"answers":["To fail completely"],"explanation":"The speaker explicitly defines 'bomb' as a verb meaning complete failure.","evidence":"when something bombs, it fails completely","category":"vocabulary"},
+    {"id":"l23","number":23,"type":"completion","prompt":"A failed movie may be called a dud or a ______. ONE WORD.","answers":["flop"],"maxWords":1,"explanation":"The programme presents 'dud' and 'flop' as words for entertainment that fails.","evidence":"a dud or a flop","category":"completion"},
+    {"id":"l24","number":24,"type":"choice","prompt":"What does the slang phrase 'the bomb' usually mean?","options":["Something very good","A failed school test","A dangerous object only"],"answers":["Something very good"],"explanation":"The speaker distinguishes the positive slang noun phrase from the negative verb.","evidence":"“the bomb” often describes something really good","category":"vocabulary"},
+    {"id":"l25","number":25,"type":"tfng","prompt":"The speaker recommends using 'the bomb' when complimenting a boss at a formal meeting.","options":["TRUE","FALSE","NOT GIVEN"],"answers":["FALSE"],"explanation":"The phrase is described as too casual for a formal situation, with the boss example used as a warning.","evidence":"would not be appropriate to use in a formal situation","category":"tfng"},
+    {"id":"l26","number":26,"type":"completion","prompt":"To do very well on a test, you can say you ______ it. ONE WORD.","answers":["aced"],"maxWords":1,"explanation":"The speaker gives 'You aced it!' after describing a perfect test.","evidence":"You aced it!","category":"completion"},
+    {"id":"l27","number":27,"type":"choice","prompt":"According to the report, where did 'pass with flying colors' probably originate?","options":["The military","A painting school","A medical laboratory"],"answers":["The military"],"explanation":"Word experts are said to connect the expression with military ships and flags.","evidence":"comes from the military","category":"origin"},
+    {"id":"l28","number":28,"type":"completion","prompt":"In the older expression, 'colors' means ______. ONE WORD.","answers":["flags"],"maxWords":1,"explanation":"The explanation contrasts colour shades with military flags.","evidence":"“colors” doesn’t mean shades like red or blue, but flags","category":"completion"},
+    {"id":"l29","number":29,"type":"tfng","prompt":"The speaker says the expression can describe a good medical test result.","options":["TRUE","FALSE","NOT GIVEN"],"answers":["TRUE"],"explanation":"A doctor's blood-test example demonstrates use outside an exam that someone studied for.","evidence":"such as a medical exam","category":"tfng"},
+    {"id":"l30","number":30,"type":"choice","prompt":"What does 'box office' refer to in the example of an unsuccessful film?","options":["Where movie tickets are sold","A television studio","A classroom for drama"],"answers":["Where movie tickets are sold"],"explanation":"The report defines box office as the place where people buy movie tickets.","evidence":"The box office is where people buy their movie tickets","category":"vocabulary"}
+  ]
+}

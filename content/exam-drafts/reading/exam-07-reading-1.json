@@ -1,0 +1,174 @@
+{
+  "id": "reading-1",
+  "title": "Bringing a small piece of an asteroid home",
+  "text": "A. A telescope can tell scientists much about an asteroid's path and appearance, but it cannot examine every grain on its surface. NASA's OSIRIS-REx mission travelled to Bennu to collect rocks and dust and return them to Earth. The mission was the first from the United States to deliver an asteroid sample. Bringing material into a laboratory allows measurements that are difficult to make from a spacecraft millions of kilometres away.\n\nB. The spacecraft launched in 2016 and reached Bennu in 2018. It spent time observing the asteroid before collecting material in October 2020. That sequence matters: a team first needed to understand the terrain and choose a place for a brief contact. The collection was not a landing by people. A robotic mechanism touched the surface, gathered material, and the spacecraft later began the long journey back.\n\nC. The sample capsule reached Earth in September 2023. The main spacecraft did not land with it; it released the capsule and changed course. A recovery team collected the returned container and moved it through controlled facilities. The care taken at this stage protects the sample from Earthly contamination and preserves a record of how it was handled. A rock is more useful scientifically when researchers can trust where it came from and what happened to it.\n\nD. At NASA's Johnson Space Center, specialists opened the container, made an inventory and prepared portions for research. The returned material weighed about 121.6 grams. That mass sounds modest compared with a terrestrial quarry, yet it gives scientists many grains to examine with different instruments. Some material is shared with research teams, while a large portion is stored for future investigators who may have better tools.\n\nE. Bennu's rocks and dust can reveal clues about the early Solar System. Such clues do not mean that a sample can answer every question about how life began. Scientists compare chemical and physical evidence and test several possible interpretations. The value of a preserved sample can grow over time as methods improve, so keeping some material unopened is part of the research strategy rather than neglect.\n\nF. After delivering the capsule, the spacecraft continued under a new mission name toward another asteroid, Apophis. One journey thus produced both a physical archive on Earth and a chance to study a second target. The wider lesson is that exploration is a chain: observations guide collection, careful recovery protects evidence, and laboratories turn a tiny amount of material into many testable questions.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://science.nasa.gov/mission/osiris-rex/osiris-rex-faq/",
+    "attribution": "Original project passage informed by NASA Science's OSIRIS-REx mission FAQ. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "Which asteroid did OSIRIS-REx sample?",
+      "options": [
+        "Bennu",
+        "Apophis",
+        "Vesta"
+      ],
+      "answers": [
+        "Bennu"
+      ],
+      "explanation": "Paragraph A names the sample target.",
+      "evidence": "travelled to Bennu to collect rocks and dust",
+      "category": "detail"
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "tfng",
+      "prompt": "The mission was the first U.S. mission to deliver an asteroid sample.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "The passage states this directly.",
+      "evidence": "the first from the United States to deliver an asteroid sample",
+      "category": "tfng"
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "completion",
+      "prompt": "The spacecraft reached Bennu in ______. ONE NUMBER.",
+      "answers": [
+        "2018"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph B gives the arrival year.",
+      "evidence": "reached Bennu in 2018",
+      "category": "completion"
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "Why did the team observe Bennu before collection?",
+      "options": [
+        "To understand terrain and select a contact site",
+        "To grow plants on the surface",
+        "To wait for astronauts"
+      ],
+      "answers": [
+        "To understand terrain and select a contact site"
+      ],
+      "explanation": "Observation guided the collection site.",
+      "evidence": "understand the terrain and choose a place",
+      "category": "detail"
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "tfng",
+      "prompt": "People landed on Bennu to collect the sample.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage describes a robotic touch.",
+      "evidence": "The collection was not a landing by people",
+      "category": "tfng"
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "completion",
+      "prompt": "The capsule reached Earth in September ______. ONE NUMBER.",
+      "answers": [
+        "2023"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph C dates the return.",
+      "evidence": "reached Earth in September 2023",
+      "category": "completion"
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "Why was careful recovery important?",
+      "options": [
+        "To limit contamination and document handling",
+        "To make the capsule heavier",
+        "To hide the sample location"
+      ],
+      "answers": [
+        "To limit contamination and document handling"
+      ],
+      "explanation": "Controlled handling preserves evidence.",
+      "evidence": "protects the sample from Earthly contamination",
+      "category": "detail"
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "Approximately how much material came back?",
+      "options": [
+        "121.6 grams",
+        "12 kilograms",
+        "One tonne"
+      ],
+      "answers": [
+        "121.6 grams"
+      ],
+      "explanation": "Paragraph D gives the sample mass.",
+      "evidence": "about 121.6 grams",
+      "category": "detail"
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "Why preserve a large portion for later?",
+      "options": [
+        "Future researchers may have better tools",
+        "The material has no current value",
+        "The sample will grow larger"
+      ],
+      "answers": [
+        "Future researchers may have better tools"
+      ],
+      "explanation": "The passage gives future methods as a reason.",
+      "evidence": "future investigators who may have better tools",
+      "category": "detail"
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "Which asteroid is the spacecraft studying in its later mission?",
+      "options": [
+        "Apophis",
+        "Bennu again",
+        "Mars"
+      ],
+      "answers": [
+        "Apophis"
+      ],
+      "explanation": "The conclusion names the next target.",
+      "evidence": "toward another asteroid, Apophis",
+      "category": "detail"
+    }
+  ]
+}

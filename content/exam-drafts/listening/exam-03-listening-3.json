@@ -1,0 +1,177 @@
+{
+  "id": "listening-3",
+  "title": "Project to Bring Clean Water to Remote Part of Kenya",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2015/12/11/46bc9feb-d43d-4ad8-87ca-81f10fc58a35_hq.mp3?download=1",
+  "audioSha256": "6f53e1077430dfded270854d2c3ec84235af21055f9cde0b5ca7fc9841eaf328",
+  "durationSeconds": 253.623,
+  "transcriptFile": "exam-03-listening-3.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/project-to-bring-clean-water-to-remote-kenyans/3093950.html",
+    "attribution": "Haruka Takeuchi, VOA Learning English. Audio and transcript: VOA Learning English; reused with credit under VOA's public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "Which country has the lowest daily water-use figure in the introduction?",
+      "options": [
+        "Kenya",
+        "Japan",
+        "United States"
+      ],
+      "answers": [
+        "Kenya"
+      ],
+      "explanation": "The figures are about 575, 374 and 20 litres respectively.",
+      "evidence": "And in Kenya, one person uses about 20",
+      "category": "detail"
+    },
+    {
+      "id": "l22",
+      "number": 22,
+      "type": "completion",
+      "prompt": "The two Japanese students work as interns at Grassroots Water ______. ONE WORD.",
+      "answers": [
+        "Limited"
+      ],
+      "maxWords": 1,
+      "explanation": "The company name is stated at the start.",
+      "evidence": "interns at Grassroots Water Limited",
+      "category": "completion"
+    },
+    {
+      "id": "l23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "What experience motivates Tsutsui to work on the water project?",
+      "options": [
+        "His own house has no tap water.",
+        "He previously managed a water kiosk.",
+        "He grew up in northern Kisumu."
+      ],
+      "answers": [
+        "His own house has no tap water."
+      ],
+      "explanation": "He lives without running water and describes it as his motivation.",
+      "evidence": "Actually, my house is also without tap water. ... This is my motivation",
+      "category": "cause"
+    },
+    {
+      "id": "l24",
+      "number": 24,
+      "type": "tfng",
+      "prompt": "At the time described, southern Kisumu had the same water-pipe network as the north.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The recording contrasts the northern system with missing pipes in the south.",
+      "evidence": "there are no water pipes in the southern part",
+      "category": "tfng"
+    },
+    {
+      "id": "l25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "Why can collecting water take residents several hours?",
+      "options": [
+        "The nearest source is far away and tanks must be carried on foot.",
+        "The local kiosks only open at night.",
+        "The city has banned water deliveries."
+      ],
+      "answers": [
+        "The nearest source is far away and tanks must be carried on foot."
+      ],
+      "explanation": "Distance and carrying heavy containers are both identified as problems.",
+      "evidence": "It takes several hours to bring water from the nearest source each day",
+      "category": "detail"
+    },
+    {
+      "id": "l26",
+      "number": 26,
+      "type": "completion",
+      "prompt": "Some merchants charged up to 20 Kenyan ______ for 20 litres of water. ONE WORD.",
+      "answers": [
+        "shillings"
+      ],
+      "maxWords": 1,
+      "explanation": "The recording gives this merchant price.",
+      "evidence": "up to 20 Kenyan shillings for 20 liters of water",
+      "category": "completion"
+    },
+    {
+      "id": "l27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "How did the students raise money for the project?",
+      "options": [
+        "Through online crowdfunding",
+        "By charging the first kiosk users",
+        "Through a university entrance fee"
+      ],
+      "answers": [
+        "Through online crowdfunding"
+      ],
+      "explanation": "They used an online fundraising campaign.",
+      "evidence": "crowdfunded, or raised money online",
+      "category": "detail"
+    },
+    {
+      "id": "l28",
+      "number": 28,
+      "type": "tfng",
+      "prompt": "The proposed water kiosk would be the first one in southern Kisumu.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "The speaker explicitly calls it the first water kiosk there.",
+      "evidence": "the first water kiosk in southern Kisumu",
+      "category": "tfng"
+    },
+    {
+      "id": "l29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "What had taken a long time before construction could proceed?",
+      "options": [
+        "Getting government approval",
+        "Training boat crews",
+        "Finding Japanese currency"
+      ],
+      "answers": [
+        "Getting government approval"
+      ],
+      "explanation": "The recording identifies approval for the pipe and kiosk as a delay.",
+      "evidence": "it has taken a long time to get government approval",
+      "category": "detail"
+    },
+    {
+      "id": "l30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What benefit was expected once the kiosk was complete?",
+      "options": [
+        "Residents would travel less far for water.",
+        "Every household would immediately have a private pipe.",
+        "Water would become free across Kenya."
+      ],
+      "answers": [
+        "Residents would travel less far for water."
+      ],
+      "explanation": "The expected outcome was a shorter journey and possibly lower kiosk prices.",
+      "evidence": "will no longer have to travel a long way to get their water",
+      "category": "inference"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "id": "listening-1",
+  "title": "Expressing Opinions in English",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2019/01/24/fb901c98-8a00-425f-b8a3-48f23624f4d2_hq.mp3?download=1",
+  "audioSha256": "29344fea6effe2c7315af4ca12189209a5c569a44f42d06439ec57e9d7213ad6",
+  "durationSeconds": 435.226,
+  "transcriptFile": "exam-06-listening-1.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/how-to-express-your-opinions-in-english/4755937.html",
+    "attribution": "Alice Bryant, VOA Learning English. Audio and transcript: VOA Learning English; reused with credit under VOA's public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "Which phrase is presented as a common way to introduce an opinion?",
+      "options": [
+        "In my opinion",
+        "At the same time",
+        "By the way"
+      ],
+      "answers": [
+        "In my opinion"
+      ],
+      "explanation": "The phrase appears in the common list.",
+      "evidence": "In my opinion…",
+      "category": "detail"
+    },
+    {
+      "id": "l2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "What city is used in the street-food example?",
+      "options": [
+        "Bangkok",
+        "Paris",
+        "New York"
+      ],
+      "answers": [
+        "Bangkok"
+      ],
+      "explanation": "The example names Bangkok.",
+      "evidence": "Bangkok has the best street food",
+      "category": "detail"
+    },
+    {
+      "id": "l3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "How can a speaker make an opinion stronger?",
+      "options": [
+        "Add an adverb or adjective",
+        "Remove every reason",
+        "Avoid stating a view"
+      ],
+      "answers": [
+        "Add an adverb or adjective"
+      ],
+      "explanation": "The report discusses strengthening language.",
+      "evidence": "adding an adverb or adjective",
+      "category": "detail"
+    },
+    {
+      "id": "l4",
+      "number": 4,
+      "type": "tfng",
+      "prompt": "Giving reasons can strengthen an opinion.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "The programme makes this point directly.",
+      "evidence": "giving reasons for your opinion adds strength",
+      "category": "tfng"
+    },
+    {
+      "id": "l5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "Which phrase is described as more formal?",
+      "options": [
+        "From my perspective",
+        "Yeah, but",
+        "Me too"
+      ],
+      "answers": [
+        "From my perspective"
+      ],
+      "explanation": "The formal list includes this phrase.",
+      "evidence": "From my perspective",
+      "category": "detail"
+    },
+    {
+      "id": "l6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "What is a useful step after expressing an opinion?",
+      "options": [
+        "Ask others for their views",
+        "End every discussion",
+        "Repeat the same sentence"
+      ],
+      "answers": [
+        "Ask others for their views"
+      ],
+      "explanation": "The programme encourages inviting responses.",
+      "evidence": "ask other people for theirs",
+      "category": "detail"
+    },
+    {
+      "id": "l7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "Which short reply expresses agreement?",
+      "options": [
+        "So do I",
+        "I am agree",
+        "You are wrong"
+      ],
+      "answers": [
+        "So do I"
+      ],
+      "explanation": "The phrase appears in the agreement list.",
+      "evidence": "So do I.",
+      "category": "detail"
+    },
+    {
+      "id": "l8",
+      "number": 8,
+      "type": "tfng",
+      "prompt": "The programme recommends saying 'I am agree' for present-tense agreement.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "It explicitly warns against this form.",
+      "evidence": "be careful not to say, “I am agree”",
+      "category": "tfng"
+    },
+    {
+      "id": "l9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "In a serious professional discussion, what is preferable to 'You are wrong'?",
+      "options": [
+        "I’m afraid I disagree",
+        "I totally disagree",
+        "Yeah, but"
+      ],
+      "answers": [
+        "I’m afraid I disagree"
+      ],
+      "explanation": "The report recommends a polite phrase.",
+      "evidence": "I’m afraid I disagree",
+      "category": "detail"
+    },
+    {
+      "id": "l10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What does the speaker recommend learners practise?",
+      "options": [
+        "A few phrases that feel natural",
+        "Every phrase in one sitting",
+        "Only direct disagreement"
+      ],
+      "answers": [
+        "A few phrases that feel natural"
+      ],
+      "explanation": "The final advice favours a small useful set.",
+      "evidence": "choose only a few phrases that feel most natural",
+      "category": "detail"
+    }
+  ]
+}

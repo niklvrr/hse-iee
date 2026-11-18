@@ -1,0 +1,181 @@
+{
+  "id": "listening-2",
+  "title": "'Futures' Exhibit Looks at Possibilities",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2021/12/15/8856f833-4169-40ba-8fb9-ddef5d6a9772_hq.mp3?download=1",
+  "audioSha256": "9b0873113e6d6966b7913369a58c6e0482ed1277257f758f1711a36ada10466b",
+  "durationSeconds": 349.54449,
+  "transcriptFile": "exam-10-listening-2.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/futures-exhibit-looks-at-possibilities/6356042.html",
+    "attribution": "Deborah Block reported for VOA; Gregory Stachel adapted for VOA Learning English. Audio and transcript reused with credit under VOA public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "In which city was the Futures exhibit held?",
+      "answers": [
+        "Washington, D.C."
+      ],
+      "explanation": "The opening locates the exhibition.",
+      "evidence": "Smithsonian Institution in Washington, D.C.",
+      "category": "detail",
+      "options": [
+        "Washington, D.C.",
+        "New York City",
+        "Palo Alto"
+      ]
+    },
+    {
+      "id": "l12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "The exhibit opened for which Smithsonian anniversary?",
+      "answers": [
+        "The 175th"
+      ],
+      "explanation": "The report identifies the anniversary.",
+      "evidence": "175th anniversary of the Smithsonian",
+      "category": "detail",
+      "options": [
+        "The 175th",
+        "The 100th",
+        "The 200th"
+      ]
+    },
+    {
+      "id": "l13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "Where was the exhibit housed?",
+      "answers": [
+        "Arts and Industries Building"
+      ],
+      "explanation": "The venue is named near the start.",
+      "evidence": "Arts and Industries Building",
+      "category": "detail",
+      "options": [
+        "Arts and Industries Building",
+        "National Air and Space Museum",
+        "The White House"
+      ]
+    },
+    {
+      "id": "l14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "About how many ideas and objects were presented?",
+      "answers": [
+        "More than 150"
+      ],
+      "explanation": "The report gives a lower bound.",
+      "evidence": "more than 150 ideas",
+      "category": "detail",
+      "options": [
+        "More than 150",
+        "Exactly 20",
+        "Fewer than 10"
+      ]
+    },
+    {
+      "id": "l15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "What unusual form of transport was among the exhibits?",
+      "answers": [
+        "A self-flying taxi"
+      ],
+      "explanation": "The report describes the taxi concept.",
+      "evidence": "it flies, and it can fly itself",
+      "category": "detail",
+      "options": [
+        "A self-flying taxi",
+        "A horse-drawn bus",
+        "A submarine bicycle"
+      ]
+    },
+    {
+      "id": "l16",
+      "number": 16,
+      "type": "completion",
+      "prompt": "Virgin Hyperloop was described as a possible new form of ______ transportation. ONE WORD.",
+      "answers": [
+        "train-like"
+      ],
+      "explanation": "The report compares the transport tube with a train.",
+      "evidence": "train-like transportation",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "l17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "What older technology was also on display?",
+      "answers": [
+        "An experimental telephone"
+      ],
+      "explanation": "The exhibit also looked back to earlier inventions.",
+      "evidence": "an 1800s experimental telephone",
+      "category": "detail",
+      "options": [
+        "An experimental telephone",
+        "A medieval printing press",
+        "An ancient compass"
+      ]
+    },
+    {
+      "id": "l18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "How did visitors answer the questions at the beacons?",
+      "answers": [
+        "With hand movements"
+      ],
+      "explanation": "The interaction was touch-free.",
+      "evidence": "people use hand movements, holding their hand over an answer",
+      "category": "detail",
+      "options": [
+        "With hand movements",
+        "By writing on paper",
+        "By using a steering wheel"
+      ]
+    },
+    {
+      "id": "l19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "Which future activity was the subject of a visitor question?",
+      "answers": [
+        "Moon tourism"
+      ],
+      "explanation": "The report gives this example question.",
+      "evidence": "when they think moon tourism will happen",
+      "category": "detail",
+      "options": [
+        "Moon tourism",
+        "Deep-sea farming",
+        "Time travel"
+      ]
+    },
+    {
+      "id": "l20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What food did Raj Goel like as a possible meat substitute?",
+      "answers": [
+        "Mushrooms"
+      ],
+      "explanation": "He distinguishes this option from lab-grown meat.",
+      "evidence": "mushrooms, a plant-like food",
+      "category": "detail",
+      "options": [
+        "Mushrooms",
+        "Chocolate",
+        "Rice"
+      ]
+    }
+  ]
+}

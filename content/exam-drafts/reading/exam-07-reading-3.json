@@ -1,0 +1,178 @@
+{
+  "id": "reading-3",
+  "title": "A garden built for pollinators",
+  "text": "A. A flower garden can be more than a display of colour. At the Smithsonian's Pollinator Garden, plants are chosen partly to support animals that move pollen between flowers. Bees are familiar visitors, but butterflies, hummingbirds and other species also take part. The garden uses mainly native plants and invites visitors to examine the relationship between flowering times, animal needs and the surrounding landscape.\n\nB. Pollination is a step in plant reproduction. Pollen from the anther can reach a pollinator and then be carried to the stigma of another flower. After fertilisation, a flower may produce seeds and fruit. This description is simple, but it shows why a pollinator needs access to flowers and why a plant may depend on a visitor that moves between them. A photograph of one bee on one flower does not show the whole process.\n\nC. Different plants offer resources at different times of year. A garden with only one short burst of bloom may be attractive for a few weeks but poor for pollinators later. Selecting several plants that flower at different times can provide a longer sequence of food. The aim is not to force every plant to bloom all year; it is to avoid a long gap in the resources available to animals.\n\nD. Food is only one need. Bees may nest in leaves, soil, mud or other small spaces, while butterfly larvae can depend on particular host plants. If a garden offers nectar but removes every possible nesting place, it may support adult visitors for a moment without helping them complete a life cycle. Clean, shallow water and reachable habitat also matter, especially where roads and buildings divide green spaces.\n\nE. Some flowers have features that people may not notice at first. What looks like a uniform yellow surface to human eyes can include guides that help insects find nectar. Certain bees can vibrate flowers to release pollen. These details remind us that pollination depends on a fit between an animal's abilities and a plant's structure, not just on the number of flowers in a bed.\n\nF. A useful pollinator garden is therefore planned across seasons and life stages. Gardeners can observe which visitors arrive, what they use and when resources are missing. That evidence can guide changes to plant choices or maintenance. The Smithsonian garden offers a visible example of a larger principle: habitat is a network of food, shelter and connections, not merely an attractive collection of blooms.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://gardens.si.edu/gardens/pollinator-garden/",
+    "attribution": "Original project passage informed by Smithsonian Gardens' Pollinator Garden guide. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "Which animals besides bees are mentioned as pollinators?",
+      "options": [
+        "Butterflies and hummingbirds",
+        "Only fish and frogs",
+        "Only cats and dogs"
+      ],
+      "answers": [
+        "Butterflies and hummingbirds"
+      ],
+      "explanation": "Paragraph A names other visitors.",
+      "evidence": "butterflies, hummingbirds and other species",
+      "category": "detail"
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "tfng",
+      "prompt": "The Smithsonian garden uses mainly native plants.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "The opening states its planting approach.",
+      "evidence": "uses mainly native plants",
+      "category": "tfng"
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "completion",
+      "prompt": "Pollen may be carried from an anther to a flower's ______. ONE WORD.",
+      "answers": [
+        "stigma"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph B names the receiving part.",
+      "evidence": "carried to the stigma",
+      "category": "completion"
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "What may a fertilised flower later produce?",
+      "options": [
+        "Seeds and fruit",
+        "Only rocks",
+        "A new road"
+      ],
+      "answers": [
+        "Seeds and fruit"
+      ],
+      "explanation": "The passage describes the result.",
+      "evidence": "produce seeds and fruit",
+      "category": "detail"
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "Why combine plants with different flowering times?",
+      "options": [
+        "To provide food over a longer period",
+        "To make every plant bloom daily",
+        "To remove nesting habitat"
+      ],
+      "answers": [
+        "To provide food over a longer period"
+      ],
+      "explanation": "Paragraph C explains seasonal continuity.",
+      "evidence": "flower at different times can provide a longer sequence of food",
+      "category": "detail"
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "tfng",
+      "prompt": "Nectar alone supplies every need of a pollinator's life cycle.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph D distinguishes food from nesting needs.",
+      "evidence": "Food is only one need",
+      "category": "tfng"
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "Where may bees make nests?",
+      "options": [
+        "Leaves, soil or mud",
+        "Only inside flowers",
+        "Only in running water"
+      ],
+      "answers": [
+        "Leaves, soil or mud"
+      ],
+      "explanation": "The passage lists several materials.",
+      "evidence": "nest in leaves, soil, mud",
+      "category": "detail"
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "What can divide useful green spaces?",
+      "options": [
+        "Roads and buildings",
+        "Pollen grains",
+        "Flower colours"
+      ],
+      "answers": [
+        "Roads and buildings"
+      ],
+      "explanation": "Paragraph D mentions fragmented habitat.",
+      "evidence": "roads and buildings divide green spaces",
+      "category": "detail"
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "What can some bees do to release pollen?",
+      "options": [
+        "Vibrate flowers",
+        "Freeze the soil",
+        "Cut a leaf with a tool"
+      ],
+      "answers": [
+        "Vibrate flowers"
+      ],
+      "explanation": "Paragraph E describes buzzing action.",
+      "evidence": "vibrate flowers to release pollen",
+      "category": "detail"
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What does the conclusion recommend for gardeners?",
+      "options": [
+        "Observe visitors and adjust resources",
+        "Count flowers only once",
+        "Remove every native plant"
+      ],
+      "answers": [
+        "Observe visitors and adjust resources"
+      ],
+      "explanation": "Observation guides improvement.",
+      "evidence": "observe which visitors arrive, what they use and when resources are missing",
+      "category": "detail"
+    }
+  ]
+}

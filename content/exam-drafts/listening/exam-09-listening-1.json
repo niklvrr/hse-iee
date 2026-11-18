@@ -1,0 +1,181 @@
+{
+  "id": "listening-1",
+  "title": "Help or Aid?",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2023/05/31/01000000-0aff-0242-2a75-08db61ff84a7_hq.mp3?download=1",
+  "audioSha256": "1bad3b8faabaaae8e8397b018c2eedae97e60a1187844976963fcea17fe349b5",
+  "durationSeconds": 234.971,
+  "transcriptFile": "exam-09-listening-1.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/help-or-aid-/7117115.html",
+    "attribution": "Faith Pirlo, VOA Learning English. Audio and transcript: VOA Learning English; reused with credit under VOA's public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "Which country does Mayer write from?",
+      "options": [
+        "Colombia",
+        "China",
+        "Canada"
+      ],
+      "answers": [
+        "Colombia"
+      ],
+      "explanation": "The learner introduces himself.",
+      "evidence": "Mayer from Colombia",
+      "category": "detail"
+    },
+    {
+      "id": "l2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "Which pair of English words is the lesson about?",
+      "options": [
+        "Help and aid",
+        "Hope and hate",
+        "Learn and teach"
+      ],
+      "answers": [
+        "Help and aid"
+      ],
+      "explanation": "The opening names the pair.",
+      "evidence": "difference between “help” and “aid.”",
+      "category": "detail"
+    },
+    {
+      "id": "l3",
+      "number": 3,
+      "type": "tfng",
+      "prompt": "The two words can sometimes have the same meaning.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "The speaker says they can overlap.",
+      "evidence": "can sometimes mean the same thing",
+      "category": "tfng"
+    },
+    {
+      "id": "l4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "What does 'help' mean as a verb?",
+      "options": [
+        "To assist or give support",
+        "To delay a task",
+        "To refuse a request"
+      ],
+      "answers": [
+        "To assist or give support"
+      ],
+      "explanation": "The lesson defines the verb.",
+      "evidence": "means to assist or to give support",
+      "category": "detail"
+    },
+    {
+      "id": "l5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "Which emergency example illustrates 'help' as a noun?",
+      "options": [
+        "Calling out after a broken leg",
+        "Buying a train ticket",
+        "Painting a classroom"
+      ],
+      "answers": [
+        "Calling out after a broken leg"
+      ],
+      "explanation": "One example concerns danger and rescue.",
+      "evidence": "I yelled, “Help,” when I fell and broke my leg",
+      "category": "detail"
+    },
+    {
+      "id": "l6",
+      "number": 6,
+      "type": "tfng",
+      "prompt": "'Aid' can only be used as a noun.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The speaker says it can also be a verb.",
+      "evidence": "“aid” can be either a verb or a noun",
+      "category": "tfng"
+    },
+    {
+      "id": "l7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "Which items are mentioned as possible aid?",
+      "options": [
+        "Food, clothing, money and equipment",
+        "Only books and maps",
+        "Only spoken advice"
+      ],
+      "answers": [
+        "Food, clothing, money and equipment"
+      ],
+      "explanation": "The list describes material assistance.",
+      "evidence": "food, clothing, money and equipment",
+      "category": "detail"
+    },
+    {
+      "id": "l8",
+      "number": 8,
+      "type": "completion",
+      "prompt": "An organization provided aid to people affected by an ______. ONE WORD.",
+      "answers": [
+        "earthquake"
+      ],
+      "maxWords": 1,
+      "explanation": "The example names the event.",
+      "evidence": "affected by the earthquake",
+      "category": "completion"
+    },
+    {
+      "id": "l9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "What can visual aids be useful for?",
+      "options": [
+        "Learning",
+        "Digging",
+        "Driving"
+      ],
+      "answers": [
+        "Learning"
+      ],
+      "explanation": "The speaker gives a study example.",
+      "evidence": "Visual aids can be useful for learning",
+      "category": "detail"
+    },
+    {
+      "id": "l10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What is an 'aide' with an e?",
+      "options": [
+        "A person who assists someone",
+        "A package of food",
+        "A kind of verb ending"
+      ],
+      "answers": [
+        "A person who assists someone"
+      ],
+      "explanation": "The spelling marks a different noun.",
+      "evidence": "a person who assists someone",
+      "category": "detail"
+    }
+  ]
+}

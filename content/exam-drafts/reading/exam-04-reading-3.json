@@ -1,0 +1,174 @@
+{
+  "id": "reading-3",
+  "title": "A museum object in three dimensions",
+  "text": "A. In a museum gallery, a visitor sees only a small share of everything an institution cares for. The Smithsonian says that about one percent of its collections can be displayed at a time. A digital three-dimensional model offers another way to encounter an object. A student can turn the model on a screen and inspect a surface from several angles. This access does not make the physical object unimportant; it gives more people a chance to ask questions about it.\n\nB. Creating a useful model is more involved than taking a single photograph. A team needs information about the shape of an object and, often, the appearance of its surface. Different tools may be suited to a small specimen and a large field site. The resulting data must be checked, processed and described so that another person knows what it represents. A model without context can look impressive while still leaving basic questions unanswered.\n\nC. Researchers may return from fieldwork with both specimens and a record of a whole site in three dimensions. That record can help them study spatial relationships after they leave. It also allows colleagues who were not at the site to inspect a digital representation. A scan is a record made at a particular time and resolution, however. It cannot capture every property of the place or replace every future visit.\n\nD. Museum conservators can compare digital records of the same item from different dates. If a surface has shifted, a comparison may draw attention to the change. This can guide closer examination of the real item. It does not automatically explain why the change happened: handling, storage or the recording process may all need investigation. Digital evidence becomes useful when it is interpreted alongside other records.\n\nE. Educators can use models to let students explore objects that would otherwise remain in storage or far away. They can set a question, such as which part of a tool shows wear, and invite learners to rotate and enlarge the model. The activity works best when it includes reliable background information and makes clear which details are visible in the scan. A smooth digital surface might reflect processing rather than a perfectly smooth original.\n\nF. The scale of the task matters. The Smithsonian holds more than 157 million artifacts and specimens, so recording every item in three dimensions would be a major undertaking. A team has to choose priorities, methods and levels of detail. The promise of digitisation lies in research, conservation and public learning, but the value of any particular model depends on its quality and context. Digital access expands what visitors can examine; it also creates a responsibility to explain what they are seeing.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://dpo.si.edu/3d-digitization-program",
+    "attribution": "Original project passage informed by the Smithsonian Institution's 3D Digitization Program. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "About what share of Smithsonian collections can be displayed at once?",
+      "options": [
+        "One percent",
+        "Half",
+        "All of them"
+      ],
+      "answers": [
+        "One percent"
+      ],
+      "explanation": "The opening gives the figure.",
+      "evidence": "about one percent of its collections can be displayed",
+      "category": "detail"
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "tfng",
+      "prompt": "A 3D model makes the original physical object unimportant.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage says the physical object remains important.",
+      "evidence": "does not make the physical object unimportant",
+      "category": "tfng"
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "Why is one photograph insufficient for a useful 3D model?",
+      "options": [
+        "The model needs shape and surface information",
+        "Photographs never show colour",
+        "Every object is flat"
+      ],
+      "answers": [
+        "The model needs shape and surface information"
+      ],
+      "explanation": "The passage identifies multiple kinds of information.",
+      "evidence": "information about the shape of an object and, often, the appearance of its surface",
+      "category": "detail"
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "completion",
+      "prompt": "A model without ______ can leave basic questions unanswered. ONE WORD.",
+      "answers": [
+        "context"
+      ],
+      "maxWords": 1,
+      "explanation": "Descriptive information is needed.",
+      "evidence": "A model without context",
+      "category": "completion"
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "What can a 3D field-site record help researchers study later?",
+      "options": [
+        "Spatial relationships",
+        "Only the weather on scanning day",
+        "The price of admission"
+      ],
+      "answers": [
+        "Spatial relationships"
+      ],
+      "explanation": "It preserves arrangement information.",
+      "evidence": "study spatial relationships after they leave",
+      "category": "detail"
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "tfng",
+      "prompt": "A scan captures every property of a field site.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage states a clear limit.",
+      "evidence": "It cannot capture every property of the place",
+      "category": "tfng"
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "What can comparing digital records from different dates reveal?",
+      "options": [
+        "A possible surface change",
+        "The definite cause of every change",
+        "An object's market value"
+      ],
+      "answers": [
+        "A possible surface change"
+      ],
+      "explanation": "Comparison can show a change, not its cause.",
+      "evidence": "a comparison may draw attention to the change",
+      "category": "detail"
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "What does the passage suggest students do with a model?",
+      "options": [
+        "Rotate and enlarge it to inspect wear",
+        "Touch a stored original",
+        "Assume every smooth area is original"
+      ],
+      "answers": [
+        "Rotate and enlarge it to inspect wear"
+      ],
+      "explanation": "The education example is specific.",
+      "evidence": "rotate and enlarge the model",
+      "category": "detail"
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "completion",
+      "prompt": "The Smithsonian holds more than ______ million artifacts and specimens. ONE NUMBER.",
+      "answers": [
+        "157"
+      ],
+      "maxWords": 1,
+      "explanation": "The scale is given in the conclusion.",
+      "evidence": "more than 157 million artifacts and specimens",
+      "category": "completion"
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What determines the value of a particular digital model?",
+      "options": [
+        "Its quality and context",
+        "Only its file size",
+        "Whether it replaces the museum"
+      ],
+      "answers": [
+        "Its quality and context"
+      ],
+      "explanation": "The conclusion identifies both factors.",
+      "evidence": "depends on its quality and context",
+      "category": "detail"
+    }
+  ]
+}

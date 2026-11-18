@@ -1,0 +1,181 @@
+{
+  "id": "listening-3",
+  "title": "Little-known Garden Supports US Nursery Industry",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2023/06/22/01000000-0aff-0242-13e3-08db7366d107_hq.mp3?download=1",
+  "audioSha256": "1dd866d76985963a6451414d18f021833744378ae2647f4fc54b713f058ab48c",
+  "durationSeconds": 279.327347,
+  "transcriptFile": "exam-11-listening-3.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/little-known-garden-supports-us-nursery-industry/7148920.html",
+    "attribution": "Dora Mekouar reported for VOA; Gregory Stachel adapted for VOA Learning English. Audio and transcript reused with credit under VOA public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "What is the name of the large Washington garden?",
+      "answers": [
+        "The U.S. National Arboretum"
+      ],
+      "explanation": "The garden is named early in the report.",
+      "evidence": "The U.S. National Arboretum",
+      "category": "detail",
+      "options": [
+        "The U.S. National Arboretum",
+        "Kew Gardens",
+        "Golden Gate Park"
+      ]
+    },
+    {
+      "id": "l22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "Which flowering plants are mentioned as a collection there?",
+      "answers": [
+        "Azaleas"
+      ],
+      "explanation": "The report names this collection.",
+      "evidence": "flowering plants called azaleas",
+      "category": "detail",
+      "options": [
+        "Azaleas",
+        "Cacti",
+        "Roses only"
+      ]
+    },
+    {
+      "id": "l23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "How large is the area run by government scientists?",
+      "answers": [
+        "183 hectares"
+      ],
+      "explanation": "The report states the size.",
+      "evidence": "183-hectare area",
+      "category": "detail",
+      "options": [
+        "183 hectares",
+        "18 hectares",
+        "1,830 hectares"
+      ]
+    },
+    {
+      "id": "l24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "Which industry is the researchers' main focus?",
+      "answers": [
+        "The nursery industry"
+      ],
+      "explanation": "The report identifies the economic purpose.",
+      "evidence": "called the nursery industry",
+      "category": "detail",
+      "options": [
+        "The nursery industry",
+        "The airline industry",
+        "The film industry"
+      ]
+    },
+    {
+      "id": "l25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "In what year did Congress establish the garden?",
+      "answers": [
+        "1927"
+      ],
+      "explanation": "The history sentence gives the year.",
+      "evidence": "established by Congress in 1927",
+      "category": "detail",
+      "options": [
+        "1927",
+        "1827",
+        "2007"
+      ]
+    },
+    {
+      "id": "l26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "About how many plants has the arboretum bred or released?",
+      "answers": [
+        "More than 650"
+      ],
+      "explanation": "The director describes the output.",
+      "evidence": "around 650-plus plants",
+      "category": "detail",
+      "options": [
+        "More than 650",
+        "Exactly 15",
+        "Fewer than 20"
+      ]
+    },
+    {
+      "id": "l27",
+      "number": 27,
+      "type": "completion",
+      "prompt": "The report says more than 450 of these are ______. ONE WORD.",
+      "answers": [
+        "azaleas"
+      ],
+      "explanation": "The report singles out a flowering group.",
+      "evidence": "more than 450 azaleas",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "l28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "Why do scientists collect genetically varied seeds?",
+      "answers": [
+        "To protect plants against future risks"
+      ],
+      "explanation": "The collection preserves genetic options.",
+      "evidence": "protect plants from harmful situations like climate change",
+      "category": "inference",
+      "options": [
+        "To protect plants against future risks",
+        "To reduce every plant to one variety",
+        "To keep the public out"
+      ]
+    },
+    {
+      "id": "l29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "Approximately how many people visit the gardens each year?",
+      "answers": [
+        "About 600,000"
+      ],
+      "explanation": "The report gives the annual visitor count.",
+      "evidence": "About 600,000 people visit the gardens each year",
+      "category": "detail",
+      "options": [
+        "About 600,000",
+        "About 6,000",
+        "About 25 million"
+      ]
+    },
+    {
+      "id": "l30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "Is the public allowed to explore the grounds while scientists work?",
+      "answers": [
+        "Yes"
+      ],
+      "explanation": "The report says public access continues.",
+      "evidence": "the public is free to explore the arboretum grounds",
+      "category": "detail",
+      "options": [
+        "Yes",
+        "No",
+        "Only after midnight"
+      ]
+    }
+  ]
+}

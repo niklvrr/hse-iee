@@ -1,0 +1,181 @@
+{
+  "id": "listening-3",
+  "title": "Great Smoky Mountains National Park",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2016/05/13/299b531d-6fee-4240-9708-e3f1f9d300aa_hq.mp3?download=1",
+  "audioSha256": "01e05ccb558ef7e4cc31ea573cc6ce67483f09df522e4a7e684c3b45ea12ec3a",
+  "durationSeconds": 529.345,
+  "transcriptFile": "exam-06-listening-3.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/americas-national-parks-great-smoky-mountains/3329159.html",
+    "attribution": "Ashley Thompson, with National Park Service and VOA Learning English archive material. Audio and transcript: VOA Learning English; reused with credit under VOA's public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "Which two states contain the park?",
+      "options": [
+        "Tennessee and North Carolina",
+        "Oregon and Washington",
+        "Texas and Oklahoma"
+      ],
+      "answers": [
+        "Tennessee and North Carolina"
+      ],
+      "explanation": "The opening names both states.",
+      "evidence": "Tennessee and North Carolina",
+      "category": "detail"
+    },
+    {
+      "id": "l22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "What gave the Smoky Mountains their name?",
+      "options": [
+        "A blue mist resembling smoke",
+        "A factory fire",
+        "Volcanic ash"
+      ],
+      "answers": [
+        "A blue mist resembling smoke"
+      ],
+      "explanation": "The mist looks like smoke.",
+      "evidence": "blue-colored mist that hangs above mountain peaks and valleys",
+      "category": "detail"
+    },
+    {
+      "id": "l23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "Who proposed creating a national park after visiting western parks?",
+      "options": [
+        "Ann Davis",
+        "Caty Weaver",
+        "Alice Bryant"
+      ],
+      "answers": [
+        "Ann Davis"
+      ],
+      "explanation": "The account names Davis.",
+      "evidence": "She proposed creation of a national park",
+      "category": "detail"
+    },
+    {
+      "id": "l24",
+      "number": 24,
+      "type": "completion",
+      "prompt": "The national park was established in ______. ONE NUMBER.",
+      "answers": [
+        "1934"
+      ],
+      "maxWords": 1,
+      "explanation": "The date is stated after the land transfer.",
+      "evidence": "established on June 15, 1934",
+      "category": "completion"
+    },
+    {
+      "id": "l25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "Who spoke at the official dedication in 1940?",
+      "options": [
+        "Franklin Roosevelt",
+        "William McKinley",
+        "George Vancouver"
+      ],
+      "answers": [
+        "Franklin Roosevelt"
+      ],
+      "explanation": "Roosevelt spoke at the ceremony.",
+      "evidence": "President Franklin Roosevelt spoke at a ceremony",
+      "category": "detail"
+    },
+    {
+      "id": "l26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "About how many people visit the park in most years?",
+      "options": [
+        "Nine million",
+        "Nine thousand",
+        "One hundred million"
+      ],
+      "answers": [
+        "Nine million"
+      ],
+      "explanation": "The report estimates annual visits.",
+      "evidence": "around 9 million people visit",
+      "category": "detail"
+    },
+    {
+      "id": "l27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "How long are the park's trails in total?",
+      "options": [
+        "Over 1,000 kilometres",
+        "Under 10 kilometres",
+        "Exactly 100 kilometres"
+      ],
+      "answers": [
+        "Over 1,000 kilometres"
+      ],
+      "explanation": "The trail network exceeds a thousand kilometres.",
+      "evidence": "over 1,000 kilometers of trails",
+      "category": "detail"
+    },
+    {
+      "id": "l28",
+      "number": 28,
+      "type": "tfng",
+      "prompt": "Visitors are advised to leave food waste for black bears.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The park warns against harmful trash.",
+      "evidence": "warn visitors not to get close to bears or leave behind trash",
+      "category": "tfng"
+    },
+    {
+      "id": "l29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "What is Cades Cove?",
+      "options": [
+        "A valley with wildlife and historic buildings",
+        "A volcano above Seattle",
+        "A museum in Philadelphia"
+      ],
+      "answers": [
+        "A valley with wildlife and historic buildings"
+      ],
+      "explanation": "The report calls it a valley with history.",
+      "evidence": "Cades Cove is a valley",
+      "category": "detail"
+    },
+    {
+      "id": "l30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What is one source of pollution affecting park views?",
+      "options": [
+        "Cars and electric power centres",
+        "Ocean tides",
+        "Glacier meltwater"
+      ],
+      "answers": [
+        "Cars and electric power centres"
+      ],
+      "explanation": "The report attributes pollution to these sources.",
+      "evidence": "Most comes from electric power centers and cars",
+      "category": "detail"
+    }
+  ]
+}

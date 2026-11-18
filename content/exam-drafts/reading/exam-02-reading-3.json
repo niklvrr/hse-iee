@@ -1,0 +1,174 @@
+{
+  "id": "reading-3",
+  "title": "Making historical pages searchable",
+  "text": "A. A scanned historical letter can be visible online yet difficult to search. The page is an image; a search engine cannot reliably read every handwritten word in it. Transcription adds a layer of text that people can search, enlarge and sometimes hear through assistive technology. At the Library of Congress, the By the People project invites volunteers to help create that layer for digitised material. The original page remains the primary record, while the transcript offers another route into it.\n\nB. A volunteer may begin by looking closely at a letter, diary or typed page and entering the words as they appear. Another volunteer reviews the draft before a completed transcription is returned to the Library's collections. This division of work matters because handwriting can be ambiguous. One person may read a faint name differently from another. Review does not guarantee that every character will be perfect, but it creates an opportunity to catch mistakes rather than treating the first guess as final.\n\nC. The project has a second purpose beyond producing searchable text. Close reading asks volunteers to notice the form and history of a document: unfamiliar spelling, damaged paper, crossings-out and names that need care. A quick automatic conversion might produce more words in less time, but speed alone would not provide that experience. The Library says that volunteer engagement with sources is itself part of the project's value. This does not mean technology has no role. It means that any automated suggestion still needs a person who can compare it with the image.\n\nD. Imagine a line in which the writer's pen has faded at the end of a surname. A system might confidently supply a common name that fits the surrounding sentence. A careful volunteer may instead mark the reading as uncertain and invite review. The example is invented, but the risk is familiar in historical handwriting: a plausible word can be wrong. If that error enters a searchable transcript, later readers may find the wrong person or miss the right one. Uncertainty is useful information, not a sign that the volunteer has failed.\n\nE. Accessibility is another reason to prepare transcripts. Someone who cannot see a scanned page clearly may be able to use its text with a screen reader. A researcher may search a large collection for a place or a phrase instead of opening every image in turn. Yet a transcript does not replace the page. Layout, seals and marks can carry meaning, and a reader may need to return to the scan to check them. A good digital collection lets people move between the text and its source image.\n\nF. Volunteer projects also have practical boundaries. People can contribute without becoming professional historians, and the tasks can be done through a web browser. Some actions, such as reviewing work or tracking contributions, may require registration. Completed texts are returned to the collection after review, rather than appearing as authoritative records the moment someone types them. The central lesson is a careful one: widening access to history depends on both many willing readers and procedures that make their work trustworthy.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://ask.loc.gov/crowd/faq/401448",
+    "attribution": "Original project passage informed by the Library of Congress description of By the People and its transcription guidance. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "tfng",
+      "prompt": "A scanned image of a handwritten letter is always fully searchable without transcription.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The opening explains that search engines cannot reliably read every handwritten word in a scan.",
+      "evidence": "a search engine cannot reliably read every handwritten word in it",
+      "category": "tfng"
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "What is the role of a transcript in relation to the original page?",
+      "options": [
+        "It offers another way to access the record.",
+        "It replaces the original image permanently.",
+        "It proves the writer's intentions."
+      ],
+      "answers": [
+        "It offers another way to access the record."
+      ],
+      "explanation": "The scan remains primary, while the transcript provides an additional access route.",
+      "evidence": "The original page remains the primary record, while the transcript offers another route into it",
+      "category": "main-idea"
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "completion",
+      "prompt": "A second volunteer ______ the first draft before it returns to the collection. ONE WORD.",
+      "answers": [
+        "reviews"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph B describes review after initial transcription.",
+      "evidence": "Another volunteer reviews the draft",
+      "category": "completion"
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "tfng",
+      "prompt": "The passage claims that volunteer review guarantees a perfect transcription.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "It explicitly says review does not guarantee perfection.",
+      "evidence": "Review does not guarantee that every character will be perfect",
+      "category": "tfng"
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "What is the project's second purpose besides searchable text?",
+      "options": [
+        "Helping volunteers engage closely with historical sources",
+        "Training every volunteer as a professional historian",
+        "Replacing handwritten documents with AI summaries"
+      ],
+      "answers": [
+        "Helping volunteers engage closely with historical sources"
+      ],
+      "explanation": "Paragraph C presents close engagement with sources as a separate aim.",
+      "evidence": "volunteer engagement with sources is itself part of the project's value",
+      "category": "purpose"
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "Why might an automatically supplied surname be dangerous?",
+      "options": [
+        "A plausible but incorrect name could mislead later readers.",
+        "It would change the ink on the original page.",
+        "It would always reveal private data."
+      ],
+      "answers": [
+        "A plausible but incorrect name could mislead later readers."
+      ],
+      "explanation": "The invented example shows how confident incorrect text can distort later searches.",
+      "evidence": "later readers may find the wrong person or miss the right one",
+      "category": "inference"
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "tfng",
+      "prompt": "The faded-surname example describes a specific letter from the Library's collection.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage explicitly states that the example is invented.",
+      "evidence": "The example is invented",
+      "category": "tfng"
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "completion",
+      "prompt": "A screen ______ may help someone use the text when they cannot see the scan clearly. ONE WORD.",
+      "answers": [
+        "reader"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph E names a screen reader as an accessibility tool.",
+      "evidence": "use its text with a screen reader",
+      "category": "completion"
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "Why might a researcher need to return to the source image?",
+      "options": [
+        "Its layout and marks can carry meaning.",
+        "The transcript is always deleted after review.",
+        "The image contains a different document."
+      ],
+      "answers": [
+        "Its layout and marks can carry meaning."
+      ],
+      "explanation": "Paragraph E says visual features may matter beyond the words.",
+      "evidence": "Layout, seals and marks can carry meaning",
+      "category": "detail"
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "When are completed transcripts returned to the collection?",
+      "options": [
+        "After review",
+        "As soon as a first volunteer types them",
+        "Only after all collections are finished"
+      ],
+      "answers": [
+        "After review"
+      ],
+      "explanation": "The closing says reviewed texts are returned to the collection.",
+      "evidence": "Completed texts are returned to the collection after review",
+      "category": "detail"
+    }
+  ]
+}

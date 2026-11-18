@@ -1,0 +1,178 @@
+{
+  "id": "reading-2",
+  "title": "Reading the rise and fall of the sea",
+  "text": "A. A harbour may seem to empty and refill in a predictable rhythm. This change is a tide: the sea surface rises and falls relative to the land. The Moon's gravity is the strongest astronomical influence on Earth's tides, while the Sun also contributes. A simple picture of the process shows water redistributed into broad bulges. As Earth rotates, a coastal place moves through a changing pattern of high and low water.\n\nB. The simple picture is useful but incomplete. Continents interrupt the movement of water, and ocean basins have different shapes and depths. A high tide at one port does not have to occur at the same clock time as a high tide at another. A local observer should therefore use predictions for the particular coast rather than applying a universal timetable drawn from a classroom diagram.\n\nC. The relative positions of the Sun and Moon change the difference between high and low water. When their effects reinforce one another, the tidal range can be larger. When they work partly against each other, the range can be smaller; these weaker tides are called neap tides. The names describe the size of the tidal change, not whether the weather is calm or stormy.\n\nD. A tide gauge records actual water level over time. Repeated observations at one place let specialists identify recurring patterns and build local predictions. The difference between a predicted and observed level is still informative. Wind, air pressure and rainfall can affect the water seen at a coast, so a real measurement may depart from an astronomical forecast without making the underlying tide prediction useless.\n\nE. The distinction matters for safety. A person planning to cross a tidal flat needs to know when the water may return. A port operator needs a useful estimate of depth for a vessel. Neither can rely only on a photograph taken at low tide. They must consider a local forecast, current conditions and a margin for uncertainty. If a storm is approaching, the observed water may be higher than a simple tide table suggests.\n\nF. Scientists can predict much of the regular rise and fall because the positions of Earth, Moon and Sun are known. Local observations turn that astronomical rhythm into a practical forecast for a real coast. The value of the forecast comes from using both parts: the general forces that move ocean water and the particular geography and weather that shape what people experience.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.noaa.gov/education/resource-collections/ocean-coasts/tides",
+    "attribution": "Original project passage informed by NOAA's educational guide to tides. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "Which body has the strongest astronomical influence on tides?",
+      "options": [
+        "The Moon",
+        "Mars",
+        "Jupiter"
+      ],
+      "answers": [
+        "The Moon"
+      ],
+      "explanation": "Paragraph A identifies the largest influence.",
+      "evidence": "The Moon's gravity is the strongest astronomical influence",
+      "category": "detail"
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "tfng",
+      "prompt": "The Sun has no effect on tides.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage says the Sun contributes.",
+      "evidence": "the Sun also contributes",
+      "category": "tfng"
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "Why can high tide occur at different clock times in different ports?",
+      "options": [
+        "Local geography changes water movement",
+        "All ports use different clocks",
+        "The Moon disappears above some ports"
+      ],
+      "answers": [
+        "Local geography changes water movement"
+      ],
+      "explanation": "Basin shapes and continents matter.",
+      "evidence": "ocean basins have different shapes and depths",
+      "category": "detail"
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "What should a local observer use?",
+      "options": [
+        "A prediction for the particular coast",
+        "One universal classroom timetable",
+        "Only a distant port's photographs"
+      ],
+      "answers": [
+        "A prediction for the particular coast"
+      ],
+      "explanation": "Paragraph B advises local predictions.",
+      "evidence": "predictions for the particular coast",
+      "category": "detail"
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "completion",
+      "prompt": "Weaker tides with a smaller range are called ______ tides. ONE WORD.",
+      "answers": [
+        "neap"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph C names them.",
+      "evidence": "called neap tides",
+      "category": "completion"
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "tfng",
+      "prompt": "A neap tide necessarily means calm weather.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Tidal names do not describe weather.",
+      "evidence": "not whether the weather is calm or stormy",
+      "category": "tfng"
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "What does a tide gauge record?",
+      "options": [
+        "Water level over time",
+        "The number of clouds",
+        "The Moon's surface temperature"
+      ],
+      "answers": [
+        "Water level over time"
+      ],
+      "explanation": "Its function is defined in paragraph D.",
+      "evidence": "records actual water level over time",
+      "category": "detail"
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "Which factor can make observed water differ from a tide prediction?",
+      "options": [
+        "Wind",
+        "A star's colour",
+        "A boat's name"
+      ],
+      "answers": [
+        "Wind"
+      ],
+      "explanation": "Weather can affect observed level.",
+      "evidence": "Wind, air pressure and rainfall",
+      "category": "detail"
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "Why might a tide table be insufficient during a storm?",
+      "options": [
+        "Water may rise above the simple prediction",
+        "The Moon stops pulling the sea",
+        "A tide gauge becomes a compass"
+      ],
+      "answers": [
+        "Water may rise above the simple prediction"
+      ],
+      "explanation": "Storm conditions can add water.",
+      "evidence": "observed water may be higher than a simple tide table suggests",
+      "category": "detail"
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What combines to make a practical local forecast?",
+      "options": [
+        "Astronomical forces and local observations",
+        "Only one low-tide photograph",
+        "Only a universal diagram"
+      ],
+      "answers": [
+        "Astronomical forces and local observations"
+      ],
+      "explanation": "The conclusion joins broad causes with local data.",
+      "evidence": "Local observations turn that astronomical rhythm into a practical forecast",
+      "category": "detail"
+    }
+  ]
+}

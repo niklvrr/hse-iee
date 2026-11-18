@@ -1,0 +1,177 @@
+{
+  "id": "listening-1",
+  "title": "Learning English with English Clubs",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2017/07/17/1959ddf4-5d15-462e-a760-55be5bfd5494_hq.mp3?download=1",
+  "audioSha256": "bb6a345921fe4bb91d4f566c35ddfba7e8e47a4d1b0227f1cb21f3eff826354d",
+  "durationSeconds": 457.195,
+  "transcriptFile": "exam-02-listening-1.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/learning-english-with-english-clubs-starting-and-organizing-your-club/3947928.html",
+    "attribution": "Phil Dierking, VOA Learning English. Audio and transcript: VOA Learning English; reused with credit under VOA's public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "What is the central benefit of an English club according to the programme?",
+      "options": [
+        "Learners can practise by speaking.",
+        "Members receive formal grades.",
+        "Teachers provide daily grammar lectures."
+      ],
+      "answers": [
+        "Learners can practise by speaking."
+      ],
+      "explanation": "The speaker identifies actual speaking practice as the most important benefit.",
+      "evidence": "they offer learners a chance to practice English by actually speaking it",
+      "category": "main-idea"
+    },
+    {
+      "id": "l2",
+      "number": 2,
+      "type": "tfng",
+      "prompt": "An English club is described as more formal than a classroom.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The recording says clubs are less formal than classes.",
+      "evidence": "English clubs are less formal than a classroom setting",
+      "category": "tfng"
+    },
+    {
+      "id": "l3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "How does the speaker suggest a teacher recruit members?",
+      "options": [
+        "Put signs and a sign-up sheet in classrooms.",
+        "Ask a restaurant owner to advertise.",
+        "Require every student to join."
+      ],
+      "answers": [
+        "Put signs and a sign-up sheet in classrooms."
+      ],
+      "explanation": "Both classroom signs and a sign-up sheet are suggested for teachers.",
+      "evidence": "put up signs in classrooms advertising the club’s first meeting. You can also pass around a sign-up sheet",
+      "category": "detail"
+    },
+    {
+      "id": "l4",
+      "number": 4,
+      "type": "completion",
+      "prompt": "For a workplace club, the speaker suggests sending an ______ to coworkers. ONE WORD.",
+      "answers": [
+        "email"
+      ],
+      "maxWords": 1,
+      "explanation": "An email to coworkers is the stated workplace recruitment method.",
+      "evidence": "sending an email around to coworkers",
+      "category": "completion"
+    },
+    {
+      "id": "l5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "Which two qualities should a meeting location have?",
+      "options": [
+        "It should be easy to reach and safe.",
+        "It should be remote and quiet.",
+        "It should be owned by a teacher and free."
+      ],
+      "answers": [
+        "It should be easy to reach and safe."
+      ],
+      "explanation": "Accessibility and safety are both explicit selection criteria.",
+      "evidence": "a central location that is easy to get to",
+      "category": "detail"
+    },
+    {
+      "id": "l6",
+      "number": 6,
+      "type": "tfng",
+      "prompt": "The programme says every English club must charge a membership fee.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Fees are presented as a topic for members to decide, not a requirement.",
+      "evidence": "whether or not there will be membership fees",
+      "category": "tfng"
+    },
+    {
+      "id": "l7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "What should members discuss at the first meeting?",
+      "options": [
+        "Meeting frequency, location, fees and leadership",
+        "Only grammar topics for the next year",
+        "The final examination results"
+      ],
+      "answers": [
+        "Meeting frequency, location, fees and leadership"
+      ],
+      "explanation": "The first meeting is recommended for decisions about club logistics.",
+      "evidence": "how often and where the club will meet, whether or not there will be membership fees, and how the club leadership will work",
+      "category": "detail"
+    },
+    {
+      "id": "l8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "When may one leader be enough for a club?",
+      "options": [
+        "When it is small or informal",
+        "Only when the club meets online",
+        "When no members are students"
+      ],
+      "answers": [
+        "When it is small or informal"
+      ],
+      "explanation": "The speaker explicitly links a single leader with small or informal clubs.",
+      "evidence": "If your club is small enough, or more informal, sometimes all you need is one person",
+      "category": "detail"
+    },
+    {
+      "id": "l9",
+      "number": 9,
+      "type": "completion",
+      "prompt": "For a large club, leadership by several people helps divide the ______. ONE WORD.",
+      "answers": [
+        "work"
+      ],
+      "maxWords": 1,
+      "explanation": "Shared leadership distributes the work required to run the club.",
+      "evidence": "It divides the amount of work it takes to run a club among several people",
+      "category": "completion"
+    },
+    {
+      "id": "l10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "Why should club leaders give tasks to many members?",
+      "options": [
+        "It can strengthen commitment and motivation.",
+        "It guarantees lower membership fees.",
+        "It removes the need for meetings."
+      ],
+      "answers": [
+        "It can strengthen commitment and motivation."
+      ],
+      "explanation": "The programme says participation makes members feel important and more likely to stay committed.",
+      "evidence": "They are more likely to remain committed to the club",
+      "category": "inference"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "reading-2",
+  "title": "When a beaver changes a stream",
+  "text": "A. A beaver dam may look like a simple barrier made of branches and mud. In fact, it changes a stream and the land beside it. Beavers are often called ecosystem engineers because their building work creates conditions used by other species. The animal does not set out to design a nature reserve. It builds a safer place for its family, and the ecological changes follow from that practical need.\n\nB. A dam slows flowing water and can form a pond. Deeper water makes it harder for a predator to reach a beaver's home. That home is a lodge, a separate structure with an underwater entrance. The animals do not live inside the dam itself. Sticks, stones and mud can be part of both structures, which may explain the common confusion. A pond can also keep an entrance under water when the surface freezes in winter.\n\nC. Slow water changes more than the location of a lodge. It can spread into nearby ground and create wetland habitat. Aquatic plants may grow in the expanded water, and fish, birds and other animals can use the new space. The amount and kind of habitat depend on local conditions. A newly flooded area can help some species while displacing plants that had adapted to drier ground. Calling beavers useful does not mean every change is harmless.\n\nD. Water held behind a dam may also change how a stream behaves over time. It can slow erosion and retain sediment. In some places it raises the level of nearby groundwater or slows its decline during dry months. These effects vary with the landscape and the condition of the dam. A stream that has been heavily altered by people will not be restored by a single structure without considering the wider system.\n\nE. Beavers have equipment suited to this work. Their strong front teeth keep growing and are worn down as they chew. They can cut branches for building and feed on softer parts of trees and other plants. Webbed hind feet help them swim. A broad tail helps with balance and can strike the water to warn the family of danger. Each feature supports survival, but the dam is the result of repeated behaviour rather than one remarkable movement.\n\nF. People sometimes welcome a beaver pond and sometimes worry about water rising near a road or building. Park managers may monitor a site and use devices that let water pass while maintaining much of the wetland. That response recognises both ecological value and practical limits. The lesson of a beaver landscape is not that streams should be left entirely untouched. It is that a small animal can alter water, vegetation and human decisions across a much larger area.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.nps.gov/kaww/learn/nature/beavers.htm",
+    "attribution": "Original project passage informed by U.S. National Park Service beaver ecology pages. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "Why are beavers described as ecosystem engineers?",
+      "answers": [
+        "Their structures create habitat for other species"
+      ],
+      "explanation": "Paragraph A explains the label.",
+      "evidence": "their building work creates conditions used by other species",
+      "category": "detail",
+      "options": [
+        "Their structures create habitat for other species",
+        "They build roads for humans",
+        "They measure river depth"
+      ]
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "What does a dam do to flowing water?",
+      "answers": [
+        "It slows it"
+      ],
+      "explanation": "Paragraph B names the immediate effect.",
+      "evidence": "A dam slows flowing water",
+      "category": "detail",
+      "options": [
+        "It slows it",
+        "It heats it instantly",
+        "It removes all sediment"
+      ]
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "Where does a beaver family live?",
+      "answers": [
+        "In a lodge"
+      ],
+      "explanation": "Paragraph B distinguishes a lodge from a dam.",
+      "evidence": "That home is a lodge",
+      "category": "detail",
+      "options": [
+        "In a lodge",
+        "Inside the dam wall",
+        "In a tree canopy"
+      ]
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "The entrance to a lodge is under water.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "Paragraph B locates the entrance.",
+      "evidence": "an underwater entrance",
+      "category": "tfng",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "completion",
+      "prompt": "A beaver pond can create ______ habitat nearby. ONE WORD.",
+      "answers": [
+        "wetland"
+      ],
+      "explanation": "Paragraph C names the habitat.",
+      "evidence": "create wetland habitat",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "Every plant benefits when a beaver floods dry land.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph C describes a possible cost.",
+      "evidence": "displacing plants that had adapted to drier ground",
+      "category": "tfng",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "What can be retained by slower water?",
+      "answers": [
+        "Sediment"
+      ],
+      "explanation": "Paragraph D identifies the material.",
+      "evidence": "retain sediment",
+      "category": "detail",
+      "options": [
+        "Sediment",
+        "Sunlight",
+        "Wind"
+      ]
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "What happens to the beaver's front teeth throughout life?",
+      "answers": [
+        "They keep growing"
+      ],
+      "explanation": "Paragraph E describes this adaptation.",
+      "evidence": "Their strong front teeth keep growing",
+      "category": "detail",
+      "options": [
+        "They keep growing",
+        "They disappear in winter",
+        "They change colour each day"
+      ]
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "What signal can a beaver make with its tail?",
+      "answers": [
+        "A warning of danger"
+      ],
+      "explanation": "Paragraph E explains the tail slap.",
+      "evidence": "strike the water to warn the family of danger",
+      "category": "detail",
+      "options": [
+        "A warning of danger",
+        "A request for sunlight",
+        "A signal to fish"
+      ]
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "Why might managers install a device at a beaver pond?",
+      "answers": [
+        "To manage water levels while retaining wetland"
+      ],
+      "explanation": "Paragraph F describes a compromise.",
+      "evidence": "let water pass while maintaining much of the wetland",
+      "category": "inference",
+      "options": [
+        "To manage water levels while retaining wetland",
+        "To remove all aquatic plants",
+        "To make the pond freeze sooner"
+      ]
+    }
+  ]
+}

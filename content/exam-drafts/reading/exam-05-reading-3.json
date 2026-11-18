@@ -1,0 +1,178 @@
+{
+  "id": "reading-3",
+  "title": "When a fault finally slips",
+  "text": "A. Earth is not a single unbroken shell. Large pieces of its outer layer move slowly relative to one another. Where their edges meet, rough surfaces can catch. The motion does not stop everywhere, so strain builds while part of a fault remains locked. An earthquake occurs when the stored force overcomes friction and the fault slips. The event may feel sudden to people, even though the process of loading the fault took much longer.\n\nB. The energy released at the fault travels outward as seismic waves. They move through rock and cause ground shaking when they reach the surface. A seismograph records the motion, leaving a trace called a seismogram. Different kinds of waves arrive at different times. That timing is useful because it lets scientists estimate how far a station is from the event, rather than merely saying that shaking happened.\n\nC. A single station can show that an earthquake occurred and give information about its distance. To find a location, scientists compare records from several stations. Each adds a constraint, and their combined observations narrow the possible origin. The estimate may be revised as more signals arrive. That revision is part of measurement, not proof that the earlier record was invented.\n\nD. Earthquakes are common near plate boundaries, where many faults lie, but faults also exist elsewhere. A map of past earthquakes can reveal patterns, yet it cannot tell residents the exact day a particular fault will slip next. Some faults creep steadily, while others remain locked for a long time. Recent movement does not guarantee that all stress has disappeared. Risk planning must account for uncertainty as well as known geology.\n\nE. People sometimes confuse earthquake detection with earthquake prediction. Instruments detect an event after rupture begins. A warning system can use rapidly arriving signals to alert places that stronger shaking has not yet reached. That possible lead time depends on distance and communication speed. It does not mean the system knew the earthquake's date in advance, and a person near the source may have little time to act.\n\nF. Understanding the chain from plate movement to stored strain, slip and waves helps explain both the power and limits of monitoring. Scientists can describe mechanisms, locate events and estimate hazards. Communities can use that knowledge to strengthen buildings and practise responses. The aim is not to claim perfect foresight, but to reduce harm while recognising that the next rupture remains uncertain.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+    "attribution": "Original project passage informed by the U.S. Geological Survey's earthquake science guide. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "What can keep moving plate edges temporarily stuck?",
+      "options": [
+        "Friction between rough surfaces",
+        "A lack of gravity",
+        "The temperature of a seismograph"
+      ],
+      "answers": [
+        "Friction between rough surfaces"
+      ],
+      "explanation": "Paragraph A identifies the resisting force.",
+      "evidence": "stored force overcomes friction",
+      "category": "detail"
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "tfng",
+      "prompt": "The loading of a fault always takes only a few seconds.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage contrasts gradual loading with sudden rupture.",
+      "evidence": "process of loading the fault took much longer",
+      "category": "tfng"
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "completion",
+      "prompt": "Energy released at a fault travels as seismic ______. ONE WORD.",
+      "answers": [
+        "waves"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph B names the travelling energy.",
+      "evidence": "as seismic waves",
+      "category": "completion"
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "What is a seismogram?",
+      "options": [
+        "A recorded trace of motion",
+        "A map of future earthquakes",
+        "A kind of tectonic plate"
+      ],
+      "answers": [
+        "A recorded trace of motion"
+      ],
+      "explanation": "The passage defines the trace.",
+      "evidence": "leaving a trace called a seismogram",
+      "category": "detail"
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "How does wave arrival timing help scientists?",
+      "options": [
+        "It helps estimate distance to the event",
+        "It proves the next earthquake's date",
+        "It measures building height"
+      ],
+      "answers": [
+        "It helps estimate distance to the event"
+      ],
+      "explanation": "Arrival differences give a distance estimate.",
+      "evidence": "estimate how far a station is from the event",
+      "category": "detail"
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "Why compare several seismograph stations?",
+      "options": [
+        "To narrow down the event's location",
+        "To make all readings identical",
+        "To stop seismic waves"
+      ],
+      "answers": [
+        "To narrow down the event's location"
+      ],
+      "explanation": "Multiple constraints improve location.",
+      "evidence": "combined observations narrow the possible origin",
+      "category": "detail"
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "tfng",
+      "prompt": "A fault that moved recently is guaranteed to have released all its stress.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage explicitly rejects the guarantee.",
+      "evidence": "Recent movement does not guarantee that all stress has disappeared",
+      "category": "tfng"
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "What does an earthquake warning system detect first?",
+      "options": [
+        "A rupture that has already begun",
+        "The exact date years in advance",
+        "Only damage after repairs"
+      ],
+      "answers": [
+        "A rupture that has already begun"
+      ],
+      "explanation": "Detection follows the start of rupture.",
+      "evidence": "detect an event after rupture begins",
+      "category": "detail"
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "Why may someone near the source receive little warning?",
+      "options": [
+        "Strong shaking can arrive quickly",
+        "The station cannot measure waves",
+        "Their building is always safe"
+      ],
+      "answers": [
+        "Strong shaking can arrive quickly"
+      ],
+      "explanation": "Lead time depends on proximity.",
+      "evidence": "a person near the source may have little time to act",
+      "category": "detail"
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What practical use does the conclusion recommend?",
+      "options": [
+        "Strengthening buildings and practising responses",
+        "Ignoring uncertain hazards",
+        "Waiting for a precise prediction"
+      ],
+      "answers": [
+        "Strengthening buildings and practising responses"
+      ],
+      "explanation": "The passage links science to preparation.",
+      "evidence": "strengthen buildings and practise responses",
+      "category": "detail"
+    }
+  ]
+}

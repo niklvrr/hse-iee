@@ -1,5 +1,6 @@
 [
   {"id":"original-2026","title":"Original HSE English Prep skills exercises","sourceUrl":null,"author":"Generated for this project with an AI assistant","license":"Original project content; no third-party text intentionally reproduced; legal exclusivity not asserted","attributionRequired":false,"localDistributionAllowed":true,"lastVerifiedAt":"2026-10-28"},
+  {"id":"voa-learning-english","title":"VOA Learning English original lessons and audio","sourceUrl":"https://learningenglish.voanews.com/p/6861.html","author":"Voice of America Learning English","license":"VOA Learning English says its own texts and MP3s are public domain and may be reused with credit. Third-party agency material is excluded; verify each item.","attributionRequired":true,"localDistributionAllowed":true,"lastVerifiedAt":"2026-11-17"},
   {"id":"hse-exam","title":"Официальная информация НЭ ВШЭ","sourceUrl":"https://lang.hse.ru/ciele/exam","author":"НИУ ВШЭ","license":"Not verified — link only","attributionRequired":true,"localDistributionAllowed":false,"lastVerifiedAt":"2026-10-28"},
   {"id":"hse-demo","title":"Официальная демоверсия Smart LMS","sourceUrl":"https://lang.hse.ru/ciele/demo","author":"НИУ ВШЭ","license":"Not verified — link only","attributionRequired":true,"localDistributionAllowed":false,"lastVerifiedAt":"2026-10-28"}
 ]

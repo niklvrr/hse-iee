@@ -50,13 +50,102 @@ test('microphone records real browser container using fake test device',async({p
   await page.getByLabel('Транскрипт',{exact:true}).fill('Remote graduates need mentoring and clear working hours.');
   await page.getByRole('button',{name:'Завершить попытку'}).click();await expect(page.getByRole('heading',{name:'Ожидает проверки',exact:true})).toBeVisible();
 });
-test('listening offers audio practice while full simulation reports content blocker',async({page})=>{
+test('eleven full practice exams and reusable Listening are available',async({page})=>{
   await page.goto('/skills/listening');
-  await expect(page.getByRole('heading',{name:'Как тренироваться'})).toBeVisible();
-  await expect(page.getByRole('link',{name:'Слушать и выполнить задания'})).toHaveCount(5);
+  await expect(page.getByRole('link',{name:'Слушать на сайте'})).toHaveCount(11);
+  await expect(page.getByRole('link',{name:'Слушать у источника'})).toHaveCount(5);
   await expect(page.getByRole('link',{name:/Официальная демоверсия ВШЭ/})).toHaveAttribute('href','https://lang.hse.ru/ciele/demo');
-  await expect(page.getByText('Результаты не сохраняются в истории приложения',{exact:false})).toBeVisible();
-  await page.goto('/exams');await expect(page.getByRole('heading',{name:'0 из 30 полных вариантов готовы'})).toBeVisible();await expect(page.getByRole('button',{name:/Начать экзамен/})).toHaveCount(0);
+  await page.goto('/exams');await expect(page.getByRole('heading',{name:'11 из 30 учебных полных вариантов готовы'})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 01/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 02/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 03/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 04/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 05/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 06/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 07/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 08/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 09/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 10/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 11/})).toBeVisible();
+  await page.goto('/exams/exam-02');await expect(page.getByText('Counting success on a restored reef')).toBeVisible();await expect(page.locator('fieldset')).toHaveCount(30);
+  await page.goto('/exams/exam-05');await expect(page.getByText('The planet hidden in a dip of light')).toBeVisible();await expect(page.locator('fieldset')).toHaveCount(30);
+  await page.goto('/exams/exam-06');await expect(page.getByText('A helicopter learns to fly on Mars')).toBeVisible();await expect(page.locator('fieldset')).toHaveCount(30);
+  await page.goto('/exams/exam-07');await expect(page.getByText('Bringing a small piece of an asteroid home')).toBeVisible();await expect(page.locator('fieldset')).toHaveCount(30);
+  await page.goto('/exams/exam-08');await expect(page.getByText('When the sea rises with a storm')).toBeVisible();await expect(page.locator('fieldset')).toHaveCount(30);
+  await page.goto('/exams/exam-09');await expect(page.getByText('Why the night sky sometimes glows')).toBeVisible();await expect(page.locator('fieldset')).toHaveCount(30);
+  await page.goto('/exams/exam-10');await expect(page.getByText('Reading the colour of the sea')).toBeVisible();await expect(page.locator('fieldset')).toHaveCount(30);
+  await page.goto('/exams/exam-11');await expect(page.getByText('Why a city stays warm after sunset')).toBeVisible();await expect(page.locator('fieldset')).toHaveCount(30);
+  await page.goto('/sections/reading/exam-08');await expect(page.getByText('When the sea rises with a storm')).toBeVisible();await expect(page.locator('fieldset')).toHaveCount(30);
+  await page.goto('/sections/listening/exam-16');await expect(page.getByText('Images can help you retain vocabulary')).toBeVisible();await expect(page.locator('fieldset')).toHaveCount(30);
+});
+test('Listening plays three recordings on site in sequence and reveals transcript after submission',async({page})=>{
+  const samples=8000,pcm=Buffer.alloc(44+samples*2);pcm.write('RIFF',0);pcm.writeUInt32LE(pcm.length-8,4);pcm.write('WAVE',8);pcm.write('fmt ',12);pcm.writeUInt32LE(16,16);pcm.writeUInt16LE(1,20);pcm.writeUInt16LE(1,22);pcm.writeUInt32LE(8000,24);pcm.writeUInt32LE(16000,28);pcm.writeUInt16LE(2,32);pcm.writeUInt16LE(16,34);pcm.write('data',36);pcm.writeUInt32LE(samples*2,40);
+  await page.route('https://voa-audio.voanews.eu/**',route=>route.fulfill({status:200,contentType:'audio/wav',body:pcm}));
+  await page.goto('/sections/listening/exam-01');
+  await expect(page.locator('fieldset')).toHaveCount(30);
+  await expect(page.locator('audio')).toHaveCount(3);
+  await expect(page.getByText('The problem is that translating a word',{exact:false})).toHaveCount(0);
+  await page.getByRole('button',{name:'Начать таймер на 25 минут'}).click();
+  for(let index=0;index<3;index++){
+    await page.locator('.section-practice > section.panel').nth(index).getByRole('button',{name:'Слушать запись один раз'}).click();
+    await expect(page.getByRole('button',{name:'Прослушано'})).toHaveCount(index+1,{timeout:10000});
+  }
+  await page.getByRole('button',{name:'Завершить и проверить ответы'}).click();
+  await expect(page.getByRole('heading',{name:'Результат: 0 / 30'})).toBeVisible();
+  await page.getByText('Транскрипт записи · VOA Learning English').first().click();
+  await expect(page.getByText('The problem is that translating a word',{exact:false})).toBeVisible();
+});
+test('the first full exam advances through all four sections',async({page})=>{
+  const samples=4000,pcm=Buffer.alloc(44+samples*2);pcm.write('RIFF',0);pcm.writeUInt32LE(pcm.length-8,4);pcm.write('WAVE',8);pcm.write('fmt ',12);pcm.writeUInt32LE(16,16);pcm.writeUInt16LE(1,20);pcm.writeUInt16LE(1,22);pcm.writeUInt32LE(8000,24);pcm.writeUInt32LE(16000,28);pcm.writeUInt16LE(2,32);pcm.writeUInt16LE(16,34);pcm.write('data',36);pcm.writeUInt32LE(samples*2,40);
+  await page.route('https://voa-audio.voanews.eu/**',route=>route.fulfill({status:200,contentType:'audio/wav',body:pcm}));
+  await page.goto('/exams/exam-01');
+  await expect(page.getByRole('heading',{name:'Reading',exact:true})).toBeVisible();
+  await page.locator('fieldset').first().getByRole('radio',{name:'FALSE'}).check();
+  await page.getByRole('button',{name:'Завершить Reading и продолжить'}).click();
+  await expect(page.getByRole('heading',{name:'Listening',exact:true})).toBeVisible();
+  await page.getByRole('button',{name:'Начать таймер на 25 минут'}).click();
+  for(let index=0;index<3;index++){
+    await page.locator('.section-practice > section.panel').nth(index).getByRole('button',{name:'Слушать запись один раз'}).click();
+    await expect(page.getByRole('button',{name:'Прослушано'})).toHaveCount(index+1);
+  }
+  await page.getByRole('button',{name:'Завершить Listening и продолжить'}).click();
+  await expect(page.getByRole('heading',{name:'Writing',exact:true})).toBeVisible();
+  await page.getByLabel('Ваш ответ на Task 1').fill('The share of public transport increased after 2020.');
+  await page.getByLabel('Ваш ответ на Task 2').fill('A city should consider both public transport and cycle lanes.');
+  await page.getByRole('button',{name:'Завершить Writing и продолжить'}).click();
+  await expect(page.getByRole('heading',{name:'Speaking',exact:true})).toBeVisible();
+  for(let index=0;index<8;index++){
+    await page.getByRole('button',{name:'Записать ответ',exact:true}).first().click();
+    await page.waitForTimeout(150);
+    await page.getByRole('button',{name:/Остановить/}).click();
+    await expect(page.getByLabel('Прослушать ответ '+(index+1))).toBeVisible();
+  }
+  await page.getByRole('button',{name:'Завершить Speaking и экзамен'}).click();
+  await expect(page.getByRole('heading',{name:'Все четыре секции пройдены'})).toBeVisible();
+  await expect(page.getByText('Reading: 1 / 30 · Listening: 0 / 30')).toBeVisible();
+  await page.reload();await expect(page.getByRole('heading',{name:'Все четыре секции пройдены'})).toBeVisible();
+});
+test('full Writing and Speaking sections work inside the platform',async({page})=>{
+  await page.goto('/skills/writing');
+  await expect(page.getByRole('link',{name:/Открыть секцию/})).toHaveCount(30);
+  await page.getByRole('link',{name:/Открыть секцию/}).first().click();
+  await expect(page.getByRole('heading',{name:'Urban mobility'})).toBeVisible();
+  await expect(page.locator('.recharts-line')).toHaveCount(2);
+  await page.getByLabel('Ваш ответ на Task 1').fill('Public transport increased after 2020, while car use fell.');
+  await page.getByLabel('Ваш ответ на Task 2').fill('Cities should compare the costs and benefits of several transport policies.');
+  await expect(page.getByText('Ответы сохраняются автоматически',{exact:false})).toBeVisible();
+  await page.waitForTimeout(500);await page.reload();
+  await expect(page.getByLabel('Ваш ответ на Task 1')).toHaveValue(/Public transport increased/);
+  await expect(page.getByLabel('Ваш ответ на Task 2')).toHaveValue(/Cities should compare/);
+  await page.goto('/skills/speaking');
+  await expect(page.getByRole('link',{name:/Открыть секцию/})).toHaveCount(30);
+  await page.getByRole('link',{name:/Открыть секцию/}).first().click();
+  await expect(page.locator('main .section-practice .panel').filter({has:page.getByText('SPEAKING · 1 / 8')})).toBeVisible();
+  await page.getByRole('button',{name:'Записать ответ'}).first().click();
+  await page.getByRole('button',{name:/Остановить/}).click();
+  await expect(page.getByLabel('Прослушать ответ 1')).toBeVisible();
+  await page.reload();await expect(page.getByLabel('Прослушать ответ 1')).toBeVisible();
+});
+test('a complete Reading section saves answers and reveals evidence after submission',async({page})=>{
+  await page.goto('/skills/reading');
+  await page.getByRole('link',{name:'Открыть Reading'}).first().click();
+  await expect(page.getByText('PASSAGE 3')).toBeVisible();
+  await expect(page.locator('fieldset')).toHaveCount(30);
+  await page.locator('fieldset').first().getByRole('radio',{name:'FALSE'}).check();
+  await page.waitForTimeout(350);await page.reload();
+  await expect(page.locator('fieldset').first().getByRole('radio',{name:'FALSE'})).toBeChecked();
+  await page.getByRole('button',{name:'Завершить и проверить ответы'}).click();
+  await expect(page.getByRole('heading',{name:'Результат: 1 / 30'})).toBeVisible();
+  await expect(page.locator('fieldset').first().locator('blockquote')).toHaveText('Infiltrated water does not necessarily arrive at a deep groundwater store immediately.');
 });
 test('backup download, verification and restore with confirmation',async({page})=>{
   await page.goto('/settings');const event=page.waitForEvent('download');await page.getByRole('link',{name:'Весь прогресс с аудио'}).click();const backup=await event;const file=await backup.path();

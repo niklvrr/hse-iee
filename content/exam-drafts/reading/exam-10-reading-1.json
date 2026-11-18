@@ -1,0 +1,178 @@
+{
+  "id": "reading-1",
+  "title": "Reading the colour of the sea",
+  "text": "A. The colour of the sea can tell a story about life too small to see from a ship's deck. Phytoplankton are microscopic organisms that drift in sunlit water. Many use light to make food, much as plants on land do. A satellite does not photograph each organism. Instead, it measures light reflected from the water's surface. When vast numbers of cells gather, their pigments can change that reflected light enough to be measured from orbit.\n\nB. A population may grow rapidly when light and nutrients are available together. Such an increase is called a bloom. The nutrients include substances such as nitrate and phosphate; some species also need small amounts of iron. A bloom can cover a broad area even though an individual cell may live for only a few days. The most colourful image is therefore a snapshot of a moving biological process, not a permanent feature of the sea.\n\nC. Phytoplankton support an aquatic food web. Tiny animals eat them, small fish feed on those animals, and larger creatures depend on the chain. Their role does not end with food. As they grow, phytoplankton take in carbon dioxide. Some carbon eventually sinks toward deep water when organisms die or are eaten. This movement is often described as part of a biological carbon pump. It is important to distinguish this pathway from a claim that every atom of absorbed carbon stays in the deep ocean.\n\nD. More growth is not always better. Certain species can release harmful substances, and a dense bloom can affect people and marine animals. When large quantities of dead cells decompose, bacteria use oxygen in the water. If oxygen becomes too scarce, other animals may struggle to survive. The same broad category of organisms can therefore support fisheries in one setting and contribute to a serious water-quality problem in another.\n\nE. Researchers sample water directly from ships and fixed stations to identify organisms and measure conditions. Satellites add a much wider view by detecting changes in ocean colour, especially those related to chlorophyll and other pigments. Neither method tells the whole story alone. A satellite signal may suggest a bloom, while a sample helps identify which organisms were present. Combining the two improves an interpretation of what a patch of unusual colour means.\n\nF. The supply of nutrients changes across the ocean. Winds and currents can lift deeper, nutrient-rich water toward the surface, a process called upwelling. Productive zones often occur near coasts and along parts of the equator. Far from land, some ocean regions have few nutrients and much less phytoplankton. Seasonal changes in sunlight and mixing also matter. To understand a changing map of ocean colour, scientists must consider water movement as well as the organisms themselves.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/what-are-phytoplankton/",
+    "attribution": "Original project passage informed by NASA Earth Observatory. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "What can a satellite measure in order to study phytoplankton?",
+      "answers": [
+        "Light reflected from the sea"
+      ],
+      "explanation": "Paragraph A describes the indirect satellite measurement.",
+      "evidence": "light reflected from the water's surface",
+      "category": "detail",
+      "options": [
+        "Light reflected from the sea",
+        "The age of every cell",
+        "The depth of every fish"
+      ]
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "completion",
+      "prompt": "Phytoplankton are too ______ to be seen individually from a ship deck. ONE WORD.",
+      "answers": [
+        "small"
+      ],
+      "explanation": "Paragraph A describes their tiny size.",
+      "evidence": "life too small to see",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "What is a rapid increase in a phytoplankton population called?",
+      "answers": [
+        "A bloom"
+      ],
+      "explanation": "Paragraph B gives the term.",
+      "evidence": "Such an increase is called a bloom",
+      "category": "detail",
+      "options": [
+        "A bloom",
+        "A tide table",
+        "A sediment layer"
+      ]
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "Which element is needed in small quantities by some species?",
+      "answers": [
+        "Iron"
+      ],
+      "explanation": "Paragraph B names this micronutrient.",
+      "evidence": "small amounts of iron",
+      "category": "detail",
+      "options": [
+        "Iron",
+        "Gold",
+        "Helium"
+      ]
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "A bloom is always a permanent feature of the sea.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph B calls it a temporary process.",
+      "evidence": "not a permanent feature of the sea",
+      "category": "tfng",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "What does phytoplankton take in as it grows?",
+      "answers": [
+        "Carbon dioxide"
+      ],
+      "explanation": "Paragraph C describes carbon uptake.",
+      "evidence": "take in carbon dioxide",
+      "category": "detail",
+      "options": [
+        "Carbon dioxide",
+        "Plastic fibres",
+        "Sea salt only"
+      ]
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "Every atom of carbon absorbed by phytoplankton remains in deep water.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "Paragraph C explicitly limits this claim.",
+      "evidence": "distinguish this pathway from a claim that every atom of absorbed carbon stays in the deep ocean",
+      "category": "tfng",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "What can use oxygen when dead cells decompose?",
+      "answers": [
+        "Bacteria"
+      ],
+      "explanation": "Paragraph D explains the oxygen loss.",
+      "evidence": "bacteria use oxygen in the water",
+      "category": "detail",
+      "options": [
+        "Bacteria",
+        "Satellites",
+        "Ocean currents"
+      ]
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "Why do scientists combine satellite data with water samples?",
+      "answers": [
+        "To help identify organisms behind a colour signal"
+      ],
+      "explanation": "Paragraph E gives the complementary role of sampling.",
+      "evidence": "a sample helps identify which organisms were present",
+      "category": "inference",
+      "options": [
+        "To help identify organisms behind a colour signal",
+        "To replace all ship measurements",
+        "To make blooms permanent"
+      ]
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What is the process that raises deeper nutrient-rich water called?",
+      "answers": [
+        "Upwelling"
+      ],
+      "explanation": "Paragraph F defines the process.",
+      "evidence": "a process called upwelling",
+      "category": "detail",
+      "options": [
+        "Upwelling",
+        "Evaporation",
+        "Freezing"
+      ]
+    }
+  ]
+}
