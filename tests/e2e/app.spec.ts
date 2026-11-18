@@ -50,16 +50,17 @@ test('microphone records real browser container using fake test device',async({p
   await page.getByLabel('Транскрипт',{exact:true}).fill('Remote graduates need mentoring and clear working hours.');
   await page.getByRole('button',{name:'Завершить попытку'}).click();await expect(page.getByRole('heading',{name:'Ожидает проверки',exact:true})).toBeVisible();
 });
-test('seven full practice exams and external references are available',async({page})=>{
+test('eight full practice exams and external references are available',async({page})=>{
   await page.goto('/skills/listening');
-  await expect(page.getByRole('link',{name:'Слушать на сайте'})).toHaveCount(7);
+  await expect(page.getByRole('link',{name:'Слушать на сайте'})).toHaveCount(8);
   await expect(page.getByRole('link',{name:'Слушать у источника'})).toHaveCount(5);
   await expect(page.getByRole('link',{name:/Официальная демоверсия ВШЭ/})).toHaveAttribute('href','https://lang.hse.ru/ciele/demo');
-  await page.goto('/exams');await expect(page.getByRole('heading',{name:'7 из 30 учебных полных вариантов готовы'})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 01/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 02/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 03/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 04/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 05/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 06/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 07/})).toBeVisible();
+  await page.goto('/exams');await expect(page.getByRole('heading',{name:'8 из 30 учебных полных вариантов готовы'})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 01/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 02/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 03/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 04/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 05/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 06/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 07/})).toBeVisible();await expect(page.getByRole('link',{name:/Начать вариант 08/})).toBeVisible();
   await page.goto('/exams/exam-02');await expect(page.getByText('Counting success on a restored reef')).toBeVisible();await expect(page.locator('fieldset')).toHaveCount(30);
   await page.goto('/exams/exam-05');await expect(page.getByText('The planet hidden in a dip of light')).toBeVisible();await expect(page.locator('fieldset')).toHaveCount(30);
   await page.goto('/exams/exam-06');await expect(page.getByText('A helicopter learns to fly on Mars')).toBeVisible();await expect(page.locator('fieldset')).toHaveCount(30);
   await page.goto('/exams/exam-07');await expect(page.getByText('Bringing a small piece of an asteroid home')).toBeVisible();await expect(page.locator('fieldset')).toHaveCount(30);
+  await page.goto('/exams/exam-08');await expect(page.getByText('When the sea rises with a storm')).toBeVisible();await expect(page.locator('fieldset')).toHaveCount(30);
   await page.goto('/sections/reading/exam-08');await expect(page.getByText('When the sea rises with a storm')).toBeVisible();await expect(page.locator('fieldset')).toHaveCount(30);
 });
 test('Listening plays three recordings on site in sequence and reveals transcript after submission',async({page})=>{

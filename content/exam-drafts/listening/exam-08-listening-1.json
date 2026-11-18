@@ -1,0 +1,173 @@
+{
+  "id": "listening-1",
+  "title": "Practice Your Listening",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2024/11/04/beb84ebc-7030-461e-ac0c-a554ca633b07_hq.mp3?download=1",
+  "audioSha256": "4b70c554d712b23fcabc5151869735a6aec5ea8e158bcdd4dcebb32c129beb87",
+  "durationSeconds": 298.188,
+  "transcriptFile": "exam-08-listening-1.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/practice-your-listening/7847923.html",
+    "attribution": "Andrew Smith, VOA Learning English. Audio and transcript: VOA Learning English; reused with credit under VOA's public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "Where is the learner who asks the opening question from?",
+      "options": [
+        "Turkiye",
+        "Brazil",
+        "Australia"
+      ],
+      "answers": [
+        "Turkiye"
+      ],
+      "explanation": "The introduction names his country.",
+      "evidence": "Zekeriya in Turkiye",
+      "category": "detail"
+    },
+    {
+      "id": "l2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "What problem does the learner notice after many repetitions?",
+      "options": [
+        "He starts memorizing the recording",
+        "He loses all written notes",
+        "He cannot find any recordings"
+      ],
+      "answers": [
+        "He starts memorizing the recording"
+      ],
+      "explanation": "The question describes memorization.",
+      "evidence": "memorizing the audio recording instead of practicing listening",
+      "category": "detail"
+    },
+    {
+      "id": "l3",
+      "number": 3,
+      "type": "tfng",
+      "prompt": "The teacher recommends one ideal exercise for everyone.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The answer explicitly rejects one universal method.",
+      "evidence": "There is not one ideal listening exercise",
+      "category": "tfng"
+    },
+    {
+      "id": "l4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "What level of listening material should a learner initially choose?",
+      "options": [
+        "Just above their ability",
+        "Far below their ability",
+        "Only material they already know by heart"
+      ],
+      "answers": [
+        "Just above their ability"
+      ],
+      "explanation": "The teacher advises a manageable challenge.",
+      "evidence": "just a bit above your ability",
+      "category": "detail"
+    },
+    {
+      "id": "l5",
+      "number": 5,
+      "type": "completion",
+      "prompt": "Written words in videos may appear as ______. ONE WORD.",
+      "answers": [
+        "captions"
+      ],
+      "maxWords": 1,
+      "explanation": "The text names one way to check listening.",
+      "evidence": "words written either in captions",
+      "category": "completion"
+    },
+    {
+      "id": "l6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "What should learners do on a first listening pass?",
+      "options": [
+        "Listen without reading the words",
+        "Read the whole transcript first",
+        "Skip the audio entirely"
+      ],
+      "answers": [
+        "Listen without reading the words"
+      ],
+      "explanation": "The first step separates listening from reading.",
+      "evidence": "first listening to parts of the audio without reading the words",
+      "category": "detail"
+    },
+    {
+      "id": "l7",
+      "number": 7,
+      "type": "completion",
+      "prompt": "Writing every word heard is called ______. ONE WORD.",
+      "answers": [
+        "transcribing"
+      ],
+      "maxWords": 1,
+      "explanation": "The report defines the method.",
+      "evidence": "This is called transcribing",
+      "category": "completion"
+    },
+    {
+      "id": "l8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "What can a transcribed interview reveal?",
+      "options": [
+        "Differences between spoken and written English",
+        "The exact age of every speaker",
+        "The future of a language"
+      ],
+      "answers": [
+        "Differences between spoken and written English"
+      ],
+      "explanation": "The interview example gives this benefit.",
+      "evidence": "differences between spoken English and written English",
+      "category": "detail"
+    },
+    {
+      "id": "l9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "Why practise with different foreign accents?",
+      "options": [
+        "English is spoken in many places",
+        "All speakers use the same accent",
+        "Only one accent matters"
+      ],
+      "answers": [
+        "English is spoken in many places"
+      ],
+      "explanation": "The explanation follows the tip.",
+      "evidence": "English is spoken in so many places around the world",
+      "category": "inference"
+    },
+    {
+      "id": "l10",
+      "number": 10,
+      "type": "completion",
+      "prompt": "The teacher suggests listening for ______ and the words they connect with. ONE WORD.",
+      "answers": [
+        "prepositions"
+      ],
+      "maxWords": 1,
+      "explanation": "The final example names this grammar feature.",
+      "evidence": "listening for prepositions and the words they connect with",
+      "category": "completion"
+    }
+  ]
+}

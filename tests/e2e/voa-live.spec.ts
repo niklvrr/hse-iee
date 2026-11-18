@@ -2,7 +2,7 @@ import {test,expect} from '@playwright/test';
 
 test.skip(!process.env.RUN_LIVE_AUDIO,'Requires access to the VOA audio CDN');
 
-for(const id of ['exam-01','exam-02','exam-03','exam-04','exam-05','exam-06','exam-07']){
+for(const id of ['exam-01','exam-02','exam-03','exam-04','exam-05','exam-06','exam-07','exam-08']){
   test(`live VOA audio advances inside Listening ${id}`,async({page})=>{
     await page.goto(`/sections/listening/${id}`);
     await page.getByRole('button',{name:'Начать таймер на 25 минут'}).click();
