@@ -1,0 +1,185 @@
+{
+  "id": "listening-2",
+  "title": "After-School Program Teaches Teens How to Fix, ‘Earn a Bike’",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2022/05/26/3a82f751-e411-4758-9114-517d67356377.mp3?download=1",
+  "audioSha256": "5660dfa3322e2c30613b17883c68f5afc2540486b329a877f4a6c57e5c88b4a6",
+  "durationSeconds": 293.433469,
+  "transcriptFile": "exam-15-listening-2.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/after-school-program-teaches-teens-how-to-fix-earn-a-bike-/6587004.html",
+    "attribution": "Dan Novak, VOA Learning English. Audio and transcript credited under VOA public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "What do the ABCs of bike mechanics stand for?",
+      "answers": [
+        "Air, brakes, chain"
+      ],
+      "explanation": "The report says: \"air, brakes, and chain\".",
+      "evidence": "air, brakes, and chain",
+      "category": "detail",
+      "options": [
+        "Air, brakes, chain",
+        "Axles, bells, colors",
+        "Adults, bicycles, children"
+      ]
+    },
+    {
+      "id": "l12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "Where is Phoenix Bikes based?",
+      "answers": [
+        "Arlington, Virginia"
+      ],
+      "explanation": "The report says: \"Arlington, Virginia\".",
+      "evidence": "Arlington, Virginia",
+      "category": "detail",
+      "options": [
+        "Arlington, Virginia",
+        "Panama City",
+        "Los Angeles"
+      ]
+    },
+    {
+      "id": "l13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "How long is the basic earn-a-bike program?",
+      "answers": [
+        "12 weeks"
+      ],
+      "explanation": "The report says: \"a 12 week period\".",
+      "evidence": "a 12 week period",
+      "category": "detail",
+      "options": [
+        "12 weeks",
+        "Four days",
+        "One year"
+      ]
+    },
+    {
+      "id": "l14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "What do students do in the first lesson?",
+      "answers": [
+        "Take a bike apart"
+      ],
+      "explanation": "The report says: \"The first lesson involves taking the bike apart\".",
+      "evidence": "The first lesson involves taking the bike apart",
+      "category": "detail",
+      "options": [
+        "Take a bike apart",
+        "Race the bike",
+        "Paint a helmet"
+      ]
+    },
+    {
+      "id": "l15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "Who receives the first bike repaired in groups?",
+      "answers": [
+        "A person in need"
+      ],
+      "explanation": "The report says: \"given to a person in need\".",
+      "evidence": "given to a person in need",
+      "category": "detail",
+      "options": [
+        "A person in need",
+        "The shop manager",
+        "A paying tourist"
+      ]
+    },
+    {
+      "id": "l16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "What happens in the last four weeks?",
+      "answers": [
+        "Students repair a bike to take home"
+      ],
+      "explanation": "The report says: \"work on one of the donated bikes which they can then take home\".",
+      "evidence": "work on one of the donated bikes which they can then take home",
+      "category": "detail",
+      "options": [
+        "Students repair a bike to take home",
+        "Students study only theory",
+        "Students stop attending"
+      ]
+    },
+    {
+      "id": "l17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "Why did Anthony join the program?",
+      "answers": [
+        "To improve practical repair skills"
+      ],
+      "explanation": "The report says: \"get better at working with his hands and fixing things\".",
+      "evidence": "get better at working with his hands and fixing things",
+      "category": "detail",
+      "options": [
+        "To improve practical repair skills",
+        "To become a reporter",
+        "To learn swimming"
+      ]
+    },
+    {
+      "id": "l18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "What part of Owen's repair was hardest?",
+      "answers": [
+        "Brakes"
+      ],
+      "explanation": "The report says: \"putting on the brakes—that was the hardest part\".",
+      "evidence": "putting on the brakes—that was the hardest part",
+      "category": "detail",
+      "options": [
+        "Brakes",
+        "Pedals",
+        "Paint"
+      ]
+    },
+    {
+      "id": "l19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "About how many young people does Phoenix teach this year?",
+      "answers": [
+        "300 to 400"
+      ],
+      "explanation": "The report says: \"teaching 300 to 400 young people\".",
+      "evidence": "teaching 300 to 400 young people",
+      "category": "detail",
+      "options": [
+        "300 to 400",
+        "30 to 40",
+        "3,000 to 4,000"
+      ]
+    },
+    {
+      "id": "l20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What do some graduates do after the program?",
+      "answers": [
+        "Volunteer to fix more bikes"
+      ],
+      "explanation": "The report says: \"stay to volunteer at the store and fix more bikes\".",
+      "evidence": "stay to volunteer at the store and fix more bikes",
+      "category": "detail",
+      "options": [
+        "Volunteer to fix more bikes",
+        "Quit all bike work",
+        "Become university lecturers"
+      ]
+    }
+  ]
+}

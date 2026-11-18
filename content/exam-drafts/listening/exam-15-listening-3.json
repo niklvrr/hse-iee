@@ -1,0 +1,185 @@
+{
+  "id": "listening-3",
+  "title": "Winter Rains Bring Attention to Los Angeles River",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2017/04/24/dad52d9a-92de-4865-afd6-064388c568f1.mp3?download=1",
+  "audioSha256": "05051641e21ca665ab1a8d1799395330c3ec6caaefbbd00f653bf5272414c05e",
+  "durationSeconds": 214.883265,
+  "transcriptFile": "exam-15-listening-3.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/winter-rains-bring-attention-to-los-angeles-river/3823260.html",
+    "attribution": "Mike O’Sullivan and Dan Friedell, VOA Learning English. Audio and transcript credited under VOA public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "Which river are volunteers cleaning?",
+      "answers": [
+        "Los Angeles River"
+      ],
+      "explanation": "The report says: \"cleaning up the Los Angeles River\".",
+      "evidence": "cleaning up the Los Angeles River",
+      "category": "detail",
+      "options": [
+        "Los Angeles River",
+        "Colorado River",
+        "Hudson River"
+      ]
+    },
+    {
+      "id": "l22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "How long is the river?",
+      "answers": [
+        "About 80 kilometers"
+      ],
+      "explanation": "The report says: \"runs about 80 kilometers\".",
+      "evidence": "runs about 80 kilometers",
+      "category": "detail",
+      "options": [
+        "About 80 kilometers",
+        "About 14 kilometers",
+        "About 800 kilometers"
+      ]
+    },
+    {
+      "id": "l23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "Through how many cities does it pass?",
+      "answers": [
+        "14"
+      ],
+      "explanation": "The report says: \"passes through 14 cities\".",
+      "evidence": "passes through 14 cities",
+      "category": "detail",
+      "options": [
+        "14",
+        "8",
+        "40"
+      ]
+    },
+    {
+      "id": "l24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "What caused the river to fill again?",
+      "answers": [
+        "Heavy winter rain"
+      ],
+      "explanation": "The report says: \"record-breaking rainfall over the winter\".",
+      "evidence": "record-breaking rainfall over the winter",
+      "category": "detail",
+      "options": [
+        "Heavy winter rain",
+        "A new dam",
+        "Ocean tides"
+      ]
+    },
+    {
+      "id": "l25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "Which item is mentioned as river trash?",
+      "answers": [
+        "Plastic bags"
+      ],
+      "explanation": "The report says: \"Plastic bags, paper cups\".",
+      "evidence": "Plastic bags, paper cups",
+      "category": "detail",
+      "options": [
+        "Plastic bags",
+        "Old bicycles",
+        "Broken phones"
+      ]
+    },
+    {
+      "id": "l26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "Who is helping clean the mess?",
+      "answers": [
+        "Volunteers"
+      ],
+      "explanation": "The report says: \"volunteers are working to clean up the mess\".",
+      "evidence": "volunteers are working to clean up the mess",
+      "category": "detail",
+      "options": [
+        "Volunteers",
+        "Only paid engineers",
+        "Only tourists"
+      ]
+    },
+    {
+      "id": "l27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "What does Lauren Scott also want to prevent?",
+      "answers": [
+        "Trash entering the river"
+      ],
+      "explanation": "The report says: \"prevent trash from getting into the waterway\".",
+      "evidence": "prevent trash from getting into the waterway",
+      "category": "detail",
+      "options": [
+        "Trash entering the river",
+        "Walking beside the river",
+        "Swimming in the ocean"
+      ]
+    },
+    {
+      "id": "l28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "How did Candace Cable collect trash?",
+      "answers": [
+        "From her wheelchair"
+      ],
+      "explanation": "The report says: \"picking up trash from her wheelchair\".",
+      "evidence": "picking up trash from her wheelchair",
+      "category": "detail",
+      "options": [
+        "From her wheelchair",
+        "From a boat",
+        "From a helicopter"
+      ]
+    },
+    {
+      "id": "l29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "What does Christine Lee use to study water quality?",
+      "answers": [
+        "Satellites"
+      ],
+      "explanation": "The report says: \"uses satellites to study water quality\".",
+      "evidence": "uses satellites to study water quality",
+      "category": "detail",
+      "options": [
+        "Satellites",
+        "Bicycle sensors",
+        "Paper maps"
+      ]
+    },
+    {
+      "id": "l30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What are residents using more often?",
+      "answers": [
+        "Walking and biking paths"
+      ],
+      "explanation": "The report says: \"walking and biking paths along the river more frequently\".",
+      "evidence": "walking and biking paths along the river more frequently",
+      "category": "detail",
+      "options": [
+        "Walking and biking paths",
+        "Cruise ships",
+        "Airport lounges"
+      ]
+    }
+  ]
+}

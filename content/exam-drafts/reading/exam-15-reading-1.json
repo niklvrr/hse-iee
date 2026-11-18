@@ -1,0 +1,182 @@
+{
+  "id": "reading-1",
+  "title": "What a volunteer count misses",
+  "text": "A. A town may announce that five hundred residents volunteered last year. The figure sounds clear, but it raises a question: which activities were counted? An organized charity can keep attendance sheets. A neighbour who regularly shops for someone unable to leave home may never appear in those records. Both forms of help use time and effort. If officials study only registered groups, they may overlook work that matters most to people with few formal services nearby.\n\nB. The United Nations Volunteers programme distinguishes formal volunteering through an organization from direct help offered to others. Its 2026 overview says that direct and informal volunteering is the more common form worldwide. A survey that asks only whether someone joined a charity therefore misses a large part of the picture. It may also make one community appear less active simply because its residents support one another outside registered institutions.\n\nC. Hours can be useful. They show the scale of a programme and help managers plan transport or supervision. Yet two hours of routine office work are not necessarily equal to two hours assisting a family after a flood. Counting time does not tell us whether the person receiving help could choose the support, whether a volunteer felt safe or whether a service continued after the project ended.\n\nD. The way questions are asked matters too. A digital form can make reporting quick for organizations that already use online systems. It may exclude an older volunteer without reliable internet, or a small local group with no administrator. Translating the survey and allowing answers by phone or on paper can bring more people into the account. These methods cost time, but they reduce a predictable blind spot.\n\nE. Better measurement starts with purpose. A public agency might need to know where help is unavailable; a charity might want to improve training; volunteers might want their contribution recognized. One shared number cannot answer all these questions. A report can present hours alongside who received support, what changed and what volunteers say about their experience.\n\nF. The aim is not to stop counting. Comparable figures can reveal a change in participation over time. The aim is to explain the limits of those figures and to ask whose work they leave out. A community can then make decisions based on a fuller account of the help people actually give.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://knowledge.unv.org/index.php/evidence-library/summary-overview2026-state-of-the-worlds-volunteerism-report",
+    "attribution": "Original project passage informed by the linked source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "Why might a neighbour's help be missed?",
+      "answers": [
+        "It is outside registered groups"
+      ],
+      "explanation": "The passage says: \"may never appear in those records\".",
+      "evidence": "may never appear in those records",
+      "category": "detail",
+      "options": [
+        "It is outside registered groups",
+        "It is always paid",
+        "It is too short"
+      ]
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "What can organized charities keep?",
+      "answers": [
+        "Attendance sheets"
+      ],
+      "explanation": "The passage says: \"keep attendance sheets\".",
+      "evidence": "keep attendance sheets",
+      "category": "detail",
+      "options": [
+        "Attendance sheets",
+        "Medical records",
+        "Bus schedules"
+      ]
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "Which form is more common globally in the cited overview?",
+      "answers": [
+        "Direct and informal volunteering"
+      ],
+      "explanation": "The passage says: \"direct and informal volunteering is the more common form\".",
+      "evidence": "direct and informal volunteering is the more common form",
+      "category": "detail",
+      "options": [
+        "Direct and informal volunteering",
+        "Formal charity volunteering",
+        "Paid employment"
+      ]
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "What may a charity-only survey overlook?",
+      "answers": [
+        "Help outside institutions"
+      ],
+      "explanation": "The passage says: \"support one another outside registered institutions\".",
+      "evidence": "support one another outside registered institutions",
+      "category": "detail",
+      "options": [
+        "Help outside institutions",
+        "School exams",
+        "Political elections"
+      ]
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "Why are hours useful to managers?",
+      "answers": [
+        "They help plan resources"
+      ],
+      "explanation": "The passage says: \"help managers plan transport or supervision\".",
+      "evidence": "help managers plan transport or supervision",
+      "category": "detail",
+      "options": [
+        "They help plan resources",
+        "They prove quality",
+        "They replace feedback"
+      ]
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "What does an hour count fail to show?",
+      "answers": [
+        "Whether recipients could choose support"
+      ],
+      "explanation": "The passage says: \"whether the person receiving help could choose the support\".",
+      "evidence": "whether the person receiving help could choose the support",
+      "category": "detail",
+      "options": [
+        "Whether recipients could choose support",
+        "The number of volunteers",
+        "The length of a shift"
+      ]
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "Who might a digital form exclude?",
+      "answers": [
+        "Someone without reliable internet"
+      ],
+      "explanation": "The passage says: \"without reliable internet\".",
+      "evidence": "without reliable internet",
+      "category": "detail",
+      "options": [
+        "Someone without reliable internet",
+        "Every large organization",
+        "People with computers"
+      ]
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "Which alternative reporting methods are proposed?",
+      "answers": [
+        "Phone or paper"
+      ],
+      "explanation": "The passage says: \"allowing answers by phone or on paper\".",
+      "evidence": "allowing answers by phone or on paper",
+      "category": "detail",
+      "options": [
+        "Phone or paper",
+        "Only social media",
+        "Only automated email"
+      ]
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "What might volunteers want from measurement?",
+      "answers": [
+        "Recognition"
+      ],
+      "explanation": "The passage says: \"want their contribution recognized\".",
+      "evidence": "want their contribution recognized",
+      "category": "detail",
+      "options": [
+        "Recognition",
+        "Higher rent",
+        "A shorter commute"
+      ]
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What should a report present alongside hours?",
+      "answers": [
+        "Experience and outcomes"
+      ],
+      "explanation": "The passage says: \"what changed and what volunteers say\".",
+      "evidence": "what changed and what volunteers say",
+      "category": "detail",
+      "options": [
+        "Experience and outcomes",
+        "Only names",
+        "Only costs"
+      ]
+    }
+  ]
+}

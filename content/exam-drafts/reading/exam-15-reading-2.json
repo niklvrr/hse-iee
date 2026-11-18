@@ -1,0 +1,182 @@
+{
+  "id": "reading-2",
+  "title": "Can service move online?",
+  "text": "A. Volunteering is often pictured as a person serving food or cleaning a park. Some tasks now take place through a screen. A volunteer may translate a short document, answer questions for a community group or help someone use a digital service. Remote work can remove a journey and make it easier for people with caring duties or limited mobility to take part. It also changes what the organization must prepare.\n\nB. AmeriCorps reported that 18 percent of formal volunteers in its 2023 US survey served partly or entirely online. This is a share of formal volunteers, not a claim about every person who helps someone else. It also combines people who did all their work online with people who used both online and in-person methods. Reading the definition prevents the statistic from being stretched further than the survey supports.\n\nC. A useful online task needs a clear result. 'Help us communicate better' leaves a volunteer guessing. 'Check this one-page guide for plain language by Friday' gives a boundary and a deadline. The organization still needs to explain whom the guide serves and who will approve changes. Short tasks are easier to join, but they should not be fragments that nobody can combine into a finished service.\n\nD. Remote access does not remove every barrier. A volunteer may need a quiet room, a stable connection and software they understand. A person receiving help may need the same things. Sensitive information requires care: a group should decide which records volunteers can see, how they are stored and when access ends. Convenience without clear supervision can create problems for the people the project is meant to serve.\n\nE. In-person work remains important when a task requires physical presence or a strong relationship built over time. A food delivery cannot be completed through a video call. But a remote volunteer might organize routes or translate instructions for the drivers. A good programme chooses the method that fits the task rather than treating one method as automatically superior.\n\nF. The best measure of an online project is not the number of clicks or log-ins. Managers should ask whether people received useful help, whether volunteers understood their duties and whether errors were corrected. Remote volunteering can widen participation when its design includes training, access and accountability.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://americorps.gov/sites/default/files/document/CEV2023_HeadlineReport_11052024_final_508.pdf",
+    "attribution": "Original project passage informed by the linked source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "What can remote volunteering remove?",
+      "answers": [
+        "A journey"
+      ],
+      "explanation": "The passage says: \"remove a journey\".",
+      "evidence": "remove a journey",
+      "category": "detail",
+      "options": [
+        "A journey",
+        "All supervision",
+        "All costs"
+      ]
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "What share of formal US volunteers served online at least partly?",
+      "answers": [
+        "18 percent"
+      ],
+      "explanation": "The passage says: \"18 percent of formal volunteers\".",
+      "evidence": "18 percent of formal volunteers",
+      "category": "detail",
+      "options": [
+        "18 percent",
+        "8 percent",
+        "80 percent"
+      ]
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "Does that figure include informal neighbourly help?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says: \"share of formal volunteers\".",
+      "evidence": "share of formal volunteers",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes, everyone",
+        "Only paid workers"
+      ]
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "What makes an online task clearer?",
+      "answers": [
+        "A result and deadline"
+      ],
+      "explanation": "The passage says: \"gives a boundary and a deadline\".",
+      "evidence": "gives a boundary and a deadline",
+      "category": "detail",
+      "options": [
+        "A result and deadline",
+        "A vague aim",
+        "No explanation"
+      ]
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "What should an organization explain about a guide?",
+      "answers": [
+        "Whom it serves"
+      ],
+      "explanation": "The passage says: \"whom the guide serves\".",
+      "evidence": "whom the guide serves",
+      "category": "detail",
+      "options": [
+        "Whom it serves",
+        "Its printing cost only",
+        "The writer's age"
+      ]
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "What technical barrier may remain?",
+      "answers": [
+        "An unstable connection"
+      ],
+      "explanation": "The passage says: \"a stable connection\".",
+      "evidence": "a stable connection",
+      "category": "detail",
+      "options": [
+        "An unstable connection",
+        "A long bus trip",
+        "A heavy toolbox"
+      ]
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "What should groups decide about sensitive records?",
+      "answers": [
+        "Who can access them"
+      ],
+      "explanation": "The passage says: \"which records volunteers can see\".",
+      "evidence": "which records volunteers can see",
+      "category": "detail",
+      "options": [
+        "Who can access them",
+        "How to publish them openly",
+        "How to ignore them"
+      ]
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "What must be done in person in the example?",
+      "answers": [
+        "Food delivery"
+      ],
+      "explanation": "The passage says: \"A food delivery cannot be completed through a video call\".",
+      "evidence": "A food delivery cannot be completed through a video call",
+      "category": "detail",
+      "options": [
+        "Food delivery",
+        "Route planning",
+        "Translation"
+      ]
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "What could remote volunteers do for drivers?",
+      "answers": [
+        "Organize routes or translate instructions"
+      ],
+      "explanation": "The passage says: \"organize routes or translate instructions\".",
+      "evidence": "organize routes or translate instructions",
+      "category": "detail",
+      "options": [
+        "Organize routes or translate instructions",
+        "Drive every vehicle",
+        "Replace the food"
+      ]
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What should managers measure beyond log-ins?",
+      "answers": [
+        "Whether people received useful help"
+      ],
+      "explanation": "The passage says: \"whether people received useful help\".",
+      "evidence": "whether people received useful help",
+      "category": "detail",
+      "options": [
+        "Whether people received useful help",
+        "Only clicks",
+        "Only screen time"
+      ]
+    }
+  ]
+}
