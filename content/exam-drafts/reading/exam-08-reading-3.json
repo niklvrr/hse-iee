@@ -1,0 +1,174 @@
+{
+  "id": "reading-3",
+  "title": "The quiet work of preserving paper",
+  "text": "A. An old letter can seem sturdy when it is first removed from a box. Yet a document may change slowly long before anyone notices a tear. Heat speeds chemical reactions in paper and ink. Too much moisture can encourage mould and pests, while very dry conditions may make some materials brittle. Conservators therefore look beyond visible damage to the environment in which objects spend most of their lives.\n\nB. At the Smithsonian Institution Archives, staff monitor temperature and relative humidity where records are kept. Digital data loggers record conditions over time so staff can notice patterns and unusual changes. A single comfortable reading on a wall thermometer is less informative than a history showing how conditions vary. Different types of material can also need different storage conditions; a film negative and a paper letter are not automatically treated as identical.\n\nC. Light is another slow source of damage. It can fade colours and contribute to chemical deterioration in paper, leather and photographs. Exhibition rooms receive close attention because an object on view is exposed for longer than one in a closed box. The Archives uses ultraviolet filters in collection spaces and considers light levels when lending objects for display. Seeing an original all the time would be convenient for visitors, but unrestricted exposure can reduce how long it survives.\n\nD. Storage materials form a protective layer around the object. Acid-free folders and boxes are generally preferred to an ordinary cardboard container for paper. A flat document is better supported when it is stored flat rather than tightly rolled. Clean hands, support beneath a sheet and distance from food or liquids reduce avoidable handling damage. These simple choices do not repair an already fragile page, but they lower the chance of new harm.\n\nE. Pest management is part of preservation too. Staff inspect collections and keep storage areas clean, watching for patterns in insects rather than waiting for a dramatic infestation. Prevention is usually less disruptive than trying to recover damaged papers afterward. The same logic supports making a research copy: readers can consult the copy often while the original receives fewer handling sessions. A copy preserves access to information, though it cannot replace every physical property of the original.\n\nF. Preservation is a set of decisions about both access and survival. A museum might display a sensitive item for a limited period, then return it to a safer store. Staff may track conditions, adjust lighting and choose a better enclosure long before a visitor sees any change. The goal is not to keep paper untouched forever. It is to make it possible for people now and in the future to study reliable evidence without using it up too quickly.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://siarchives.si.edu/what-we-do/preservation/environment",
+    "attribution": "Original project passage informed by Smithsonian Institution Archives guidance on preservation environments and light. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "Why monitor a document's environment before visible damage appears?",
+      "options": [
+        "Deterioration can happen gradually",
+        "All damage occurs in one day",
+        "Paper improves in any heat"
+      ],
+      "answers": [
+        "Deterioration can happen gradually"
+      ],
+      "explanation": "Paragraph A describes slow change.",
+      "evidence": "a document may change slowly long before anyone notices a tear",
+      "category": "inference"
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "What can excessive moisture encourage?",
+      "options": [
+        "Mould and pests",
+        "A stronger binding",
+        "More stable ink in every case"
+      ],
+      "answers": [
+        "Mould and pests"
+      ],
+      "explanation": "High moisture is linked to biological damage.",
+      "evidence": "Too much moisture can encourage mould and pests",
+      "category": "detail"
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "completion",
+      "prompt": "Staff use digital data ______ to record storage conditions. ONE WORD.",
+      "answers": [
+        "loggers"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph B names the monitoring devices.",
+      "evidence": "Digital data loggers record conditions",
+      "category": "completion"
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "tfng",
+      "prompt": "Film negatives and paper letters always require identical storage conditions.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage says material types may differ.",
+      "evidence": "a film negative and a paper letter are not automatically treated as identical",
+      "category": "tfng"
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "Why are exhibition rooms monitored closely for light?",
+      "options": [
+        "Displayed objects receive more exposure",
+        "They contain no paper",
+        "Filters make light harmless"
+      ],
+      "answers": [
+        "Displayed objects receive more exposure"
+      ],
+      "explanation": "Time on display increases exposure.",
+      "evidence": "an object on view is exposed for longer",
+      "category": "detail"
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "What kind of container is generally preferred for paper?",
+      "options": [
+        "An acid-free folder or box",
+        "Ordinary cardboard only",
+        "An unsealed food package"
+      ],
+      "answers": [
+        "An acid-free folder or box"
+      ],
+      "explanation": "The passage recommends suitable enclosures.",
+      "evidence": "Acid-free folders and boxes are generally preferred",
+      "category": "detail"
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "tfng",
+      "prompt": "Careful handling can repair every existing tear in a page.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage limits the effect of handling.",
+      "evidence": "do not repair an already fragile page",
+      "category": "tfng"
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "Why inspect for pests regularly?",
+      "options": [
+        "To catch patterns before major damage",
+        "To attract more insects",
+        "To replace environmental monitoring"
+      ],
+      "answers": [
+        "To catch patterns before major damage"
+      ],
+      "explanation": "The aim is preventive detection.",
+      "evidence": "watching for patterns in insects rather than waiting for a dramatic infestation",
+      "category": "inference"
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "What is one benefit of a research copy?",
+      "options": [
+        "The original needs less frequent handling",
+        "It reproduces every physical property",
+        "It eliminates all storage needs"
+      ],
+      "answers": [
+        "The original needs less frequent handling"
+      ],
+      "explanation": "Copies allow access with reduced contact.",
+      "evidence": "the original receives fewer handling sessions",
+      "category": "detail"
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "completion",
+      "prompt": "A sensitive item may return to safer ______ after a limited display. ONE WORD.",
+      "answers": [
+        "store"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph F describes rotation off display.",
+      "evidence": "return it to a safer store",
+      "category": "completion"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "reading-2",
+  "title": "A lighthouse lens built from many pieces",
+  "text": "A. Before bright electric beacons and satellite navigation, coastal lights helped sailors judge where land lay in darkness. An early lighthouse could put a lamp behind a mirror, but much of its light still escaped in directions that were of little use to a ship. Thick glass lenses offered another solution, yet their weight and the light lost inside the glass limited their performance. The challenge was to send more of one lamp's light toward the horizon without building an impossibly massive lens.\n\nB. French physicist Augustin Fresnel worked on this problem in the early nineteenth century. His design used rings and carefully shaped pieces of glass rather than one solid, thick block. The pieces bend, or refract, rays that would otherwise travel upward or downward. They concentrate them into a stronger beam near the horizontal plane. The result was a thinner lens that could make a lighthouse visible from farther away.\n\nC. Fresnel lenses were built in several sizes known as orders. A first-order lens was among the largest and most powerful, suitable for a major coastal light. Smaller orders served different navigational settings. Calling one lens 'first-order' does not say that it was the first lens ever made; it identifies its class in this size system. A sailor did not need to know the glassmaker's classification, but the lens order shaped what a lighthouse could do.\n\nD. Bodie Island on the North Carolina coast provides a useful sequence of changes. Its first lighthouse, completed in 1847, initially used reflector lamps. A fourth-order Fresnel lens was installed in 1854 and extended the beam's range. A second tower included a third-order lens. The present tower, completed in 1872, houses a first-order lens. The sequence shows that improvements to a navigational aid were made across several structures, rather than in one overnight replacement.\n\nE. A lens alone was not a complete warning system. Keepers had to maintain the lamp and glass, and a distinctive pattern of flashes helped identify a light among other lights along the coast. Rotating a lens could make the concentrated beam sweep past a distant observer. Ships needed reliable information about the beacon's position and signal as well as a bright light. Better optics were one part of a wider practice of navigation.\n\nF. Many historic lenses now have value as artefacts as well as optical devices. Their prisms show how a practical safety problem led to precision engineering. The central idea can be explained without treating the lens as magic: redirect light that a sailor would not otherwise see, and more useful light reaches the sailor. This combination of design, maintenance and clear signalling made lighthouse systems far more effective.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://home.nps.gov/articles/fresnellens.htm",
+    "attribution": "Original project passage informed by the U.S. National Park Service explanation of Fresnel lenses and Bodie Island Lighthouse. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "What limited the usefulness of early thick glass lenses?",
+      "options": [
+        "Weight and light lost inside the glass",
+        "Lack of any lamp",
+        "Satellite interference"
+      ],
+      "answers": [
+        "Weight and light lost inside the glass"
+      ],
+      "explanation": "Paragraph A gives both limitations.",
+      "evidence": "their weight and the light lost inside the glass",
+      "category": "detail"
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "completion",
+      "prompt": "Augustin Fresnel was a ______ physicist. ONE WORD.",
+      "answers": [
+        "French"
+      ],
+      "maxWords": 1,
+      "explanation": "His nationality is stated in paragraph B.",
+      "evidence": "French physicist Augustin Fresnel",
+      "category": "completion"
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "How did Fresnel's design differ from one solid thick lens?",
+      "options": [
+        "It used rings and shaped pieces of glass",
+        "It used only mirrors",
+        "It removed the lamp"
+      ],
+      "answers": [
+        "It used rings and shaped pieces of glass"
+      ],
+      "explanation": "Paragraph B describes the construction.",
+      "evidence": "rings and carefully shaped pieces of glass",
+      "category": "detail"
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "Where did the lens concentrate much of the redirected light?",
+      "options": [
+        "Near the horizontal plane",
+        "Straight into the floor",
+        "Only above the clouds"
+      ],
+      "answers": [
+        "Near the horizontal plane"
+      ],
+      "explanation": "The beam was directed toward distant ships.",
+      "evidence": "a stronger beam near the horizontal plane",
+      "category": "detail"
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "tfng",
+      "prompt": "First-order means the lens was the first lens ever manufactured.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage explicitly rejects that interpretation.",
+      "evidence": "does not say that it was the first lens ever made",
+      "category": "tfng"
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "What did Bodie Island's first lighthouse initially use?",
+      "options": [
+        "Reflector lamps",
+        "Satellite signals",
+        "A first-order Fresnel lens"
+      ],
+      "answers": [
+        "Reflector lamps"
+      ],
+      "explanation": "The first building predated its later lens installation.",
+      "evidence": "initially used reflector lamps",
+      "category": "detail"
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "completion",
+      "prompt": "A fourth-order Fresnel lens was installed in ______. ONE NUMBER.",
+      "answers": [
+        "1854"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph D gives the installation year.",
+      "evidence": "installed in 1854",
+      "category": "completion"
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "Which lens is housed in the present Bodie Island tower?",
+      "options": [
+        "A first-order lens",
+        "A sixth-order lens",
+        "No lens at all"
+      ],
+      "answers": [
+        "A first-order lens"
+      ],
+      "explanation": "The current tower's lens is specified.",
+      "evidence": "houses a first-order lens",
+      "category": "detail"
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "Besides brightness, what helped sailors distinguish a lighthouse?",
+      "options": [
+        "A distinctive flash pattern",
+        "Its keeper's name",
+        "The colour of nearby grass"
+      ],
+      "answers": [
+        "A distinctive flash pattern"
+      ],
+      "explanation": "Signals helped identify different lights.",
+      "evidence": "a distinctive pattern of flashes helped identify a light",
+      "category": "detail"
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "tfng",
+      "prompt": "Lens design made lamp and glass maintenance unnecessary.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage says maintenance remained necessary.",
+      "evidence": "Keepers had to maintain the lamp and glass",
+      "category": "tfng"
+    }
+  ]
+}

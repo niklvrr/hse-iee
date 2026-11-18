@@ -60,6 +60,7 @@ test('seven full practice exams and external references are available',async({pa
   await page.goto('/exams/exam-05');await expect(page.getByText('The planet hidden in a dip of light')).toBeVisible();await expect(page.locator('fieldset')).toHaveCount(30);
   await page.goto('/exams/exam-06');await expect(page.getByText('A helicopter learns to fly on Mars')).toBeVisible();await expect(page.locator('fieldset')).toHaveCount(30);
   await page.goto('/exams/exam-07');await expect(page.getByText('Bringing a small piece of an asteroid home')).toBeVisible();await expect(page.locator('fieldset')).toHaveCount(30);
+  await page.goto('/sections/reading/exam-08');await expect(page.getByText('When the sea rises with a storm')).toBeVisible();await expect(page.locator('fieldset')).toHaveCount(30);
 });
 test('Listening plays three recordings on site in sequence and reveals transcript after submission',async({page})=>{
   const samples=8000,pcm=Buffer.alloc(44+samples*2);pcm.write('RIFF',0);pcm.writeUInt32LE(pcm.length-8,4);pcm.write('WAVE',8);pcm.write('fmt ',12);pcm.writeUInt32LE(16,16);pcm.writeUInt16LE(1,20);pcm.writeUInt16LE(1,22);pcm.writeUInt32LE(8000,24);pcm.writeUInt32LE(16000,28);pcm.writeUInt16LE(2,32);pcm.writeUInt16LE(16,34);pcm.write('data',36);pcm.writeUInt32LE(samples*2,40);
