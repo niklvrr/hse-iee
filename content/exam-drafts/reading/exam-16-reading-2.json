@@ -1,0 +1,182 @@
+{
+  "id": "reading-2",
+  "title": "A playground for different ages",
+  "text": "A. A playground is often planned around a standard child, but children vary in age, ability and confidence. A toddler may need a small climbing structure close to a caregiver. An older child may want a harder challenge. A child who uses a wheelchair may need a route that reaches the activity rather than ending at the edge of the play area. Good public design begins by asking who has been left out.\n\nB. A guide by the World Health Organization, UNICEF and UN-Habitat argues for public spaces that support children's health and rights. It considers planned streets and parks as well as informal settlements and places affected by crisis. This broad view matters because a safe place to play is not always a purpose-built playground. A shaded square or a closed street can also give children room to meet and move.\n\nC. Inclusion does not mean giving every child the same equipment. It means offering a range of ways to participate. A sensory garden, a smooth loop and a climbing frame can sit near one another so children can choose different activities while staying with friends. If an accessible feature is isolated behind a fence, the child may be physically present but socially separated.\n\nD. Adults influence whether a place is used. Caregivers may need seats with clear sight lines. A safe crossing and nearby water can make a short visit practical. Shade matters in hot weather, particularly for younger children. These details may sound ordinary, but without them a family may decide not to come.\n\nE. Designers should listen to children as well as adults. Children can point to places where they feel unsafe or bored, though they may describe them in different words from planners. A drawing session or supervised walk can reveal routes and barriers that a desk plan misses. After opening, the city can return to ask which parts children use and what needs repair.\n\nF. Public play space works best as part of daily life. It must be reachable, welcoming and maintained. Counting the number of slides says little about whether children with different needs can play together and whether families can use the space often.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.who.int/publications/i/item/9789240116313",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "Why is one standard playground design insufficient?",
+      "answers": [
+        "Children have different needs"
+      ],
+      "explanation": "The passage says: \"children vary in age, ability and confidence\".",
+      "evidence": "children vary in age, ability and confidence",
+      "category": "detail",
+      "options": [
+        "Children have different needs",
+        "All children dislike parks",
+        "Playgrounds require tickets"
+      ]
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "What might a wheelchair user need?",
+      "answers": [
+        "A route reaching activities"
+      ],
+      "explanation": "The passage says: \"a route that reaches the activity\".",
+      "evidence": "a route that reaches the activity",
+      "category": "detail",
+      "options": [
+        "A route reaching activities",
+        "Only a view from outside",
+        "A separate street"
+      ]
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "Which organizations produced the cited guide?",
+      "answers": [
+        "WHO, UNICEF and UN-Habitat"
+      ],
+      "explanation": "The passage says: \"World Health Organization, UNICEF and UN-Habitat\".",
+      "evidence": "World Health Organization, UNICEF and UN-Habitat",
+      "category": "detail",
+      "options": [
+        "WHO, UNICEF and UN-Habitat",
+        "NASA and EPA",
+        "AmeriCorps and OECD"
+      ]
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "Must safe play happen only in a playground?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says: \"not always a purpose-built playground\".",
+      "evidence": "not always a purpose-built playground",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes",
+        "Only indoors"
+      ]
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "What does inclusion require?",
+      "answers": [
+        "Different ways to participate"
+      ],
+      "explanation": "The passage says: \"a range of ways to participate\".",
+      "evidence": "a range of ways to participate",
+      "category": "detail",
+      "options": [
+        "Different ways to participate",
+        "Identical equipment for all",
+        "Separate entrances"
+      ]
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "What could isolation of a feature cause?",
+      "answers": [
+        "Social separation"
+      ],
+      "explanation": "The passage says: \"socially separated\".",
+      "evidence": "socially separated",
+      "category": "detail",
+      "options": [
+        "Social separation",
+        "More shade",
+        "Shorter travel"
+      ]
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "What helps caregivers supervise children?",
+      "answers": [
+        "Seats with clear sight lines"
+      ],
+      "explanation": "The passage says: \"seats with clear sight lines\".",
+      "evidence": "seats with clear sight lines",
+      "category": "detail",
+      "options": [
+        "Seats with clear sight lines",
+        "Locked gates",
+        "A car park far away"
+      ]
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "How can children contribute to design?",
+      "answers": [
+        "Describe unsafe or boring places"
+      ],
+      "explanation": "The passage says: \"point to places where they feel unsafe or bored\".",
+      "evidence": "point to places where they feel unsafe or bored",
+      "category": "detail",
+      "options": [
+        "Describe unsafe or boring places",
+        "Only count slides",
+        "Only repair equipment"
+      ]
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "What may a supervised walk reveal?",
+      "answers": [
+        "Routes and barriers"
+      ],
+      "explanation": "The passage says: \"routes and barriers that a desk plan misses\".",
+      "evidence": "routes and barriers that a desk plan misses",
+      "category": "detail",
+      "options": [
+        "Routes and barriers",
+        "Only the number of trees",
+        "The park's ticket price"
+      ]
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "Why is counting slides insufficient?",
+      "answers": [
+        "It does not show shared use"
+      ],
+      "explanation": "The passage says: \"says little about whether children with different needs can play together\".",
+      "evidence": "says little about whether children with different needs can play together",
+      "category": "detail",
+      "options": [
+        "It does not show shared use",
+        "Slides are never used",
+        "Every child needs ten slides"
+      ]
+    }
+  ]
+}

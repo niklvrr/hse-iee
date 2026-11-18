@@ -1,0 +1,182 @@
+{
+  "id": "reading-3",
+  "title": "The rain garden is part of the park",
+  "text": "A. After heavy rain, water runs off roofs and paved paths. A conventional drain moves it away quickly, but a city's pipes may struggle when many streets send water at once. A rain garden is a planted area shaped to receive some of that flow. Water can collect for a short time and then soak into soil. In a park, the garden can also be a visible part of the landscape.\n\nB. The United States Environmental Protection Agency explains that green infrastructure can capture and slow stormwater from frequent smaller events. This can reduce local flooding. It does not mean that one flower bed will stop every extreme flood. The size of the garden, its soil and the area draining into it all affect the result. Designers must calculate these conditions before promising protection.\n\nC. Plants can offer shade and habitat, but they need care. A rain garden clogged with litter or compacted by people crossing it may stop working well. A low fence or clear path can guide visitors around sensitive ground without hiding the garden. Maintenance teams should know when to remove waste, replace plants and check whether water drains at the expected rate.\n\nD. The park may have competing uses. A broad lawn can host games, while a wet planted area may need space that cannot be played on. It is easy to call that a loss of recreation. Yet keeping paths usable after ordinary rain can also improve visitors' experience. The best arrangement depends on where water naturally flows and which activities residents value.\n\nE. Signs can explain why a patch of land looks different from a formal flower bed. If visitors expect perfectly dry soil, they may think a shallow pool after rain signals failure. In fact, temporary storage is part of the design. The sign should also say when standing water indicates a problem, so residents can report it.\n\nF. A rain garden is useful when it is treated as infrastructure and public space together. Its performance needs measurement, its plants need care and its purpose should be understandable to the people who walk past it.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.epa.gov/green-infrastructure/environmental-benefits-green-infrastructure",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "What does a rain garden receive?",
+      "answers": [
+        "Rainwater runoff"
+      ],
+      "explanation": "The passage says: \"receive some of that flow\".",
+      "evidence": "receive some of that flow",
+      "category": "detail",
+      "options": [
+        "Rainwater runoff",
+        "Traffic noise",
+        "Recycled glass"
+      ]
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "What happens to stored water?",
+      "answers": [
+        "It soaks into soil"
+      ],
+      "explanation": "The passage says: \"soak into soil\".",
+      "evidence": "soak into soil",
+      "category": "detail",
+      "options": [
+        "It soaks into soil",
+        "It becomes drinking water immediately",
+        "It always stays on the surface"
+      ]
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "What can green infrastructure do with stormwater?",
+      "answers": [
+        "Capture and slow it"
+      ],
+      "explanation": "The passage says: \"capture and slow stormwater\".",
+      "evidence": "capture and slow stormwater",
+      "category": "detail",
+      "options": [
+        "Capture and slow it",
+        "Create all rainfall",
+        "Remove all flood risk"
+      ]
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "Can one flower bed stop every extreme flood?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says: \"does not mean that one flower bed will stop every extreme flood\".",
+      "evidence": "does not mean that one flower bed will stop every extreme flood",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes",
+        "Only in winter"
+      ]
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "What influences a garden's effectiveness?",
+      "answers": [
+        "Size, soil and drainage area"
+      ],
+      "explanation": "The passage says: \"size of the garden, its soil and the area draining into it\".",
+      "evidence": "size of the garden, its soil and the area draining into it",
+      "category": "detail",
+      "options": [
+        "Size, soil and drainage area",
+        "Only its color",
+        "Only its name"
+      ]
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "What could compact the soil?",
+      "answers": [
+        "People crossing it"
+      ],
+      "explanation": "The passage says: \"compacted by people crossing it\".",
+      "evidence": "compacted by people crossing it",
+      "category": "detail",
+      "options": [
+        "People crossing it",
+        "Birdsong",
+        "Park signs"
+      ]
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "What might maintenance teams check?",
+      "answers": [
+        "How quickly water drains"
+      ],
+      "explanation": "The passage says: \"water drains at the expected rate\".",
+      "evidence": "water drains at the expected rate",
+      "category": "detail",
+      "options": [
+        "How quickly water drains",
+        "Ticket prices",
+        "Sports scores"
+      ]
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "How could the garden improve recreation indirectly?",
+      "answers": [
+        "Keep paths usable after rain"
+      ],
+      "explanation": "The passage says: \"keeping paths usable after ordinary rain\".",
+      "evidence": "keeping paths usable after ordinary rain",
+      "category": "detail",
+      "options": [
+        "Keep paths usable after rain",
+        "Replace every lawn",
+        "Close the park"
+      ]
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "Why may a shallow pool not be a failure?",
+      "answers": [
+        "Temporary storage is intended"
+      ],
+      "explanation": "The passage says: \"temporary storage is part of the design\".",
+      "evidence": "temporary storage is part of the design",
+      "category": "detail",
+      "options": [
+        "Temporary storage is intended",
+        "The water is painted",
+        "It means pipes are broken"
+      ]
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What should residents be able to do?",
+      "answers": [
+        "Report persistent problems"
+      ],
+      "explanation": "The passage says: \"residents can report it\".",
+      "evidence": "residents can report it",
+      "category": "detail",
+      "options": [
+        "Report persistent problems",
+        "Remove all plants",
+        "Change the rainfall"
+      ]
+    }
+  ]
+}

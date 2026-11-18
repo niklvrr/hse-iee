@@ -1,0 +1,182 @@
+{
+  "id": "reading-1",
+  "title": "A park within reach",
+  "text": "A. A city can add a large park and still leave many residents without useful green space. A family on the other side of a busy road may see the park from a window but have no safe route to its entrance. Distance on a map is only one part of access. Opening hours, crossings, paths and a sense of safety determine whether people can actually visit.\n\nB. The World Health Organization describes several ways urban greenery may support health. Parks can offer room for physical activity, relief from noise and heat, and places where neighbours meet. These pathways are different. A quiet bench may help someone who does not run, while an open route may suit a person who walks to work. A design that serves only sports teams would miss other possible benefits.\n\nC. The type of visitor also changes the meaning of accessibility. A wheelchair user needs a surface that remains passable after rain. A parent pushing a pram may need a crossing with enough time to reach the other side. An older person might need shade and places to rest. The city can ask people about these details before drawing a plan. A wide entrance alone will not solve a difficult route through the park.\n\nD. A park's location should be considered alongside nearby homes. If the only green areas lie in wealthy districts, a citywide average of park space per person can look generous while some neighbourhoods have almost none. Mapping where people live and how they travel reveals this unevenness. Small sites close to homes may provide more daily opportunities than one impressive park reached only by car.\n\nE. Maintenance is part of access. Broken lights, flooded paths or locked toilets can turn a welcoming design into a space people avoid. Managers need a budget for repairs and a way to hear from visitors after opening. They should ask not just how many people entered, but who stayed away and why.\n\nF. A park's value is therefore linked to the journey to it, the choices within it and the care it receives. Building more green space can help, but the useful question is whether different residents can reach and use it in ordinary life.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.who.int/europe/publications/i/item/WHO-EURO-2016-3352-43111-60341",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "Why might a visible park still be inaccessible?",
+      "answers": [
+        "There is no safe route"
+      ],
+      "explanation": "The passage says: \"no safe route to its entrance\".",
+      "evidence": "no safe route to its entrance",
+      "category": "detail",
+      "options": [
+        "There is no safe route",
+        "It has too many trees",
+        "It is too large"
+      ]
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "Which factors beyond distance affect access?",
+      "answers": [
+        "Paths and opening hours"
+      ],
+      "explanation": "The passage says: \"Opening hours, crossings, paths\".",
+      "evidence": "Opening hours, crossings, paths",
+      "category": "detail",
+      "options": [
+        "Paths and opening hours",
+        "Only park size",
+        "Only city population"
+      ]
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "What health-related benefit can a quiet bench support?",
+      "answers": [
+        "Rest and relief"
+      ],
+      "explanation": "The passage says: \"A quiet bench may help someone who does not run\".",
+      "evidence": "A quiet bench may help someone who does not run",
+      "category": "detail",
+      "options": [
+        "Rest and relief",
+        "Team competition",
+        "A faster commute"
+      ]
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "Whose needs could a sports-only design miss?",
+      "answers": [
+        "Other park visitors"
+      ],
+      "explanation": "The passage says: \"miss other possible benefits\".",
+      "evidence": "miss other possible benefits",
+      "category": "detail",
+      "options": [
+        "Other park visitors",
+        "Only athletes",
+        "Park managers"
+      ]
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "What does a wheelchair user need after rain?",
+      "answers": [
+        "A passable surface"
+      ],
+      "explanation": "The passage says: \"surface that remains passable after rain\".",
+      "evidence": "surface that remains passable after rain",
+      "category": "detail",
+      "options": [
+        "A passable surface",
+        "A taller gate",
+        "A running track"
+      ]
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "What may an older visitor need?",
+      "answers": [
+        "Shade and rest areas"
+      ],
+      "explanation": "The passage says: \"shade and places to rest\".",
+      "evidence": "shade and places to rest",
+      "category": "detail",
+      "options": [
+        "Shade and rest areas",
+        "A race course",
+        "A car park only"
+      ]
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "Why can citywide averages mislead?",
+      "answers": [
+        "Parks may be unevenly located"
+      ],
+      "explanation": "The passage says: \"some neighbourhoods have almost none\".",
+      "evidence": "some neighbourhoods have almost none",
+      "category": "detail",
+      "options": [
+        "Parks may be unevenly located",
+        "Every park is identical",
+        "They count too many paths"
+      ]
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "What can small nearby sites offer?",
+      "answers": [
+        "Daily opportunities"
+      ],
+      "explanation": "The passage says: \"Small sites close to homes may provide more daily opportunities\".",
+      "evidence": "Small sites close to homes may provide more daily opportunities",
+      "category": "detail",
+      "options": [
+        "Daily opportunities",
+        "Only occasional festivals",
+        "No health benefit"
+      ]
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "How can maintenance affect access?",
+      "answers": [
+        "Broken facilities discourage visits"
+      ],
+      "explanation": "The passage says: \"turn a welcoming design into a space people avoid\".",
+      "evidence": "turn a welcoming design into a space people avoid",
+      "category": "detail",
+      "options": [
+        "Broken facilities discourage visits",
+        "Repairs are irrelevant",
+        "Only new parks need care"
+      ]
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What should managers ask besides visitor totals?",
+      "answers": [
+        "Who stays away and why"
+      ],
+      "explanation": "The passage says: \"who stayed away and why\".",
+      "evidence": "who stayed away and why",
+      "category": "detail",
+      "options": [
+        "Who stays away and why",
+        "Only ticket income",
+        "Only staff opinions"
+      ]
+    }
+  ]
+}
