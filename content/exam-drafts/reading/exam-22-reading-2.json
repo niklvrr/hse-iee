@@ -1,0 +1,182 @@
+{
+  "id": "reading-2",
+  "title": "Before the video appointment begins",
+  "text": "A. An older patient is offered a video appointment instead of a long trip to a clinic. The choice may save travel time, especially for someone with limited mobility or who lives far from the practice. Yet a link sent just before the visit can create stress if the camera or microphone has never been tested. The quality of an online appointment depends partly on preparation outside the doctor's office.\n\nB. The United States National Institute on Aging describes telehealth as using video and other technology for care from home. It distinguishes telemedicine, meaning an online clinical visit, from the broader category of telehealth, which can include education and training. The distinction helps a patient understand why a digital health course and a consultation with a clinician are not the same service.\n\nC. Preparation can be simple. The patient can add the appointment to a calendar, test the camera with a trusted person and find a quiet place with good light. A stable surface for the device keeps the picture from moving. A list of questions can help the patient remember what they wanted to discuss. These steps do not replace medical advice; they make the conversation easier to conduct.\n\nD. Design on the provider's side matters too. The invitation should clearly say how to join and whom to call if the link fails. A person should not have to search through several messages while the appointment clock is running. A telephone alternative may be useful when video is unavailable, though the clinician must decide whether that format suits the purpose of the visit.\n\nE. Privacy can be a challenge at home. A patient may share a room with family members and need to choose whether anyone else will hear the conversation. A caregiver can help with technology or notes, but the patient's preferences should guide their involvement. A clear explanation of how the service handles records also helps build trust.\n\nF. Telehealth is an option, not a universal replacement for visits in person. Some concerns need a physical examination or tests. A good service makes the online route easy to use while allowing a clinician and patient to choose the appropriate form of care. Its success should be measured by whether people can get useful care, not only by the number of video calls completed.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.nia.nih.gov/health/medical-care-and-appointments/telehealth-what-it-how-prepare-it-covered",
+    "attribution": "Original project passage informed by the linked source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "Why might video care help someone with limited mobility?",
+      "answers": [
+        "It avoids a long trip"
+      ],
+      "explanation": "The passage says: \"save travel time\".",
+      "evidence": "save travel time",
+      "category": "detail",
+      "options": [
+        "It avoids a long trip",
+        "It replaces all tests",
+        "It needs no device"
+      ]
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "What does telemedicine specifically mean here?",
+      "answers": [
+        "An online clinical visit"
+      ],
+      "explanation": "The passage says: \"an online clinical visit\".",
+      "evidence": "an online clinical visit",
+      "category": "detail",
+      "options": [
+        "An online clinical visit",
+        "Any health website",
+        "A printed guide"
+      ]
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "What can broader telehealth include?",
+      "answers": [
+        "Education and training"
+      ],
+      "explanation": "The passage says: \"include education and training\".",
+      "evidence": "include education and training",
+      "category": "detail",
+      "options": [
+        "Education and training",
+        "Only surgery",
+        "Only prescriptions"
+      ]
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "Why test a camera before the visit?",
+      "answers": [
+        "To prevent a joining problem"
+      ],
+      "explanation": "The passage says: \"test the camera with a trusted person\".",
+      "evidence": "test the camera with a trusted person",
+      "category": "detail",
+      "options": [
+        "To prevent a joining problem",
+        "To replace the doctor",
+        "To record every visit"
+      ]
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "What can help a patient remember concerns?",
+      "answers": [
+        "A question list"
+      ],
+      "explanation": "The passage says: \"A list of questions\".",
+      "evidence": "A list of questions",
+      "category": "detail",
+      "options": [
+        "A question list",
+        "A new phone",
+        "A long password"
+      ]
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "What should an appointment invitation explain?",
+      "answers": [
+        "How to join and get help"
+      ],
+      "explanation": "The passage says: \"how to join and whom to call\".",
+      "evidence": "how to join and whom to call",
+      "category": "detail",
+      "options": [
+        "How to join and get help",
+        "Only the clinic address",
+        "Only the device brand"
+      ]
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "When might a phone alternative help?",
+      "answers": [
+        "When video is unavailable"
+      ],
+      "explanation": "The passage says: \"when video is unavailable\".",
+      "evidence": "when video is unavailable",
+      "category": "detail",
+      "options": [
+        "When video is unavailable",
+        "Only when video works",
+        "When no appointment exists"
+      ]
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "Whose preference should guide a caregiver's involvement?",
+      "answers": [
+        "The patient's"
+      ],
+      "explanation": "The passage says: \"patient's preferences should guide\".",
+      "evidence": "patient's preferences should guide",
+      "category": "detail",
+      "options": [
+        "The patient's",
+        "Only the provider's",
+        "Only the caregiver's"
+      ]
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "Can online care replace every in-person visit?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says: \"not a universal replacement\".",
+      "evidence": "not a universal replacement",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes",
+        "Only in cities"
+      ]
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What is a better success measure than call totals?",
+      "answers": [
+        "Whether people get useful care"
+      ],
+      "explanation": "The passage says: \"whether people can get useful care\".",
+      "evidence": "whether people can get useful care",
+      "category": "detail",
+      "options": [
+        "Whether people get useful care",
+        "Number of links sent",
+        "Length of video"
+      ]
+    }
+  ]
+}

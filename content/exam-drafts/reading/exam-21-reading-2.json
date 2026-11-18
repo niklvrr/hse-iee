@@ -1,0 +1,182 @@
+{
+  "id": "reading-2",
+  "title": "A helmet helps, but it has limits",
+  "text": "A. A child puts on a bicycle helmet before a ride. The helmet is a useful piece of protection, but it cannot make a dangerous road safe. It reduces the chance of some head injuries if a crash occurs; it does not prevent a driver from turning across a cyclist's path. Safety therefore needs both well-chosen equipment and routes that reduce the chance of a collision.\n\nB. The United States Centers for Disease Control and Prevention explains that no helmet is concussion-proof. For a child, a helmet should fit, be suited to the activity, meet relevant certification requirements and be worn correctly every time. A helmet hanging loosely on the back of the head may not protect the area that strikes the ground. An adult should check the fit rather than choosing only by color or size on a label.\n\nC. The straps matter. If the helmet moves when the rider shakes their head gently, it may need adjustment. A child may outgrow a helmet before it looks worn. Families can check fit at the start of a season and after a growth spurt. They should also follow the maker's instructions about replacing a damaged helmet or one that has been through a serious impact.\n\nD. Education works best when it gives a reason and a habit. Telling children to wear a helmet once may have little effect if adults ride without one. A school can practice fitting helmets and explain why a fast trip to a nearby shop still carries risk. The lesson should also cover looking for vehicles, using a suitable route and making turns predictably.\n\nE. Rules can support a habit, but access matters. A requirement is difficult to follow if a family cannot obtain a correctly fitting helmet. Community programmes may provide fitting help and affordable equipment. Their success should be judged by whether children use helmets properly, not only by how many helmets were handed out.\n\nF. A helmet is one layer of protection. It deserves attention because head injuries can be serious. Yet safer streets, lower vehicle speeds and attentive road users remain essential. The sensible question is how these layers work together on the route a child actually rides.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.cdc.gov/heads-up/safety/",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "What can a helmet reduce in a crash?",
+      "answers": [
+        "Some head injuries"
+      ],
+      "explanation": "The passage says: \"reduces the chance of some head injuries\".",
+      "evidence": "reduces the chance of some head injuries",
+      "category": "detail",
+      "options": [
+        "Some head injuries",
+        "All road collisions",
+        "Vehicle speed"
+      ]
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "Does a helmet make a dangerous road safe?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says: \"cannot make a dangerous road safe\".",
+      "evidence": "cannot make a dangerous road safe",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes",
+        "Only in summer"
+      ]
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "Can any helmet be called concussion-proof?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says: \"no helmet is concussion-proof\".",
+      "evidence": "no helmet is concussion-proof",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes",
+        "Only certified ones"
+      ]
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "What should a child's helmet do?",
+      "answers": [
+        "Fit and be worn correctly"
+      ],
+      "explanation": "The passage says: \"fit, be suited to the activity\".",
+      "evidence": "fit, be suited to the activity",
+      "category": "detail",
+      "options": [
+        "Fit and be worn correctly",
+        "Match the bicycle color",
+        "Be as loose as possible"
+      ]
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "Why check fit beyond the size label?",
+      "answers": [
+        "A loose helmet may not protect well"
+      ],
+      "explanation": "The passage says: \"hanging loosely on the back of the head\".",
+      "evidence": "hanging loosely on the back of the head",
+      "category": "detail",
+      "options": [
+        "A loose helmet may not protect well",
+        "Labels are illegal",
+        "All children grow equally"
+      ]
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "When might a family recheck fit?",
+      "answers": [
+        "After a growth spurt"
+      ],
+      "explanation": "The passage says: \"after a growth spurt\".",
+      "evidence": "after a growth spurt",
+      "category": "detail",
+      "options": [
+        "After a growth spurt",
+        "Only after ten years",
+        "Only on rainy days"
+      ]
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "What should happen after serious impact?",
+      "answers": [
+        "Follow replacement guidance"
+      ],
+      "explanation": "The passage says: \"replacing a damaged helmet or one that has been through a serious impact\".",
+      "evidence": "replacing a damaged helmet or one that has been through a serious impact",
+      "category": "detail",
+      "options": [
+        "Follow replacement guidance",
+        "Ignore any damage",
+        "Paint the helmet"
+      ]
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "What can adults model for children?",
+      "answers": [
+        "Consistent helmet use"
+      ],
+      "explanation": "The passage says: \"adults ride without one\".",
+      "evidence": "adults ride without one",
+      "category": "detail",
+      "options": [
+        "Consistent helmet use",
+        "Unsafe turns",
+        "Fast driving"
+      ]
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "Why can a helmet rule be hard for some families?",
+      "answers": [
+        "Equipment may be unaffordable"
+      ],
+      "explanation": "The passage says: \"cannot obtain a correctly fitting helmet\".",
+      "evidence": "cannot obtain a correctly fitting helmet",
+      "category": "detail",
+      "options": [
+        "Equipment may be unaffordable",
+        "Helmets cannot be fitted",
+        "Schools never teach riding"
+      ]
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What other layers remain essential?",
+      "answers": [
+        "Safer streets and lower speeds"
+      ],
+      "explanation": "The passage says: \"safer streets, lower vehicle speeds\".",
+      "evidence": "safer streets, lower vehicle speeds",
+      "category": "detail",
+      "options": [
+        "Safer streets and lower speeds",
+        "Only brighter paint",
+        "Only more helmets"
+      ]
+    }
+  ]
+}

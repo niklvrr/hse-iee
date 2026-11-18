@@ -1,0 +1,182 @@
+{
+  "id": "reading-2",
+  "title": "The protective job of food packaging",
+  "text": "A. A customer wants to avoid unnecessary plastic around food. The concern is reasonable, but removing every layer is not automatically safer or less wasteful. Packaging can keep food clean during transport and help it remain usable for longer. If a product spoils before it is eaten, the resources used to grow and deliver it have also been wasted. A good choice weighs the package against the food it protects.\n\nB. The European Commission explains that materials touching food must meet safety requirements. A package should not transfer harmful substances into the product or change its composition, taste or smell. This applies to paper, glass, metal and plastic, not only to one material that attracts public attention. A paper wrapper is not automatically safe merely because it looks natural.\n\nC. Different foods need different barriers. A dry grain may need protection from moisture, while a fresh product may need airflow or a cold chain. The package must also survive handling in shops and homes. A design that is easy to open but leaks during transport has failed its basic purpose. Engineers test both the material and the way it is sealed.\n\nD. Clear information helps consumers. A label can explain storage conditions, a date and how to use the product safely. It can also tell people how to separate parts of the pack after use. Too many symbols or a vague green claim may confuse rather than help. Instructions should match the collection system where the product is sold.\n\nE. Reducing material remains a valid goal. A company may make a thinner container if it continues to protect the food, or replace a complex combination of layers with one that can be sorted more easily. Changes should be tested across the product's journey, including transport, shelf life and disposal. A package that is lighter in a laboratory may not perform well in a hot delivery van.\n\nF. The useful question is not whether packaging is good or bad in general. It is whether a specific design keeps food safe with no more material than needed and has a realistic end-of-life route. That question connects food safety with waste prevention instead of treating them as separate problems.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://food.ec.europa.eu/food-safety/campaign-2026/packaging_en",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "Why can removing all packaging increase waste?",
+      "answers": [
+        "Food may spoil"
+      ],
+      "explanation": "The passage says: \"product spoils before it is eaten\".",
+      "evidence": "product spoils before it is eaten",
+      "category": "detail",
+      "options": [
+        "Food may spoil",
+        "Shops become larger",
+        "Labels disappear"
+      ]
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "What does the European Commission regulate for food-contact materials?",
+      "answers": [
+        "Safety"
+      ],
+      "explanation": "The passage says: \"materials touching food must meet safety requirements\".",
+      "evidence": "materials touching food must meet safety requirements",
+      "category": "detail",
+      "options": [
+        "Safety",
+        "Only color",
+        "Only price"
+      ]
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "Can paper transfer harmful substances?",
+      "answers": [
+        "It can, so it must be assessed"
+      ],
+      "explanation": "The passage says: \"A paper wrapper is not automatically safe\".",
+      "evidence": "A paper wrapper is not automatically safe",
+      "category": "detail",
+      "options": [
+        "It can, so it must be assessed",
+        "Never",
+        "Only when wet"
+      ]
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "What might dry grain need protection from?",
+      "answers": [
+        "Moisture"
+      ],
+      "explanation": "The passage says: \"protection from moisture\".",
+      "evidence": "protection from moisture",
+      "category": "detail",
+      "options": [
+        "Moisture",
+        "Sunlight only",
+        "Noise"
+      ]
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "What is a failure of an easy-open package?",
+      "answers": [
+        "Leaking in transport"
+      ],
+      "explanation": "The passage says: \"leaks during transport\".",
+      "evidence": "leaks during transport",
+      "category": "detail",
+      "options": [
+        "Leaking in transport",
+        "A clear label",
+        "A recyclable seal"
+      ]
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "What can a label explain?",
+      "answers": [
+        "Storage and safe use"
+      ],
+      "explanation": "The passage says: \"explain storage conditions\".",
+      "evidence": "explain storage conditions",
+      "category": "detail",
+      "options": [
+        "Storage and safe use",
+        "Only the brand name",
+        "Only factory location"
+      ]
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "Why can vague green claims be unhelpful?",
+      "answers": [
+        "They may confuse consumers"
+      ],
+      "explanation": "The passage says: \"may confuse rather than help\".",
+      "evidence": "may confuse rather than help",
+      "category": "detail",
+      "options": [
+        "They may confuse consumers",
+        "They always reduce waste",
+        "They replace testing"
+      ]
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "When can a thinner container be adopted?",
+      "answers": [
+        "If it still protects food"
+      ],
+      "explanation": "The passage says: \"continues to protect the food\".",
+      "evidence": "continues to protect the food",
+      "category": "detail",
+      "options": [
+        "If it still protects food",
+        "Whenever it looks lighter",
+        "Only if it is glass"
+      ]
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "Where should package changes be tested?",
+      "answers": [
+        "Across transport, shelf life and disposal"
+      ],
+      "explanation": "The passage says: \"transport, shelf life and disposal\".",
+      "evidence": "transport, shelf life and disposal",
+      "category": "detail",
+      "options": [
+        "Across transport, shelf life and disposal",
+        "Only in a laboratory",
+        "Only on a shelf"
+      ]
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What should the final package choice balance?",
+      "answers": [
+        "Food safety, material and disposal"
+      ],
+      "explanation": "The passage says: \"keeps food safe with no more material than needed\".",
+      "evidence": "keeps food safe with no more material than needed",
+      "category": "detail",
+      "options": [
+        "Food safety, material and disposal",
+        "Only material color",
+        "Only price"
+      ]
+    }
+  ]
+}

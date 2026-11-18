@@ -1,0 +1,182 @@
+{
+  "id": "reading-3",
+  "title": "Support that builds independence",
+  "text": "A. A charity offers a weekly smartphone class for older residents. At the first session, a volunteer takes each phone and completes the task for its owner. The room becomes quieter, but few learners know what to do the following week. Helping someone finish a task is not always the same as helping them learn it. The course needs moments when learners make the decisions and try the steps themselves.\n\nB. AARP research on adults aged fifty and above reports that many do not feel current technology is designed with them in mind. It also identifies barriers such as privacy concerns, setup, cost and the perceived value of a device. These are different problems. A lesson on tapping icons will not solve a high monthly fee, and a cheaper phone will not answer a fear about personal data.\n\nC. A useful programme begins with a goal the learner chooses. One person wants to send photographs to family; another wants to use a bus timetable. The teacher can break that task into a few steps and let the learner repeat them. A written reminder in the learner's own words may work better than a long manual with unfamiliar technical terms.\n\nD. Mistakes need to be safe. A training account can let participants practice without entering real banking details. The teacher can explain which screen is a demonstration and which action would send information to another person. This helps learners build judgement as well as memory. If a helper simply says 'trust me' and asks for a password, the lesson may teach the wrong habit.\n\nE. Follow-up matters because technology changes. A button may move after an update, and a person may forget a procedure they use only once a month. A library desk or a short return session can help solve a new problem without taking control away from the learner. Support can be available while the person remains the one using the device.\n\nF. Progress should be judged by what participants can do independently and whether the technology serves a purpose they value. Certificates and attendance can show participation, but not confidence. A strong programme leaves people more able to ask questions, protect their information and choose when a digital service is worth using.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.aarp.org/pri/topics/technology/internet-media-devices/aarp-research-insights-technology/",
+    "attribution": "Original project passage informed by the linked source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "Why can doing a task for a learner be unhelpful?",
+      "answers": [
+        "The learner may not learn the steps"
+      ],
+      "explanation": "The passage says: \"few learners know what to do the following week\".",
+      "evidence": "few learners know what to do the following week",
+      "category": "detail",
+      "options": [
+        "The learner may not learn the steps",
+        "The phone becomes slower",
+        "Classes must be silent"
+      ]
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "What age group is covered by the cited AARP research?",
+      "answers": [
+        "Adults fifty and above"
+      ],
+      "explanation": "The passage says: \"adults aged fifty and above\".",
+      "evidence": "adults aged fifty and above",
+      "category": "detail",
+      "options": [
+        "Adults fifty and above",
+        "Only teenagers",
+        "Only children"
+      ]
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "Which barrier is named besides setup and cost?",
+      "answers": [
+        "Privacy concerns"
+      ],
+      "explanation": "The passage says: \"privacy concerns, setup, cost\".",
+      "evidence": "privacy concerns, setup, cost",
+      "category": "detail",
+      "options": [
+        "Privacy concerns",
+        "Too many libraries",
+        "A lack of roads"
+      ]
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "Why begin with a learner-chosen goal?",
+      "answers": [
+        "It gives the task personal value"
+      ],
+      "explanation": "The passage says: \"goal the learner chooses\".",
+      "evidence": "goal the learner chooses",
+      "category": "detail",
+      "options": [
+        "It gives the task personal value",
+        "It shortens every course to a day",
+        "It removes all mistakes"
+      ]
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "What may work better than a long manual?",
+      "answers": [
+        "A reminder in the learner's words"
+      ],
+      "explanation": "The passage says: \"written reminder in the learner's own words\".",
+      "evidence": "written reminder in the learner's own words",
+      "category": "detail",
+      "options": [
+        "A reminder in the learner's words",
+        "Only a video advertisement",
+        "A new password"
+      ]
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "Why use a training account?",
+      "answers": [
+        "To practice without real banking details"
+      ],
+      "explanation": "The passage says: \"without entering real banking details\".",
+      "evidence": "without entering real banking details",
+      "category": "detail",
+      "options": [
+        "To practice without real banking details",
+        "To collect passwords",
+        "To replace every bank"
+      ]
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "What is wrong with asking a learner to simply trust a helper?",
+      "answers": [
+        "It may teach unsafe habits"
+      ],
+      "explanation": "The passage says: \"may teach the wrong habit\".",
+      "evidence": "may teach the wrong habit",
+      "category": "detail",
+      "options": [
+        "It may teach unsafe habits",
+        "It saves time",
+        "It improves privacy"
+      ]
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "Why may follow-up be needed later?",
+      "answers": [
+        "Interfaces change and steps are forgotten"
+      ],
+      "explanation": "The passage says: \"A button may move after an update\".",
+      "evidence": "A button may move after an update",
+      "category": "detail",
+      "options": [
+        "Interfaces change and steps are forgotten",
+        "Phones never change",
+        "Learning ends after a class"
+      ]
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "Who should remain in control of the device?",
+      "answers": [
+        "The learner"
+      ],
+      "explanation": "The passage says: \"the person remains the one using the device\".",
+      "evidence": "the person remains the one using the device",
+      "category": "detail",
+      "options": [
+        "The learner",
+        "The helper",
+        "The manufacturer"
+      ]
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What should progress measure?",
+      "answers": [
+        "Independent ability and useful purpose"
+      ],
+      "explanation": "The passage says: \"what participants can do independently\".",
+      "evidence": "what participants can do independently",
+      "category": "detail",
+      "options": [
+        "Independent ability and useful purpose",
+        "Only certificates",
+        "Only class size"
+      ]
+    }
+  ]
+}

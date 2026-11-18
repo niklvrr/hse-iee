@@ -1,0 +1,182 @@
+{
+  "id": "reading-1",
+  "title": "A website that waits for its user",
+  "text": "A. A person tries to renew a library card online. The form has pale text, small buttons and a code that disappears after a few seconds. A younger visitor may complete it without noticing any obstacle. An older visitor with reduced vision or slower hand movement may need more time. The problem is not a lack of interest in technology; it is a design that assumes every user sees and moves in the same way.\n\nB. The World Wide Web Consortium explains that many needs of older web users overlap with the needs of people with disabilities. Changes in vision can make low contrast and small text difficult. Changes in hearing can make speech with background music hard to follow. Reduced dexterity can make tiny click targets frustrating, and memory or concentration changes can make a complicated sequence easy to lose.\n\nC. These needs suggest practical choices. Clear headings help a visitor return to the right place. Larger buttons leave room for an imprecise click. Text that can be enlarged without breaking the page helps people choose a comfortable size. Captions and written instructions give another route to information carried by audio. None of these features requires a website to look childish.\n\nD. Time limits deserve special care. A payment or identity check may need a limit for security, but a site can warn users before a session expires and allow an extension when possible. If the form deletes everything after one slow step, a person may have to begin again and may give up. Saving progress and explaining errors in plain language can reduce that cost.\n\nE. Testing should include older people doing real tasks, not just a designer checking a list. A volunteer may reveal that the help link is hidden at the bottom of a long page or that a pop-up covers the button needed to continue. The team can then change the flow and test again. Accessibility standards provide a foundation; observation shows how the design works in practice.\n\nF. A good site gives people control over pace and presentation. It lets them read, correct mistakes and ask for help without feeling rushed. The same choices help many users on small screens or in noisy places. Designing for varied ability makes a public service more usable for everyone.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.w3.org/WAI/older-users/",
+    "attribution": "Original project passage informed by the linked source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "What makes the library form hard for some users?",
+      "answers": [
+        "Pale text and small buttons"
+      ],
+      "explanation": "The passage says: \"pale text, small buttons\".",
+      "evidence": "pale text, small buttons",
+      "category": "detail",
+      "options": [
+        "Pale text and small buttons",
+        "Too many books",
+        "A large screen"
+      ]
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "What does W3C say about older users' needs?",
+      "answers": [
+        "They overlap with disability access needs"
+      ],
+      "explanation": "The passage says: \"overlap with the needs of people with disabilities\".",
+      "evidence": "overlap with the needs of people with disabilities",
+      "category": "detail",
+      "options": [
+        "They overlap with disability access needs",
+        "They are unrelated to accessibility",
+        "They require separate internet"
+      ]
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "What can low contrast make difficult?",
+      "answers": [
+        "Reading text"
+      ],
+      "explanation": "The passage says: \"low contrast and small text difficult\".",
+      "evidence": "low contrast and small text difficult",
+      "category": "detail",
+      "options": [
+        "Reading text",
+        "Hearing audio",
+        "Moving a mouse"
+      ]
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "What may reduced dexterity affect?",
+      "answers": [
+        "Clicking small targets"
+      ],
+      "explanation": "The passage says: \"tiny click targets frustrating\".",
+      "evidence": "tiny click targets frustrating",
+      "category": "detail",
+      "options": [
+        "Clicking small targets",
+        "Understanding a map",
+        "Hearing music"
+      ]
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "What provides another route to spoken information?",
+      "answers": [
+        "Captions and written instructions"
+      ],
+      "explanation": "The passage says: \"Captions and written instructions\".",
+      "evidence": "Captions and written instructions",
+      "category": "detail",
+      "options": [
+        "Captions and written instructions",
+        "A smaller button",
+        "A shorter timeout"
+      ]
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "How can a site handle necessary time limits better?",
+      "answers": [
+        "Warn and allow extension"
+      ],
+      "explanation": "The passage says: \"warn users before a session expires\".",
+      "evidence": "warn users before a session expires",
+      "category": "detail",
+      "options": [
+        "Warn and allow extension",
+        "Delete work without warning",
+        "Remove all forms"
+      ]
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "What can reduce the cost of a form error?",
+      "answers": [
+        "Saved progress and plain explanations"
+      ],
+      "explanation": "The passage says: \"Saving progress and explaining errors\".",
+      "evidence": "Saving progress and explaining errors",
+      "category": "detail",
+      "options": [
+        "Saved progress and plain explanations",
+        "More pop-ups",
+        "More hidden links"
+      ]
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "Why test real tasks with older users?",
+      "answers": [
+        "To find practical obstacles"
+      ],
+      "explanation": "The passage says: \"older people doing real tasks\".",
+      "evidence": "older people doing real tasks",
+      "category": "detail",
+      "options": [
+        "To find practical obstacles",
+        "To replace all standards",
+        "To measure typing speed only"
+      ]
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "What do standards provide?",
+      "answers": [
+        "A foundation"
+      ],
+      "explanation": "The passage says: \"Accessibility standards provide a foundation\".",
+      "evidence": "Accessibility standards provide a foundation",
+      "category": "detail",
+      "options": [
+        "A foundation",
+        "A complete substitute for observation",
+        "Only color choices"
+      ]
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What should a public site let users control?",
+      "answers": [
+        "Pace and presentation"
+      ],
+      "explanation": "The passage says: \"control over pace and presentation\".",
+      "evidence": "control over pace and presentation",
+      "category": "detail",
+      "options": [
+        "Pace and presentation",
+        "Only the logo",
+        "Other people's accounts"
+      ]
+    }
+  ]
+}

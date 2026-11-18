@@ -1,0 +1,182 @@
+{
+  "id": "reading-1",
+  "title": "Art outside the gallery door",
+  "text": "A. A mosaic in a subway station can be seen by thousands of people who never planned to visit an art museum. Public art reaches people during ordinary journeys. Its location is part of the work: the same image may mean something different at a school entrance, a hospital courtyard or a bridge. A good commission begins with questions about the site and its users rather than a search for an empty wall.\n\nB. New York City's Percent for Art programme places work in public sites outside traditional galleries. Its projects can use painting, mosaic, glass, textiles or sculpture, and some are built into architecture or infrastructure. This variety matters because a work need not be a separate statue. A pattern in a floor can shape the way a space feels, while a glass panel can change with the light.\n\nC. Site-specific work must still serve the practical purpose of a place. A busy station needs clear routes and signs; a sculpture should not block them. A school may have children who touch surfaces and run close to them. Materials, edges and placement need to be considered alongside artistic ideas. The artist and the people responsible for the building should solve these questions together.\n\nD. Community discussion can improve a proposal, but it should not be reduced to asking whether residents 'like' a sketch. People may have knowledge about a place's history or about who uses it at night. They can point to a route that must stay open or a story the proposal overlooks. The artist can explain the choices and change parts of the plan without making the work a simple vote on taste.\n\nE. Public art is exposed to weather, cleaning and daily wear. A material that looks striking in a studio may fade outdoors. A plan should say who will inspect it, how damage will be repaired and how the artist's intention will be respected. The price of creating a work is only part of its lifetime cost.\n\nF. A public work succeeds when people can encounter it safely and understand its relationship to the place. It may invite delight, memory or disagreement. Its purpose is not to make every passer-by agree, but to give a shared space more meaning without making that space harder to use.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.nyc.gov/site/dclapercentforart/about/about.page",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "Why can public art reach new audiences?",
+      "answers": [
+        "It appears on ordinary journeys"
+      ],
+      "explanation": "The passage says: \"during ordinary journeys\".",
+      "evidence": "during ordinary journeys",
+      "category": "detail",
+      "options": [
+        "It appears on ordinary journeys",
+        "It is always free online",
+        "It replaces schools"
+      ]
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "Where does NYC's programme place work?",
+      "answers": [
+        "Public sites outside galleries"
+      ],
+      "explanation": "The passage says: \"public sites outside traditional galleries\".",
+      "evidence": "public sites outside traditional galleries",
+      "category": "detail",
+      "options": [
+        "Public sites outside galleries",
+        "Only private homes",
+        "Only online stores"
+      ]
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "Which medium can be used for a public project?",
+      "answers": [
+        "Mosaic"
+      ],
+      "explanation": "The passage says: \"painting, mosaic, glass\".",
+      "evidence": "painting, mosaic, glass",
+      "category": "detail",
+      "options": [
+        "Mosaic",
+        "Only bronze",
+        "Only oil paint"
+      ]
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "Must public art be a separate statue?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says: \"need not be a separate statue\".",
+      "evidence": "need not be a separate statue",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes",
+        "Only in parks"
+      ]
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "Why must a station artwork respect routes?",
+      "answers": [
+        "People need to move and read signs"
+      ],
+      "explanation": "The passage says: \"clear routes and signs\".",
+      "evidence": "clear routes and signs",
+      "category": "detail",
+      "options": [
+        "People need to move and read signs",
+        "Stations are empty",
+        "Art cannot be touched"
+      ]
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "What can residents contribute beyond taste?",
+      "answers": [
+        "Knowledge of site history and use"
+      ],
+      "explanation": "The passage says: \"knowledge about a place's history\".",
+      "evidence": "knowledge about a place's history",
+      "category": "detail",
+      "options": [
+        "Knowledge of site history and use",
+        "Only a popularity vote",
+        "Only ticket sales"
+      ]
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "What should an artist explain in discussion?",
+      "answers": [
+        "Design choices"
+      ],
+      "explanation": "The passage says: \"explain the choices\".",
+      "evidence": "explain the choices",
+      "category": "detail",
+      "options": [
+        "Design choices",
+        "Only their fee",
+        "Only a color code"
+      ]
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "What can happen to materials outdoors?",
+      "answers": [
+        "They may fade or wear"
+      ],
+      "explanation": "The passage says: \"may fade outdoors\".",
+      "evidence": "may fade outdoors",
+      "category": "detail",
+      "options": [
+        "They may fade or wear",
+        "They never change",
+        "They become cheaper"
+      ]
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "What should a maintenance plan name?",
+      "answers": [
+        "Who inspects and repairs"
+      ],
+      "explanation": "The passage says: \"who will inspect it, how damage will be repaired\".",
+      "evidence": "who will inspect it, how damage will be repaired",
+      "category": "detail",
+      "options": [
+        "Who inspects and repairs",
+        "Only opening guests",
+        "Only gallery hours"
+      ]
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "Can successful public art invite disagreement?",
+      "answers": [
+        "Yes"
+      ],
+      "explanation": "The passage says: \"It may invite delight, memory or disagreement\".",
+      "evidence": "It may invite delight, memory or disagreement",
+      "category": "detail",
+      "options": [
+        "Yes",
+        "No",
+        "Only in museums"
+      ]
+    }
+  ]
+}

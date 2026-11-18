@@ -1,0 +1,182 @@
+{
+  "id": "reading-3",
+  "title": "A crossing is part of the cycle route",
+  "text": "A. A city marks a cycle path along a river, but most homes lie on the other side of a wide road. To reach the path, riders must cross several lanes of traffic. The path itself may be pleasant, yet its entrance is a barrier. Planning for bicycle safety means looking at the connection between a route and the places people start and finish their journeys.\n\nB. The United States Centers for Disease Control and Prevention notes that road engineering measures, including bike lanes, can improve cyclist safety. An engineer may study vehicle speeds, turning movements and visibility at the crossing. A line on a map cannot reveal whether a driver can see a small cyclist waiting behind parked cars. An on-site visit at busy times can expose such details.\n\nC. A safe crossing can use several elements. A clear waiting area gives riders a place to stop; a signal can separate conflicting movements; a raised crossing can encourage slower vehicle speeds. The right choice depends on the road and its users. A design that works near a quiet park might fail beside a busy station with buses and delivery vehicles.\n\nD. People do not all ride at the same speed. A child may need longer to cross than an experienced adult. A person using an adapted cycle may require more space to turn. If a signal changes too quickly, the crossing may be technically present but practically unusable. Designers can test it with a range of riders before calling the project complete.\n\nE. Safety data should include near misses and avoidance, not only recorded collisions. If people refuse to use a crossing because it feels unsafe, there may be few crashes precisely because few riders attempt it. Counting only crashes can therefore reward a route that people avoid. Interviews and observations can reveal the hidden demand.\n\nF. A cycle route succeeds when its connections work. A pleasant middle section cannot compensate for a hazardous beginning. A city should examine crossings, turns and access points as carefully as the length of protected path it builds.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.cdc.gov/pedestrian-bike-safety/about/bicycle-safety.html",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "What makes the riverside path hard to reach?",
+      "answers": [
+        "A wide road crossing"
+      ],
+      "explanation": "The passage says: \"cross several lanes of traffic\".",
+      "evidence": "cross several lanes of traffic",
+      "category": "detail",
+      "options": [
+        "A wide road crossing",
+        "Its surface color",
+        "A lack of water"
+      ]
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "What must planners examine besides the path?",
+      "answers": [
+        "Journey connections"
+      ],
+      "explanation": "The passage says: \"places people start and finish\".",
+      "evidence": "places people start and finish",
+      "category": "detail",
+      "options": [
+        "Journey connections",
+        "Only the river",
+        "Only ticket prices"
+      ]
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "What road measures can improve cyclist safety?",
+      "answers": [
+        "Bike lanes and engineering"
+      ],
+      "explanation": "The passage says: \"road engineering measures, including bike lanes\".",
+      "evidence": "road engineering measures, including bike lanes",
+      "category": "detail",
+      "options": [
+        "Bike lanes and engineering",
+        "Only signs",
+        "Only helmets"
+      ]
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "Why visit a crossing at busy times?",
+      "answers": [
+        "To see visibility and traffic conditions"
+      ],
+      "explanation": "The passage says: \"on-site visit at busy times\".",
+      "evidence": "on-site visit at busy times",
+      "category": "detail",
+      "options": [
+        "To see visibility and traffic conditions",
+        "To count trees only",
+        "To choose a logo"
+      ]
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "What can a clear waiting area provide?",
+      "answers": [
+        "A place to stop"
+      ],
+      "explanation": "The passage says: \"a place to stop\".",
+      "evidence": "a place to stop",
+      "category": "detail",
+      "options": [
+        "A place to stop",
+        "A shorter river",
+        "A parking garage"
+      ]
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "What can a raised crossing encourage?",
+      "answers": [
+        "Lower vehicle speed"
+      ],
+      "explanation": "The passage says: \"slower vehicle speeds\".",
+      "evidence": "slower vehicle speeds",
+      "category": "detail",
+      "options": [
+        "Lower vehicle speed",
+        "More traffic lanes",
+        "Faster buses"
+      ]
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "Who may need more crossing time?",
+      "answers": [
+        "A child"
+      ],
+      "explanation": "The passage says: \"A child may need longer to cross\".",
+      "evidence": "A child may need longer to cross",
+      "category": "detail",
+      "options": [
+        "A child",
+        "Only drivers",
+        "No cyclist"
+      ]
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "Why test with varied riders?",
+      "answers": [
+        "Needs differ by rider"
+      ],
+      "explanation": "The passage says: \"range of riders\".",
+      "evidence": "range of riders",
+      "category": "detail",
+      "options": [
+        "Needs differ by rider",
+        "Everyone rides identically",
+        "Signals never change"
+      ]
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "Why can crash counts be misleading?",
+      "answers": [
+        "People may avoid the route"
+      ],
+      "explanation": "The passage says: \"few crashes precisely because few riders attempt it\".",
+      "evidence": "few crashes precisely because few riders attempt it",
+      "category": "detail",
+      "options": [
+        "People may avoid the route",
+        "Every near miss is recorded",
+        "They include all trips"
+      ]
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What cannot a pleasant middle section compensate for?",
+      "answers": [
+        "A dangerous beginning"
+      ],
+      "explanation": "The passage says: \"hazardous beginning\".",
+      "evidence": "hazardous beginning",
+      "category": "detail",
+      "options": [
+        "A dangerous beginning",
+        "A good crossing",
+        "A clear signal"
+      ]
+    }
+  ]
+}
