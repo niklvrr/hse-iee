@@ -1,11 +1,12 @@
 import {createHash} from 'node:crypto';
-import {writeFile,unlink} from 'node:fs/promises';
+import {readFile,unlink} from 'node:fs/promises';
+import {execFileSync} from 'node:child_process';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 
 const urls=[
-  'https://voa-audio.voanews.eu/vle/2021/11/10/588df77e-7de2-4084-810c-938d77f70db8_hq.mp3?download=1',
-  'https://voa-audio.voanews.eu/vle/2023/03/30/01000000-0a00-0242-d99b-08db3166dc94_hq.mp3?download=1',
+  'https://voa-audio.voanews.eu/vle/2021/11/10/588df77e-7de2-4084-810c-938d77f70db8.mp3?download=1',
+  'https://voa-audio.voanews.eu/vle/2023/03/30/01000000-0a00-0242-d99b-08db3166dc94.mp3?download=1',
   'https://voa-audio.voanews.eu/vle/2014/12/09/bcf34e38-5d95-4711-8086-e19fd6d112f4.mp3?download=1',
 ];
 
@@ -37,10 +38,8 @@ function mp3Duration(bytes){
 for(const [index,url] of urls.entries()){
   const file=join(tmpdir(),`exam-13-listening-${index+1}.mp3`);
   try{
-    const response=await fetch(url,{signal:AbortSignal.timeout(30000)});
-    if(!response.ok)throw new Error(`HTTP ${response.status}`);
-    const bytes=Buffer.from(await response.arrayBuffer());
-    await writeFile(file,bytes);
+    execFileSync('curl',['--fail','--location','--retry','2','--retry-all-errors','--connect-timeout','15','--max-time','75','--silent','--show-error','--output',file,url],{timeout:180000});
+    const bytes=await readFile(file);
     const sha256=createHash('sha256').update(bytes).digest('hex');
     const {duration,frames}=mp3Duration(bytes);
     console.log(`exam-13-listening-${index+1} sha256=${sha256} duration=${duration} frames=${frames} bytes=${bytes.length}`);
