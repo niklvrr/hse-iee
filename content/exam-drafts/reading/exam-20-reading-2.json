@@ -1,0 +1,182 @@
+{
+  "id": "reading-2",
+  "title": "A digital copy has its own limits",
+  "text": "A. A museum scans a handwritten diary and puts an image online. Suddenly a researcher on another continent can read a page that previously required a journey. Digitization can widen access, but the image is not the original object. It may hide the thickness of the paper, a note on the reverse or a detail beyond the camera's frame. A useful digital record explains what was captured and what remains uncertain.\n\nB. Smithsonian Archives describes creating high-resolution digital surrogates and separate access versions for public use. A preservation master can be larger and more carefully controlled than the copy a visitor downloads. This separation helps staff keep a strong record while giving people a practical file. It also means that a small image on a website should not be mistaken for the best available evidence.\n\nC. Scanning itself can affect fragile material. Light and handling may add wear to an old page. Staff need to decide whether the benefit of a new image justifies the risk and how to handle the object safely. Some items may be photographed only once with special support; others may be too delicate for immediate digitization. The goal is not simply to maximize the number of images produced in a day.\n\nD. Searchability depends on description. A file named only with a number may be invisible to someone looking for a person's name or a place. Cataloguers can add dates, subjects and context, and they should note where a description is uncertain. Automatic text recognition can help with printed pages, but handwriting may require human correction. A searchable mistake can spread quickly when copied into other records.\n\nE. Rights and privacy also need attention. A public institution may own a physical document without owning every right to reproduce its contents. A diary can mention living people or sensitive details. Staff need policies for what can be shown openly, what requires a request and what should remain restricted for now. These decisions should be explained rather than hidden behind a broken link.\n\nF. A digital collection is useful when images, descriptions and access rules work together. It can bring distant visitors closer to a museum's holdings while reminding them that an image is a representation. The original object still needs care, and the record still needs people who can answer questions about it.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://siarchives.si.edu/what-we-do/digital-curation/digitizing-collections",
+    "attribution": "Original project passage informed by the linked source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "What can an online diary image make possible?",
+      "answers": [
+        "Remote reading"
+      ],
+      "explanation": "The passage says: \"a researcher on another continent can read\".",
+      "evidence": "a researcher on another continent can read",
+      "category": "detail",
+      "options": [
+        "Remote reading",
+        "Restoring missing pages",
+        "Changing the original"
+      ]
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "Why is the image not the full object?",
+      "answers": [
+        "Physical details may be hidden"
+      ],
+      "explanation": "The passage says: \"may hide the thickness of the paper\".",
+      "evidence": "may hide the thickness of the paper",
+      "category": "detail",
+      "options": [
+        "Physical details may be hidden",
+        "It is always inaccurate",
+        "It replaces preservation"
+      ]
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "What does Smithsonian Archives create?",
+      "answers": [
+        "High-resolution digital surrogates"
+      ],
+      "explanation": "The passage says: \"high-resolution digital surrogates\".",
+      "evidence": "high-resolution digital surrogates",
+      "category": "detail",
+      "options": [
+        "High-resolution digital surrogates",
+        "Only paper posters",
+        "Only audio tours"
+      ]
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "Why have separate access versions?",
+      "answers": [
+        "To provide practical public files"
+      ],
+      "explanation": "The passage says: \"separate access versions for public use\".",
+      "evidence": "separate access versions for public use",
+      "category": "detail",
+      "options": [
+        "To provide practical public files",
+        "To avoid any record",
+        "To erase originals"
+      ]
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "What can scanning do to fragile material?",
+      "answers": [
+        "Add wear"
+      ],
+      "explanation": "The passage says: \"Light and handling may add wear\".",
+      "evidence": "Light and handling may add wear",
+      "category": "detail",
+      "options": [
+        "Add wear",
+        "Repair all damage",
+        "Remove ink safely"
+      ]
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "What can make a file hard to find?",
+      "answers": [
+        "A number-only filename"
+      ],
+      "explanation": "The passage says: \"file named only with a number\".",
+      "evidence": "file named only with a number",
+      "category": "detail",
+      "options": [
+        "A number-only filename",
+        "A clear subject label",
+        "A date"
+      ]
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "Why might automatic text recognition need correction?",
+      "answers": [
+        "Handwriting can be difficult"
+      ],
+      "explanation": "The passage says: \"handwriting may require human correction\".",
+      "evidence": "handwriting may require human correction",
+      "category": "detail",
+      "options": [
+        "Handwriting can be difficult",
+        "It cannot read print",
+        "It changes rights"
+      ]
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "Does owning a physical document settle all rights?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says: \"without owning every right to reproduce\".",
+      "evidence": "without owning every right to reproduce",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes",
+        "Only for diaries"
+      ]
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "What may a diary contain?",
+      "answers": [
+        "Sensitive details about people"
+      ],
+      "explanation": "The passage says: \"sensitive details\".",
+      "evidence": "sensitive details",
+      "category": "detail",
+      "options": [
+        "Sensitive details about people",
+        "Only public laws",
+        "Only prices"
+      ]
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What still needs care after digitization?",
+      "answers": [
+        "The original object"
+      ],
+      "explanation": "The passage says: \"original object still needs care\".",
+      "evidence": "original object still needs care",
+      "category": "detail",
+      "options": [
+        "The original object",
+        "Only the website logo",
+        "Only visitor counts"
+      ]
+    }
+  ]
+}

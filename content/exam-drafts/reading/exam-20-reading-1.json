@@ -1,0 +1,182 @@
+{
+  "id": "reading-1",
+  "title": "More than a room of objects",
+  "text": "A. A visitor may think a museum is simply a place where old objects are displayed. That view leaves out much of the work that makes a display possible. Staff research an object's history, conserve fragile materials and decide how to explain competing interpretations. They also ask whose story has been told and whose has been overlooked. A public museum is therefore not just a storage room with tickets.\n\nB. In 2022 the International Council of Museums adopted a definition that describes museums as permanent, not-for-profit institutions serving society. It includes research, collection, conservation, interpretation and exhibition of tangible and intangible heritage. 'Intangible' heritage may include practices, knowledge and expressions that cannot be placed in a glass case. The definition also stresses public access, inclusion and participation by communities.\n\nC. Those ideas can change a local exhibition. A museum planning a display about fishing might show boats and tools, but also record the knowledge of people who still use them. Fishers could explain how conditions on the water changed, while conservators describe what can safely be shown. The display then connects objects with living experience rather than treating a community as a subject that cannot speak for itself.\n\nD. Access has more than one meaning. A low ticket price helps some visitors, but a person may also need a step-free entrance, a clear label, a place to sit or opening hours that fit work. A visitor who cannot understand the language of the labels may be physically inside the building but excluded from its story. Museums can test different ways of presenting information with the people they hope to welcome.\n\nE. Participation is not the same as asking for a single comment at the end. A community partner may help choose questions, review descriptions and decide how sensitive material should be handled. This can take time and can lead to disagreement. The museum still has professional responsibilities, but listening early can prevent a polished exhibition from repeating an old error.\n\nF. The value of a museum is not fully measured by attendance. Visitor numbers reveal demand and help with budgets. They do not tell us whether people learned, felt represented or could challenge an explanation. A museum in the service of society needs to examine both its collections and the relationships it builds around them.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://icom.museum/en/resources/standards-guidelines/museum-definition/",
+    "attribution": "Original project passage informed by the linked source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "What work happens before objects are displayed?",
+      "answers": [
+        "Research and conservation"
+      ],
+      "explanation": "The passage says: \"research an object's history, conserve fragile materials\".",
+      "evidence": "research an object's history, conserve fragile materials",
+      "category": "detail",
+      "options": [
+        "Research and conservation",
+        "Only ticket printing",
+        "Only advertising"
+      ]
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "When did ICOM adopt the cited definition?",
+      "answers": [
+        "2022"
+      ],
+      "explanation": "The passage says: \"In 2022 the International Council of Museums\".",
+      "evidence": "In 2022 the International Council of Museums",
+      "category": "detail",
+      "options": [
+        "2022",
+        "2012",
+        "2026"
+      ]
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "What kind of institution does the definition describe?",
+      "answers": [
+        "Permanent and not-for-profit"
+      ],
+      "explanation": "The passage says: \"permanent, not-for-profit institutions\".",
+      "evidence": "permanent, not-for-profit institutions",
+      "category": "detail",
+      "options": [
+        "Permanent and not-for-profit",
+        "Temporary and commercial",
+        "Private and closed"
+      ]
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "What is an example of intangible heritage?",
+      "answers": [
+        "Knowledge or practices"
+      ],
+      "explanation": "The passage says: \"practices, knowledge and expressions\".",
+      "evidence": "practices, knowledge and expressions",
+      "category": "detail",
+      "options": [
+        "Knowledge or practices",
+        "Only glass cases",
+        "Only stone tools"
+      ]
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "How could fishers contribute to an exhibition?",
+      "answers": [
+        "Explain lived changes"
+      ],
+      "explanation": "The passage says: \"explain how conditions on the water changed\".",
+      "evidence": "explain how conditions on the water changed",
+      "category": "detail",
+      "options": [
+        "Explain lived changes",
+        "Replace conservators",
+        "Set ticket prices only"
+      ]
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "Why is a low ticket price not sufficient for access?",
+      "answers": [
+        "Other barriers remain"
+      ],
+      "explanation": "The passage says: \"Access has more than one meaning\".",
+      "evidence": "Access has more than one meaning",
+      "category": "detail",
+      "options": [
+        "Other barriers remain",
+        "Every visitor pays the same",
+        "Museums need no labels"
+      ]
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "How can a visitor be inside yet excluded?",
+      "answers": [
+        "They cannot understand the labels"
+      ],
+      "explanation": "The passage says: \"excluded from its story\".",
+      "evidence": "excluded from its story",
+      "category": "detail",
+      "options": [
+        "They cannot understand the labels",
+        "They arrived early",
+        "They saw too many objects"
+      ]
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "When should community partners be heard?",
+      "answers": [
+        "Early in planning"
+      ],
+      "explanation": "The passage says: \"listening early\".",
+      "evidence": "listening early",
+      "category": "detail",
+      "options": [
+        "Early in planning",
+        "Only after opening",
+        "Never"
+      ]
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "Can participation lead to disagreement?",
+      "answers": [
+        "Yes"
+      ],
+      "explanation": "The passage says: \"can lead to disagreement\".",
+      "evidence": "can lead to disagreement",
+      "category": "detail",
+      "options": [
+        "Yes",
+        "No",
+        "Only about prices"
+      ]
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What do attendance figures fail to show?",
+      "answers": [
+        "Whether visitors learned or felt represented"
+      ],
+      "explanation": "The passage says: \"whether people learned, felt represented\".",
+      "evidence": "whether people learned, felt represented",
+      "category": "detail",
+      "options": [
+        "Whether visitors learned or felt represented",
+        "The number of visitors",
+        "Ticket sales"
+      ]
+    }
+  ]
+}

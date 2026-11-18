@@ -1,0 +1,182 @@
+{
+  "id": "reading-3",
+  "title": "A museum plan for a bad day",
+  "text": "A. A small museum stores objects near a river. On an ordinary day, staff focus on visitors and school groups. During a flood warning, they may have only hours to move vulnerable items. A plan written after the water arrives is too late. Preparing for an emergency means knowing which objects are most at risk, who can act and where the collection can go.\n\nB. UNESCO notes that museums face risks from disasters, conflict, illicit trafficking and threats to digital resources. These risks differ. A flood can damage paper and fabric; a cyberattack can make catalog records unavailable even when the objects are safe. A useful plan lists likely hazards separately and then looks for shared needs, such as reliable contact information and copies of essential records.\n\nC. A collection inventory is the starting point. Staff need to know what exists, where it is stored and how it can be handled. A photograph and a location code can help identify an object after a hurried move. If the inventory is kept only on one computer inside the building, the team may lose it at the moment it is most needed. Secure copies in another location can reduce that risk.\n\nD. People need practice. A written instruction to move a heavy case may fail if nobody knows how many people are required or which door will fit it. A short exercise can reveal that the emergency exit is blocked or that the storage key is held by someone who is away. The team can then improve the plan before a real event tests it.\n\nE. Not every object can be moved. Staff may need to choose which items are most fragile or difficult to replace, and how to protect those left in place. The decision should be made with conservators and community partners where possible. A rushed choice made without context can harm both the collection and the trust of people connected to it.\n\nF. Preparedness does not promise that no loss will occur. It gives a museum a better chance to protect objects, records and people. After an event, the team should document what happened and update the plan. A museum that learns from a drill or a near miss is better prepared for the next warning.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.unesco.org/en/node/66525",
+    "attribution": "Original project passage informed by the linked source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "Why must a flood plan be written in advance?",
+      "answers": [
+        "There may be only hours to act"
+      ],
+      "explanation": "The passage says: \"only hours to move vulnerable items\".",
+      "evidence": "only hours to move vulnerable items",
+      "category": "detail",
+      "options": [
+        "There may be only hours to act",
+        "The river never rises",
+        "Objects cannot move"
+      ]
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "Which digital risk does UNESCO mention?",
+      "answers": [
+        "Cyberattacks"
+      ],
+      "explanation": "The passage says: \"threats to digital resources\".",
+      "evidence": "threats to digital resources",
+      "category": "detail",
+      "options": [
+        "Cyberattacks",
+        "Only broken cameras",
+        "Only old software"
+      ]
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "How can a flood affect a collection?",
+      "answers": [
+        "Damage paper and fabric"
+      ],
+      "explanation": "The passage says: \"damage paper and fabric\".",
+      "evidence": "damage paper and fabric",
+      "category": "detail",
+      "options": [
+        "Damage paper and fabric",
+        "Erase only online passwords",
+        "Increase visitor numbers"
+      ]
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "What should a collection inventory record?",
+      "answers": [
+        "Objects and locations"
+      ],
+      "explanation": "The passage says: \"what exists, where it is stored\".",
+      "evidence": "what exists, where it is stored",
+      "category": "detail",
+      "options": [
+        "Objects and locations",
+        "Only ticket prices",
+        "Only staff shifts"
+      ]
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "Why keep inventory copies elsewhere?",
+      "answers": [
+        "The building copy may be lost"
+      ],
+      "explanation": "The passage says: \"Secure copies in another location\".",
+      "evidence": "Secure copies in another location",
+      "category": "detail",
+      "options": [
+        "The building copy may be lost",
+        "To sell the collection",
+        "To avoid cataloguing"
+      ]
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "What can a drill reveal?",
+      "answers": [
+        "Blocked exits or missing keys"
+      ],
+      "explanation": "The passage says: \"emergency exit is blocked\".",
+      "evidence": "emergency exit is blocked",
+      "category": "detail",
+      "options": [
+        "Blocked exits or missing keys",
+        "Only future attendance",
+        "The age of every object"
+      ]
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "Can every object always be moved?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says: \"Not every object can be moved\".",
+      "evidence": "Not every object can be moved",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes",
+        "Only during summer"
+      ]
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "Who can help decide priorities?",
+      "answers": [
+        "Conservators and community partners"
+      ],
+      "explanation": "The passage says: \"conservators and community partners\".",
+      "evidence": "conservators and community partners",
+      "category": "detail",
+      "options": [
+        "Conservators and community partners",
+        "Only ticket sellers",
+        "Only tourists"
+      ]
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "Does preparedness guarantee no loss?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says: \"does not promise that no loss will occur\".",
+      "evidence": "does not promise that no loss will occur",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes",
+        "Only for paper"
+      ]
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What should a team do after an event?",
+      "answers": [
+        "Document and update the plan"
+      ],
+      "explanation": "The passage says: \"document what happened and update the plan\".",
+      "evidence": "document what happened and update the plan",
+      "category": "detail",
+      "options": [
+        "Document and update the plan",
+        "Discard all records",
+        "Stop training"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": "reading-2",
+  "title": "A free course is not necessarily open",
+  "text": "A. Someone finds a free online lesson and wants to translate it for a local study group. The video can be watched without payment, but the conditions for copying or changing it are unclear. Free access and permission to adapt are different. A teacher who can view a diagram may still be unable to put a translated version in a new workbook. Before reusing a lesson, the teacher needs to know what its license allows.\n\nB. UNESCO defines open educational resources as teaching, learning and research materials in the public domain or released under an open license. Such a license permits access, reuse, adaptation and redistribution without a fee, while respecting the creator's rights. The exact conditions can vary. Some licenses require credit or require a new version to use the same terms. Reading the license is therefore part of using the resource responsibly.\n\nC. Adaptation matters for adult learners. A general lesson on budgeting might use prices and banking terms unfamiliar in another country. A teacher could replace the examples while keeping the underlying method. Captions or a written transcript could help a learner who cannot follow the audio. If the license permits these changes, one resource can serve more people without asking every teacher to start from an empty page.\n\nD. Openness does not guarantee quality. A freely reusable lesson may contain an outdated statistic, a confusing explanation or an exercise with no answer key. A teacher still needs to check the facts and test whether the task fits the learners. Sharing a corrected version can help others, but the new version should state what was changed and when. That record makes later updates easier.\n\nE. Technology can create another barrier. A lesson may have an open license but require a large download that a learner cannot afford. A format that works only in one application may be difficult to reuse. Providing a small file and an editable version makes the permission practical. A license written on a page cannot by itself overcome a weak connection.\n\nF. UNESCO's recommendation on open educational resources was adopted in 2019. Its purpose extends beyond putting files online. It asks educators and institutions to make resources that people can legally and practically use, adapt and share. For a student, this may mean a lesson in a familiar language and format. For a teacher, it means a clear route from viewing a resource to improving it.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.unesco.org/en/open-educational-resources",
+    "attribution": "Original project passage informed by the linked source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "Why may a free lesson still be hard to translate legally?",
+      "answers": [
+        "Adaptation permission is unclear"
+      ],
+      "explanation": "The passage says: \"conditions for copying or changing it are unclear\".",
+      "evidence": "conditions for copying or changing it are unclear",
+      "category": "detail",
+      "options": [
+        "Adaptation permission is unclear",
+        "It is always printed",
+        "It has no learners"
+      ]
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "What kinds of materials can be OER under UNESCO's definition?",
+      "answers": [
+        "Public-domain or openly licensed materials"
+      ],
+      "explanation": "The passage says: \"public domain or released under an open license\".",
+      "evidence": "public domain or released under an open license",
+      "category": "detail",
+      "options": [
+        "Public-domain or openly licensed materials",
+        "Any paid course",
+        "Only live lectures"
+      ]
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "Which activity does an open license permit?",
+      "answers": [
+        "Redistribution"
+      ],
+      "explanation": "The passage says: \"redistribution\".",
+      "evidence": "redistribution",
+      "category": "detail",
+      "options": [
+        "Redistribution",
+        "Hiding the creator",
+        "Automatic certification"
+      ]
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "What may a license require even when reuse is allowed?",
+      "answers": [
+        "Credit to the creator"
+      ],
+      "explanation": "The passage says: \"Some licenses require credit\".",
+      "evidence": "Some licenses require credit",
+      "category": "detail",
+      "options": [
+        "Credit to the creator",
+        "A payment to every learner",
+        "A closed network"
+      ]
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "Why might a budgeting lesson need new examples?",
+      "answers": [
+        "Local terms can differ"
+      ],
+      "explanation": "The passage says: \"banking terms unfamiliar in another country\".",
+      "evidence": "banking terms unfamiliar in another country",
+      "category": "detail",
+      "options": [
+        "Local terms can differ",
+        "All prices are identical",
+        "Adults never budget"
+      ]
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "What could help someone who cannot follow a video's audio?",
+      "answers": [
+        "Captions or a transcript"
+      ],
+      "explanation": "The passage says: \"Captions or a written transcript\".",
+      "evidence": "Captions or a written transcript",
+      "category": "detail",
+      "options": [
+        "Captions or a transcript",
+        "A louder fee",
+        "A shorter license"
+      ]
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "Does an open license prove a lesson is accurate?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says: \"Openness does not guarantee quality\".",
+      "evidence": "Openness does not guarantee quality",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes",
+        "Only for videos"
+      ]
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "What should a corrected version record?",
+      "answers": [
+        "Changes and date"
+      ],
+      "explanation": "The passage says: \"state what was changed and when\".",
+      "evidence": "state what was changed and when",
+      "category": "detail",
+      "options": [
+        "Changes and date",
+        "Only the file size",
+        "Only the number of views"
+      ]
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "What practical barrier can remain despite an open license?",
+      "answers": [
+        "Large downloads"
+      ],
+      "explanation": "The passage says: \"require a large download\".",
+      "evidence": "require a large download",
+      "category": "detail",
+      "options": [
+        "Large downloads",
+        "Permission to reuse",
+        "A clear transcript"
+      ]
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "When was UNESCO's OER recommendation adopted?",
+      "answers": [
+        "2019"
+      ],
+      "explanation": "The passage says: \"adopted in 2019\".",
+      "evidence": "adopted in 2019",
+      "category": "detail",
+      "options": [
+        "2019",
+        "2009",
+        "2026"
+      ]
+    }
+  ]
+}

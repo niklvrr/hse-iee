@@ -1,0 +1,182 @@
+{
+  "id": "reading-3",
+  "title": "What raised beds can and cannot do",
+  "text": "A. Raised beds are often presented as a simple answer to contaminated city soil. They can help by placing clean growing material above the ground, but their design matters. A bed that is too shallow for the chosen crop, or that mixes with the original soil during maintenance, may not provide the protection gardeners expect. Understanding the route of exposure is as important as buying wood and compost.\n\nB. The United States Environmental Protection Agency advises gardeners to consider soil lead and to use practices that reduce contact with contaminated dirt. Lead can enter a garden through old paint, past industrial activity or traffic-related dust. People may swallow soil accidentally from unwashed hands or food. The aim is therefore to limit contact with soil as well as to choose where plants grow.\n\nC. Clean soil in a raised bed should sit above a visible barrier when the underlying ground is a concern. Containers provide another option. Mulch can cover bare ground and reduce dust that might land on leaves. Gardeners should wash hands, tools and produce after working. Children need particular care because they may play directly on the ground or put dirty fingers in their mouths.\n\nD. Testing should guide the response. If a test shows a problem, the group can ask a local health or agricultural service how to interpret the result. Different levels may call for different actions. It is risky to treat every plot as identical or to assume that the absence of a factory today proves the soil has always been clean.\n\nE. These precautions do not mean that city growing must stop. They help people choose safer methods. A group might move food crops into containers, keep ornamental plants in the old ground and lay a path over exposed soil. The choice depends on the test results, available space and who uses the site.\n\nF. A good garden plan remains open to revision. Beds need fresh material, barriers can wear out and dust may return. The group should document what soil it brought in, where beds sit and how they are maintained. Raised beds are a useful tool, but safety comes from a set of decisions that continue after planting day.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.epa.gov/lead/healthy-gardening-practices-reduce-exposure-lead-contaminated-soil",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "Why can a poorly designed raised bed disappoint?",
+      "answers": [
+        "It may mix with old soil"
+      ],
+      "explanation": "The passage says: \"mixes with the original soil\".",
+      "evidence": "mixes with the original soil",
+      "category": "detail",
+      "options": [
+        "It may mix with old soil",
+        "It always blocks sunlight",
+        "It prevents all watering"
+      ]
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "Where can garden lead come from?",
+      "answers": [
+        "Old paint or industry"
+      ],
+      "explanation": "The passage says: \"old paint, past industrial activity\".",
+      "evidence": "old paint, past industrial activity",
+      "category": "detail",
+      "options": [
+        "Old paint or industry",
+        "Only fresh seeds",
+        "Only rainwater"
+      ]
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "How might people swallow soil accidentally?",
+      "answers": [
+        "From unwashed hands or food"
+      ],
+      "explanation": "The passage says: \"unwashed hands or food\".",
+      "evidence": "unwashed hands or food",
+      "category": "detail",
+      "options": [
+        "From unwashed hands or food",
+        "Through sound",
+        "From clean water only"
+      ]
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "What should lie under clean soil when needed?",
+      "answers": [
+        "A visible barrier"
+      ],
+      "explanation": "The passage says: \"above a visible barrier\".",
+      "evidence": "above a visible barrier",
+      "category": "detail",
+      "options": [
+        "A visible barrier",
+        "Only grass",
+        "A metal roof"
+      ]
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "What can mulch help reduce?",
+      "answers": [
+        "Dust from bare soil"
+      ],
+      "explanation": "The passage says: \"reduce dust that might land on leaves\".",
+      "evidence": "reduce dust that might land on leaves",
+      "category": "detail",
+      "options": [
+        "Dust from bare soil",
+        "All weeds forever",
+        "The need for water"
+      ]
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "Why do children need particular care?",
+      "answers": [
+        "They may touch and mouth dirty soil"
+      ],
+      "explanation": "The passage says: \"put dirty fingers in their mouths\".",
+      "evidence": "put dirty fingers in their mouths",
+      "category": "detail",
+      "options": [
+        "They may touch and mouth dirty soil",
+        "They never enter gardens",
+        "They always wear gloves"
+      ]
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "What should guide decisions after a test?",
+      "answers": [
+        "Interpretation of results"
+      ],
+      "explanation": "The passage says: \"Testing should guide the response\".",
+      "evidence": "Testing should guide the response",
+      "category": "detail",
+      "options": [
+        "Interpretation of results",
+        "The bed's color",
+        "Only a neighbour's guess"
+      ]
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "What can gardeners do with food crops on a problem site?",
+      "answers": [
+        "Move them to containers"
+      ],
+      "explanation": "The passage says: \"move food crops into containers\".",
+      "evidence": "move food crops into containers",
+      "category": "detail",
+      "options": [
+        "Move them to containers",
+        "Plant them deeper in old soil",
+        "Stop all gardening"
+      ]
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "Why document imported soil and bed locations?",
+      "answers": [
+        "To support ongoing maintenance"
+      ],
+      "explanation": "The passage says: \"document what soil it brought in, where beds sit\".",
+      "evidence": "document what soil it brought in, where beds sit",
+      "category": "detail",
+      "options": [
+        "To support ongoing maintenance",
+        "To increase market prices",
+        "To avoid paths"
+      ]
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "Is a raised bed alone a complete safety plan?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says: \"safety comes from a set of decisions\".",
+      "evidence": "safety comes from a set of decisions",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes",
+        "Only in winter"
+      ]
+    }
+  ]
+}
