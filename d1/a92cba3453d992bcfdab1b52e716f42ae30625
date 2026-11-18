@@ -1,0 +1,33 @@
+CLOUD_IMPLEMENTATION_STATUS.md
+  s_fe0fd92ea6db40::t_2d6241bfee0bba 3
+content/exam-drafts/README.md
+  s_fe0fd92ea6db40::t_2d6241bfee0bba 9
+content/exam-drafts/reading/exam-08-reading-3.json
+  s_fe0fd92ea6db40::t_e055c65972baa2 1-174
+tests/e2e/app.spec.ts
+  s_fe0fd92ea6db40::t_e272fe7a358d0d 63
+content/exam-drafts/reading/exam-08-reading-1.json
+  s_fe0fd92ea6db40::t_a6c568adeada96 1-174
+IMPLEMENTATION_STATUS.md
+  s_fe0fd92ea6db40::t_8e8f3d9ca9f5bf 16,29,37
+  s_fe0fd92ea6db40::t_2d6241bfee0bba 9,57
+  s_fe0fd92ea6db40::t_373ac2fa05a16b 38
+content/exam-drafts/reading/exam-08-reading-2.json
+  s_fe0fd92ea6db40::t_f57f4ca7688394 1-174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d1a92cba3453d992bcfdab1b52e716f42ae30625",
+  "prompts": {},
+  "sessions": {
+    "s_fe0fd92ea6db40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e7cb-3147-7e30-9a3f-1ccd2f4d1272",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}
