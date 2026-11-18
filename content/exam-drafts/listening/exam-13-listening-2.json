@@ -1,0 +1,181 @@
+{
+  "id": "listening-2",
+  "title": "Satellite Water Data for Researchers and Communities",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2023/03/30/01000000-0a00-0242-d99b-08db3166dc94.mp3?download=1",
+  "audioSha256": "7d26444f411e15ec1250ba2642545f38195b8b9a519b4799ad7339dc8d1f362e",
+  "durationSeconds": 383.059592,
+  "transcriptFile": "exam-13-listening-2.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/nasa-s-water-observing-satellite-sends-first-images-back-to-earth/7029456.html",
+    "attribution": "Bryan Lynn, VOA Learning English, based on NASA and CNES reports. Audio and transcript credited under VOA public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l11",
+      "number": 11,
+      "type": "completion",
+      "prompt": "The satellite is called ______. ONE WORD.",
+      "answers": [
+        "SWOT"
+      ],
+      "explanation": "The report says: \"The satellite is called SWOT\".",
+      "evidence": "The satellite is called SWOT",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "l12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "Which two agencies share the project?",
+      "answers": [
+        "NASA and CNES"
+      ],
+      "explanation": "The report says: \"joint project between NASA and the French space agency, CNES\".",
+      "evidence": "joint project between NASA and the French space agency, CNES",
+      "category": "detail",
+      "options": [
+        "NASA and CNES",
+        "NASA and UNESCO",
+        "CNES and NOAA"
+      ]
+    },
+    {
+      "id": "l13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "Which bodies of water are measured?",
+      "answers": [
+        "Oceans, lakes and rivers"
+      ],
+      "explanation": "The report says: \"water in oceans, lakes and rivers\".",
+      "evidence": "water in oceans, lakes and rivers",
+      "category": "detail",
+      "options": [
+        "Oceans, lakes and rivers",
+        "Only swimming pools",
+        "Only underground caves"
+      ]
+    },
+    {
+      "id": "l14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "What do oceans take in that the project aims to study?",
+      "answers": [
+        "Heat and carbon dioxide"
+      ],
+      "explanation": "The report says: \"oceans take in atmospheric heat and carbon dioxide\".",
+      "evidence": "oceans take in atmospheric heat and carbon dioxide",
+      "category": "detail",
+      "options": [
+        "Heat and carbon dioxide",
+        "Only oxygen",
+        "Only rainfall"
+      ]
+    },
+    {
+      "id": "l15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "Radar readings are planned for about what share of Earth’s surface?",
+      "answers": [
+        "Ninety percent"
+      ],
+      "explanation": "The report says: \"about 90 percent of Earth’s surface\".",
+      "evidence": "about 90 percent of Earth’s surface",
+      "category": "detail",
+      "options": [
+        "Ninety percent",
+        "Ten percent",
+        "Half"
+      ]
+    },
+    {
+      "id": "l16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "What disaster can the information help communities prepare for?",
+      "answers": [
+        "Floods"
+      ],
+      "explanation": "The report says: \"prepare for floods and other disasters\".",
+      "evidence": "prepare for floods and other disasters",
+      "category": "detail",
+      "options": [
+        "Floods",
+        "Earthquakes only",
+        "Volcanic eruptions only"
+      ]
+    },
+    {
+      "id": "l17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "Which colours indicate sea levels above the worldwide average?",
+      "answers": [
+        "Red and orange"
+      ],
+      "explanation": "The report says: \"red and orange areas in the images represented sea levels that were higher\".",
+      "evidence": "red and orange areas in the images represented sea levels that were higher",
+      "category": "detail",
+      "options": [
+        "Red and orange",
+        "Blue and purple",
+        "Only green"
+      ]
+    },
+    {
+      "id": "l18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "What can the radar instrument see through?",
+      "answers": [
+        "Clouds and darkness"
+      ],
+      "explanation": "The report says: \"collect data through clouds and darkness\".",
+      "evidence": "collect data through clouds and darkness",
+      "category": "detail",
+      "options": [
+        "Clouds and darkness",
+        "Solid rock",
+        "The Earth’s core"
+      ]
+    },
+    {
+      "id": "l19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "Older altimeters can examine a wider area than SWOT.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The report says: \"only able to look at a narrow area of Earth directly beneath them\".",
+      "evidence": "only able to look at a narrow area of Earth directly beneath them",
+      "category": "tfng",
+      "options": [
+        "FALSE",
+        "TRUE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "l20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "How will the satellite’s data be available?",
+      "answers": [
+        "Freely and openly"
+      ],
+      "explanation": "The report says: \"freely and openly available to everybody who needs it\".",
+      "evidence": "freely and openly available to everybody who needs it",
+      "category": "detail",
+      "options": [
+        "Freely and openly",
+        "Only to one laboratory",
+        "Only for a fee"
+      ]
+    }
+  ]
+}
