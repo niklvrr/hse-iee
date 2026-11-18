@@ -1,0 +1,181 @@
+{
+  "id": "listening-3",
+  "title": "Grammar, Planning, and Summer Trips",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2021/07/13/7b12a577-7978-4b11-b10b-4809c8b28ed5_hq.mp3?download=1",
+  "audioSha256": "34e0032ddba29bb880fe4c1f47e9b17b732fdc8292329141d261094c8dc1548c",
+  "durationSeconds": 288.7,
+  "transcriptFile": "exam-12-listening-3.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/grammar-planning-and-summer-trips-/5963942.html",
+    "attribution": "John Russell, VOA Learning English. Audio and transcript credited under VOA public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "What time does the word “will” suggest in the lesson?",
+      "answers": [
+        "Future time"
+      ],
+      "explanation": "The speaker says: \"The word will suggests a future time\".",
+      "evidence": "The word will suggests a future time",
+      "category": "detail",
+      "options": [
+        "Future time",
+        "Past time",
+        "An exact date in the past"
+      ]
+    },
+    {
+      "id": "l22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "How is “I will” often shortened in everyday speech?",
+      "answers": [
+        "I’ll"
+      ],
+      "explanation": "The speaker says: \"I’ll finish my homework later\".",
+      "evidence": "I’ll finish my homework later",
+      "category": "detail",
+      "options": [
+        "I’ll",
+        "I am",
+        "I have"
+      ]
+    },
+    {
+      "id": "l23",
+      "number": 23,
+      "type": "completion",
+      "prompt": "In informal speech, “going to” can become ______. ONE WORD.",
+      "answers": [
+        "gonna"
+      ],
+      "explanation": "The speaker says: \"going to is sometimes shortened to gonna\".",
+      "evidence": "going to is sometimes shortened to gonna",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "l24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "What does “make” plus a noun phrase mean in the example?",
+      "answers": [
+        "To plan or decide to do something"
+      ],
+      "explanation": "The speaker says: \"means to plan or decide to do something\".",
+      "evidence": "means to plan or decide to do something",
+      "category": "detail",
+      "options": [
+        "To plan or decide to do something",
+        "To cook a meal",
+        "To own a hotel"
+      ]
+    },
+    {
+      "id": "l25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "Where do the example travellers arrange to stay?",
+      "answers": [
+        "At a hotel on the beach"
+      ],
+      "explanation": "The speaker says: \"arrangements to stay at a hotel on the beach\".",
+      "evidence": "arrangements to stay at a hotel on the beach",
+      "category": "detail",
+      "options": [
+        "At a hotel on the beach",
+        "At a mountain campsite",
+        "At an airport"
+      ]
+    },
+    {
+      "id": "l26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "What does “pick up” usually mean in this discussion?",
+      "answers": [
+        "Get or take someone or something from a place"
+      ],
+      "explanation": "The speaker says: \"to get or take something or someone from a place\".",
+      "evidence": "to get or take something or someone from a place",
+      "category": "detail",
+      "options": [
+        "Get or take someone or something from a place",
+        "Write down a word",
+        "Cancel a journey"
+      ]
+    },
+    {
+      "id": "l27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "Where is Ben to be collected?",
+      "answers": [
+        "At the airport"
+      ],
+      "explanation": "The speaker says: \"pick up Ben at the airport\".",
+      "evidence": "pick up Ben at the airport",
+      "category": "detail",
+      "options": [
+        "At the airport",
+        "At the beach",
+        "At the library"
+      ]
+    },
+    {
+      "id": "l28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "At what time does Ben arrive?",
+      "answers": [
+        "Eight o’clock"
+      ],
+      "explanation": "The speaker says: \"he arrives at 8 o’clock\".",
+      "evidence": "he arrives at 8 o’clock",
+      "category": "detail",
+      "options": [
+        "Eight o’clock",
+        "Six o’clock",
+        "Ten o’clock"
+      ]
+    },
+    {
+      "id": "l29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "What will the speakers collect on the way home?",
+      "answers": [
+        "Some food"
+      ],
+      "explanation": "The speaker says: \"pick up some food on the way home\".",
+      "evidence": "pick up some food on the way home",
+      "category": "detail",
+      "options": [
+        "Some food",
+        "A new ticket",
+        "A suitcase"
+      ]
+    },
+    {
+      "id": "l30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What kind of plans does the speaker invite learners to describe?",
+      "answers": [
+        "Real or imagined plans"
+      ],
+      "explanation": "The speaker says: \"These plans can be real or imagined\".",
+      "evidence": "These plans can be real or imagined",
+      "category": "detail",
+      "options": [
+        "Real or imagined plans",
+        "Only paid holidays",
+        "Only plans for next week"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": "listening-2",
+  "title": "Make the Most of Holidays",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2021/12/09/f05d7b88-cc77-4284-858f-cae9c6bc2313_hq.mp3?download=1",
+  "audioSha256": "7afe35e050893ca1ae25f90504ef8b5bc27f51ef9fae976786da9effed78fcc7",
+  "durationSeconds": 207.2,
+  "transcriptFile": "exam-12-listening-2.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/make-the-most-of-holidays/6347739.html",
+    "attribution": "Jill Robbins, VOA Learning English. Audio and transcript credited under VOA public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "When can travellers practise English, according to the speaker?",
+      "answers": [
+        "While waiting at airports or travelling"
+      ],
+      "explanation": "The speaker says: \"waiting at airports or spending time on trains, buses or cars\".",
+      "evidence": "waiting at airports or spending time on trains, buses or cars",
+      "category": "detail",
+      "options": [
+        "While waiting at airports or travelling",
+        "Only in a classroom",
+        "Only after returning home"
+      ]
+    },
+    {
+      "id": "l12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "How long is the daily Learning English Broadcast?",
+      "answers": [
+        "Thirty minutes"
+      ],
+      "explanation": "The speaker says: \"a 30-minute daily podcast\".",
+      "evidence": "a 30-minute daily podcast",
+      "category": "detail",
+      "options": [
+        "Thirty minutes",
+        "Ten minutes",
+        "Two hours"
+      ]
+    },
+    {
+      "id": "l13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "What should listeners do after finishing a programme?",
+      "answers": [
+        "Tell someone what they learned"
+      ],
+      "explanation": "The speaker says: \"tell someone what you have learned\".",
+      "evidence": "tell someone what you have learned",
+      "category": "detail",
+      "options": [
+        "Tell someone what they learned",
+        "Delete their notes",
+        "Avoid discussing the story"
+      ]
+    },
+    {
+      "id": "l14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "Which language may listeners use to explain an interesting story?",
+      "answers": [
+        "English or their native language"
+      ],
+      "explanation": "The speaker says: \"in English or your native language\".",
+      "evidence": "in English or your native language",
+      "category": "detail",
+      "options": [
+        "English or their native language",
+        "Only English",
+        "Only Latin"
+      ]
+    },
+    {
+      "id": "l15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "Where might a traveller buy an English-language publication?",
+      "answers": [
+        "At an airport or train station"
+      ],
+      "explanation": "The speaker says: \"Airports and train stations often have stores selling published materials\".",
+      "evidence": "Airports and train stations often have stores selling published materials",
+      "category": "detail",
+      "options": [
+        "At an airport or train station",
+        "At a mountain summit",
+        "Only from a school"
+      ]
+    },
+    {
+      "id": "l16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "How can pictures help when reading a publication?",
+      "answers": [
+        "They can help explain unfamiliar words"
+      ],
+      "explanation": "The speaker says: \"use the images to help you understand some of them\".",
+      "evidence": "use the images to help you understand some of them",
+      "category": "detail",
+      "options": [
+        "They can help explain unfamiliar words",
+        "They replace every word",
+        "They show the author’s age"
+      ]
+    },
+    {
+      "id": "l17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "What can a learner use later to check unknown words?",
+      "answers": [
+        "An online dictionary"
+      ],
+      "explanation": "The speaker says: \"use an online dictionary to look up the words\".",
+      "evidence": "use an online dictionary to look up the words",
+      "category": "detail",
+      "options": [
+        "An online dictionary",
+        "An airline ticket",
+        "A timetable only"
+      ]
+    },
+    {
+      "id": "l18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "What might a traveller do when someone asks for information in English?",
+      "answers": [
+        "Offer to help or greet them"
+      ],
+      "explanation": "The speaker says: \"you might offer to help or simply greet them in English\".",
+      "evidence": "you might offer to help or simply greet them in English",
+      "category": "detail",
+      "options": [
+        "Offer to help or greet them",
+        "Pretend not to hear",
+        "Write a formal report"
+      ]
+    },
+    {
+      "id": "l19",
+      "number": 19,
+      "type": "completion",
+      "prompt": "The speaker suggests drawing ______ of what you see during a trip. ONE WORD.",
+      "answers": [
+        "images"
+      ],
+      "explanation": "The speaker says: \"Draw images of what you see\".",
+      "evidence": "Draw images of what you see",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "l20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "Why describe a holiday in English?",
+      "answers": [
+        "It helps new words stay in memory"
+      ],
+      "explanation": "The speaker says: \"make them stay in your memory longer\".",
+      "evidence": "make them stay in your memory longer",
+      "category": "inference",
+      "options": [
+        "It helps new words stay in memory",
+        "It guarantees cheaper tickets",
+        "It removes the need to listen"
+      ]
+    }
+  ]
+}

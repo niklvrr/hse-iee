@@ -1,0 +1,177 @@
+{
+  "id": "listening-1",
+  "title": "A Trip Around the World",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2024/02/01/01000000-0a00-0242-743c-08dc23481558_hq.mp3?download=1",
+  "audioSha256": "6157aa3e1edb7618c59d59a5277995c484777878e81ae24fa1414866e7e9cac3",
+  "durationSeconds": 385.3,
+  "transcriptFile": "exam-12-listening-1.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/a-trip-around-the-world-/7465461.html",
+    "attribution": "John Russell, VOA Learning English. Audio and transcript credited under VOA public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "How does the speaker describe the trip around the world?",
+      "answers": [
+        "Imaginary"
+      ],
+      "explanation": "The speaker says: \"if only in our imagination\".",
+      "evidence": "if only in our imagination",
+      "category": "detail",
+      "options": [
+        "Imaginary",
+        "A booked tour",
+        "A school exchange"
+      ]
+    },
+    {
+      "id": "l2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "How many countries are named at the start?",
+      "answers": [
+        "Four"
+      ],
+      "explanation": "The speaker says: \"Pakistan, Spain, Belgium, and Japan\".",
+      "evidence": "Pakistan, Spain, Belgium, and Japan",
+      "category": "detail",
+      "options": [
+        "Four",
+        "Two",
+        "Six"
+      ]
+    },
+    {
+      "id": "l3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "Which city does Saeed write from?",
+      "answers": [
+        "Lahore"
+      ],
+      "explanation": "The speaker says: \"Saeed wrote to us from Lahore, Pakistan\".",
+      "evidence": "Saeed wrote to us from Lahore, Pakistan",
+      "category": "detail",
+      "options": [
+        "Lahore",
+        "Brussels",
+        "Tokyo"
+      ]
+    },
+    {
+      "id": "l4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "What does the speaker advise Saeed to use?",
+      "answers": [
+        "Complete sentences"
+      ],
+      "explanation": "The speaker says: \"Our suggestion is to use complete sentences\".",
+      "evidence": "Our suggestion is to use complete sentences",
+      "category": "detail",
+      "options": [
+        "Complete sentences",
+        "Only numbers",
+        "Only a map"
+      ]
+    },
+    {
+      "id": "l5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "Which Spanish city does Rafael write from?",
+      "answers": [
+        "Barcelona"
+      ],
+      "explanation": "The speaker says: \"Rafael writes to us from Barcelona, Spain\".",
+      "evidence": "Rafael writes to us from Barcelona, Spain",
+      "category": "detail",
+      "options": [
+        "Barcelona",
+        "Madrid",
+        "Valencia"
+      ]
+    },
+    {
+      "id": "l6",
+      "number": 6,
+      "type": "completion",
+      "prompt": "Rafael is advised to check the spelling of population and ______. ONE WORD.",
+      "answers": [
+        "immigration"
+      ],
+      "explanation": "The speaker says: \"population and immigration\".",
+      "evidence": "population and immigration",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "l7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "Which article should appear before “birth rate” in the suggested sentence?",
+      "answers": [
+        "The"
+      ],
+      "explanation": "The speaker says: \"include an article such as “the” before “birth rate.”\".",
+      "evidence": "include an article such as “the” before “birth rate.”",
+      "category": "detail",
+      "options": [
+        "The",
+        "An",
+        "No article"
+      ]
+    },
+    {
+      "id": "l8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "Which preposition should be used with January 2023?",
+      "answers": [
+        "In"
+      ],
+      "explanation": "The speaker says: \"instead we should use the short word “in,”\".",
+      "evidence": "instead we should use the short word “in,”",
+      "category": "detail",
+      "options": [
+        "In",
+        "On",
+        "At"
+      ]
+    },
+    {
+      "id": "l9",
+      "number": 9,
+      "type": "completion",
+      "prompt": "The word “statics” should be changed to ______. ONE WORD.",
+      "answers": [
+        "statistics"
+      ],
+      "explanation": "The speaker says: \"The term “statics” should be changed to “statistics.”\".",
+      "evidence": "The term “statics” should be changed to “statistics.”",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "l10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What kind of words does the speaker suggest checking carefully?",
+      "answers": [
+        "Short words such as prepositions and articles"
+      ],
+      "explanation": "The speaker says: \"double check short words – prepositions, articles, and so on\".",
+      "evidence": "double check short words – prepositions, articles, and so on",
+      "category": "detail",
+      "options": [
+        "Short words such as prepositions and articles",
+        "Only place names",
+        "Only long technical nouns"
+      ]
+    }
+  ]
+}

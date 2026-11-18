@@ -12,4 +12,3 @@ scripts/*
 !scripts/copy-materials.ts
 !scripts/build-cloud.ts
 !scripts/cloud-migrate.ts
-!scripts/probe-exam-12-audio.mjs
