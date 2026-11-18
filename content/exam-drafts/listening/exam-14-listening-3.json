@@ -1,0 +1,185 @@
+{
+  "id": "listening-3",
+  "title": "First-Year College Students Move Away from Home",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2019/08/23/6ba33a62-ec09-496c-9a2e-534d12421e44.mp3?download=1",
+  "audioSha256": "1470e45332de95b169061559498b05a9808b07958e2c328f69828fa7546ff533",
+  "durationSeconds": 537.730612,
+  "transcriptFile": "exam-14-listening-3.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/first-year-college-students-away-from-home/5054087.html",
+    "attribution": "Anne Ball and Bryan Lynn, VOA Learning English. Audio and transcript credited under VOA public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "Where does Jason move from?",
+      "answers": [
+        "Staten Island"
+      ],
+      "explanation": "The report says: \"family home in Staten Island\".",
+      "evidence": "family home in Staten Island",
+      "category": "detail",
+      "options": [
+        "Staten Island",
+        "Seattle",
+        "Harrisonburg"
+      ]
+    },
+    {
+      "id": "l22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "Who helps new students move into Iona housing?",
+      "answers": [
+        "Older students"
+      ],
+      "explanation": "The report says: \"older students who help the new arrivals\".",
+      "evidence": "older students who help the new arrivals",
+      "category": "detail",
+      "options": [
+        "Older students",
+        "Sports reporters",
+        "Tourists"
+      ]
+    },
+    {
+      "id": "l23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "What did students bring to keep food and drinks cold?",
+      "answers": [
+        "Special equipment"
+      ],
+      "explanation": "The report says: \"equipment to store cold food and drinks\".",
+      "evidence": "equipment to store cold food and drinks",
+      "category": "detail",
+      "options": [
+        "Special equipment",
+        "Outdoor tents",
+        "Bicycles"
+      ]
+    },
+    {
+      "id": "l24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "About how many students will live on Iona's campus?",
+      "answers": [
+        "1,300"
+      ],
+      "explanation": "The report says: \"About 1,300 students will live\".",
+      "evidence": "About 1,300 students will live",
+      "category": "detail",
+      "options": [
+        "1,300",
+        "450",
+        "17 million"
+      ]
+    },
+    {
+      "id": "l25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "Which period is important for building community?",
+      "answers": [
+        "First three weeks"
+      ],
+      "explanation": "The report says: \"Those first three weeks are key\".",
+      "evidence": "Those first three weeks are key",
+      "category": "detail",
+      "options": [
+        "First three weeks",
+        "Final three months",
+        "First year only"
+      ]
+    },
+    {
+      "id": "l26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "How will Jason cover costs beyond his scholarship?",
+      "answers": [
+        "Family money and loans"
+      ],
+      "explanation": "The report says: \"money from his family and loans\".",
+      "evidence": "money from his family and loans",
+      "category": "detail",
+      "options": [
+        "Family money and loans",
+        "Only a job",
+        "His brother's money"
+      ]
+    },
+    {
+      "id": "l27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "What job does Jason hope to do?",
+      "answers": [
+        "Sports reporter"
+      ],
+      "explanation": "The report says: \"Jason hopes to be a sports reporter\".",
+      "evidence": "Jason hopes to be a sports reporter",
+      "category": "detail",
+      "options": [
+        "Sports reporter",
+        "Architect",
+        "Public relations officer"
+      ]
+    },
+    {
+      "id": "l28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "What skill does Jason's mother want to teach him?",
+      "answers": [
+        "Washing clothes"
+      ],
+      "explanation": "The report says: \"teach him quickly is how to wash his clothes\".",
+      "evidence": "teach him quickly is how to wash his clothes",
+      "category": "detail",
+      "options": [
+        "Washing clothes",
+        "Driving",
+        "Cooking"
+      ]
+    },
+    {
+      "id": "l29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "How did Sarah find her roommates?",
+      "answers": [
+        "School-supported Facebook page"
+      ],
+      "explanation": "The report says: \"found her roommates on a school-supported Facebook page\".",
+      "evidence": "found her roommates on a school-supported Facebook page",
+      "category": "detail",
+      "options": [
+        "School-supported Facebook page",
+        "Sports club",
+        "Newspaper advertisement"
+      ]
+    },
+    {
+      "id": "l30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What subject will Sarah study?",
+      "answers": [
+        "Psychology"
+      ],
+      "explanation": "The report says: \"area of study: psychology\".",
+      "evidence": "area of study: psychology",
+      "category": "detail",
+      "options": [
+        "Psychology",
+        "Architecture",
+        "Speech pathology"
+      ]
+    }
+  ]
+}

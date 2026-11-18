@@ -1,0 +1,174 @@
+{
+  "id": "reading-3",
+  "title": "The price of a home after move-in day",
+  "text": "A. A home can look affordable when a buyer sees its purchase price. The cost of living in it continues after move-in day. Heating, cooling, repairs and loan payments can change what the household has left each month. Manufactured homes, which are built in a factory and brought to a site, may offer a lower initial price than some site-built homes. That advantage is useful only if the complete monthly cost also fits the buyer's budget.\n\nB. Factory construction does not remove the need to check quality. A buyer can ask about insulation, windows and heating equipment. Better insulation can reduce the energy needed to keep rooms comfortable, while an efficient appliance can lower electricity use. The effect depends on climate, household habits and energy prices. A label promising efficiency is a reason to examine the specification, not a guarantee of one exact bill for every owner.\n\nC. The land under a manufactured home is another question. Some buyers purchase both home and land; others rent a place for the home. A low price for the building can be offset by site rent or by the cost of moving it later. Financing terms also matter. A monthly payment at a high interest rate may erase part of the saving from a lower purchase price. Buyers should compare the loan, the land arrangement and expected running costs together.\n\nD. The US Department of Energy points to programmes that can help households buy or replace manufactured homes and improve energy efficiency. Some offer loans, grants, rebates or help with an initial payment. Eligibility and amounts vary by programme and location. A household should read current rules before relying on a benefit. An advertised incentive may lower upfront cost, monthly cost or both, depending on how it works.\n\nE. Existing homes need attention as well. An old unit may leak heat through walls or have equipment that uses more energy than necessary. Repairing insulation or replacing an appliance could reduce bills, but the owner must weigh the work's cost against likely savings. If a home is in poor condition, replacing it may be more sensible than repeatedly repairing it. There is no single upgrade that fits every building and every household.\n\nF. A fair comparison uses the same time frame for each option. A buyer might write down the initial payment, the regular loan or rent, estimated energy costs and funds for maintenance. Estimates should be treated as estimates. This kind of budget does not predict every future repair, but it shows why a cheap purchase price alone cannot answer whether a home is truly affordable.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.energy.gov/cmei/buildings/affordable-and-energy-efficient-manufactured-housing",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "What is a manufactured home in the passage?",
+      "answers": [
+        "A home built in a factory and brought to a site"
+      ],
+      "explanation": "The passage says: \"built in a factory and brought to a site\".",
+      "evidence": "built in a factory and brought to a site",
+      "category": "detail",
+      "options": [
+        "A home built in a factory and brought to a site",
+        "A home made only of recycled glass",
+        "A temporary tent"
+      ]
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "Why is the purchase price alone insufficient?",
+      "answers": [
+        "Living costs continue after move-in"
+      ],
+      "explanation": "The passage says: \"The cost of living in it continues after move-in day\".",
+      "evidence": "The cost of living in it continues after move-in day",
+      "category": "inference",
+      "options": [
+        "Living costs continue after move-in",
+        "It always includes free energy",
+        "It cannot be compared with income"
+      ]
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "completion",
+      "prompt": "A buyer can ask about insulation, windows and heating ______. ONE WORD.",
+      "answers": [
+        "equipment"
+      ],
+      "explanation": "The passage says: \"insulation, windows and heating equipment\".",
+      "evidence": "insulation, windows and heating equipment",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "Does an efficiency label guarantee the same bill for everyone?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says: \"not a guarantee of one exact bill for every owner\".",
+      "evidence": "not a guarantee of one exact bill for every owner",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes",
+        "Only in winter"
+      ]
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "What might offset a low building price?",
+      "answers": [
+        "Rent for the site"
+      ],
+      "explanation": "The passage says: \"offset by site rent\".",
+      "evidence": "offset by site rent",
+      "category": "detail",
+      "options": [
+        "Rent for the site",
+        "A larger garden only",
+        "A shorter address"
+      ]
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "Which loan feature may reduce the benefit of a low purchase price?",
+      "answers": [
+        "A high interest rate"
+      ],
+      "explanation": "The passage says: \"A monthly payment at a high interest rate may erase part of the saving\".",
+      "evidence": "A monthly payment at a high interest rate may erase part of the saving",
+      "category": "detail",
+      "options": [
+        "A high interest rate",
+        "A short application form",
+        "A clear payment schedule"
+      ]
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "What kinds of support may a programme offer?",
+      "answers": [
+        "Loans, grants or rebates"
+      ],
+      "explanation": "The passage says: \"loans, grants, rebates or help with an initial payment\".",
+      "evidence": "loans, grants, rebates or help with an initial payment",
+      "category": "detail",
+      "options": [
+        "Loans, grants or rebates",
+        "Only free holidays",
+        "Only furniture donations"
+      ]
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "Programme eligibility is identical everywhere.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage says: \"Eligibility and amounts vary by programme and location\".",
+      "evidence": "Eligibility and amounts vary by programme and location",
+      "category": "tfng",
+      "options": [
+        "FALSE",
+        "TRUE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "completion",
+      "prompt": "Repairing ______ could reduce energy bills in an older home. ONE WORD.",
+      "answers": [
+        "insulation"
+      ],
+      "explanation": "The passage says: \"Repairing insulation or replacing an appliance could reduce bills\".",
+      "evidence": "Repairing insulation or replacing an appliance could reduce bills",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What should a household do to compare options fairly?",
+      "answers": [
+        "Use the same time frame and include regular costs"
+      ],
+      "explanation": "The passage says: \"A fair comparison uses the same time frame for each option\".",
+      "evidence": "A fair comparison uses the same time frame for each option",
+      "category": "inference",
+      "options": [
+        "Use the same time frame and include regular costs",
+        "Compare only the lowest advertised price",
+        "Ignore estimated energy use"
+      ]
+    }
+  ]
+}

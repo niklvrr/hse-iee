@@ -1,0 +1,174 @@
+{
+  "id": "reading-2",
+  "title": "Why a city cannot build its way out overnight",
+  "text": "A. When rents rise, a call to build more homes sounds simple. More homes can relieve pressure where demand is high, but a project takes time to move from a plan to a front door. A site must be found, permission obtained, workers hired and materials delivered. Higher borrowing costs can make a viable plan too expensive to finance. A city that approves homes this year may not see residents move in for several years.\n\nB. Land is not interchangeable. A vacant plot far from jobs may be easier to develop than a small site near a station, but its homes may serve a different group. Transport, schools, water and other services must be able to support new residents. Where land is scarce, a planning rule that permits only one kind of building can limit the number and variety of homes. Changing a rule can help, yet it does not instantly create builders, finance or public trust.\n\nC. The OECD identifies several barriers to housing supply in cities, including costly construction, limited land and restrictive building rules. It also notes that demand and supply can be mismatched even when some premises are empty. A vacant office may need major work before it can be a safe home. An unused flat may be in a place with few jobs. Counting empty rooms is therefore different from counting homes that people can use at an affordable cost.\n\nD. A city can choose among several responses. It may allow more homes near existing transport, support affordable rental construction or convert suitable empty buildings. It can also preserve homes that would otherwise be lost from the affordable stock. Each option needs a different budget and timetable. Permitting a taller building may add units, while a public rental programme may target households that a private developer would not serve without support.\n\nE. New supply can create pressure during construction. Neighbours may worry about noise, a lack of school places or loss of a familiar public space. Dismissing every concern as opposition to change makes planning weaker. Officials can publish expected effects and explain which services will grow with the population. They should also say who is likely to afford the new homes. A promise of 'more housing' says too little if every new unit remains beyond local incomes.\n\nF. Results should be judged over time. A council can compare completions with the number of approved projects and track rents by home size, not only citywide averages. It can ask whether people who need accessible homes or family-sized units have gained real choices. Building more is part of an answer, but the type, location and price of those homes determine who benefits.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.oecd.org/en/topics/urban-housing.html",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "Why can approved homes take years to become available?",
+      "answers": [
+        "Several building and financing steps remain"
+      ],
+      "explanation": "The passage says: \"permission obtained, workers hired and materials delivered\".",
+      "evidence": "permission obtained, workers hired and materials delivered",
+      "category": "inference",
+      "options": [
+        "Several building and financing steps remain",
+        "Approval immediately creates a finished home",
+        "Every site is already connected to services"
+      ]
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "What can higher borrowing costs affect?",
+      "answers": [
+        "Whether a project can be financed"
+      ],
+      "explanation": "The passage says: \"too expensive to finance\".",
+      "evidence": "too expensive to finance",
+      "category": "detail",
+      "options": [
+        "Whether a project can be financed",
+        "The length of a street name",
+        "The number of windows already built"
+      ]
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "Why might a vacant plot far from jobs serve different people?",
+      "answers": [
+        "Location changes access to work and services"
+      ],
+      "explanation": "The passage says: \"its homes may serve a different group\".",
+      "evidence": "its homes may serve a different group",
+      "category": "inference",
+      "options": [
+        "Location changes access to work and services",
+        "All vacant plots have identical transport",
+        "Plots cannot be developed outside cities"
+      ]
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "completion",
+      "prompt": "New residents need transport, schools, water and other ______. ONE WORD.",
+      "answers": [
+        "services"
+      ],
+      "explanation": "The passage says: \"water and other services\".",
+      "evidence": "water and other services",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "Which barrier is identified by the OECD?",
+      "answers": [
+        "Restrictive building rules"
+      ],
+      "explanation": "The passage says: \"restrictive building rules\".",
+      "evidence": "restrictive building rules",
+      "category": "detail",
+      "options": [
+        "Restrictive building rules",
+        "Too many available workers everywhere",
+        "Unlimited central land"
+      ]
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "Every vacant office is already a safe home.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage says: \"may need major work before it can be a safe home\".",
+      "evidence": "may need major work before it can be a safe home",
+      "category": "tfng",
+      "options": [
+        "FALSE",
+        "TRUE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "What could a public rental programme target?",
+      "answers": [
+        "Households a private developer may not serve"
+      ],
+      "explanation": "The passage says: \"households that a private developer would not serve\".",
+      "evidence": "households that a private developer would not serve",
+      "category": "detail",
+      "options": [
+        "Households a private developer may not serve",
+        "Only buildings with no residents",
+        "Only transport agencies"
+      ]
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "What should officials explain when proposing more homes?",
+      "answers": [
+        "How services will grow with population"
+      ],
+      "explanation": "The passage says: \"which services will grow with the population\".",
+      "evidence": "which services will grow with the population",
+      "category": "detail",
+      "options": [
+        "How services will grow with population",
+        "Only the colour of the construction fence",
+        "Only the name of the architect"
+      ]
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "completion",
+      "prompt": "A council can track rents by home ______. ONE WORD.",
+      "answers": [
+        "size"
+      ],
+      "explanation": "The passage says: \"track rents by home size\".",
+      "evidence": "track rents by home size",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "Which three features determine who benefits from new homes?",
+      "answers": [
+        "Type, location and price"
+      ],
+      "explanation": "The passage says: \"the type, location and price of those homes determine who benefits\".",
+      "evidence": "the type, location and price of those homes determine who benefits",
+      "category": "inference",
+      "options": [
+        "Type, location and price",
+        "Colour, height and age of the mayor",
+        "Only the total number"
+      ]
+    }
+  ]
+}

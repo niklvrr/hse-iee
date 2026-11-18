@@ -1,0 +1,185 @@
+{
+  "id": "listening-2",
+  "title": "Students in Amsterdam Share Housing With Refugees",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2017/01/27/7b896a9e-66ad-4639-9684-4454ccc4aa27.mp3?download=1",
+  "audioSha256": "2967114ba138b29c9d92a692f112c96885e81cd4b9c3fdd4215467d442b6a053",
+  "durationSeconds": 231.993469,
+  "transcriptFile": "exam-14-listening-2.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/students-amsterdam-share-housing-refugees/3695391.html",
+    "attribution": "Marthe Van Der Wolf and Jill Robbins, VOA Learning English. Audio and transcript credited under VOA public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "Where is the Startblok project?",
+      "answers": [
+        "Amsterdam"
+      ],
+      "explanation": "The report says: \"rent a house in Amsterdam\".",
+      "evidence": "rent a house in Amsterdam",
+      "category": "detail",
+      "options": [
+        "Amsterdam",
+        "Athens",
+        "Berlin"
+      ]
+    },
+    {
+      "id": "l12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "When did it open?",
+      "answers": [
+        "July 2016"
+      ],
+      "explanation": "The report says: \"opened in July 2016\".",
+      "evidence": "opened in July 2016",
+      "category": "detail",
+      "options": [
+        "July 2016",
+        "January 2017",
+        "July 2019"
+      ]
+    },
+    {
+      "id": "l13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "How many studio apartments are there?",
+      "answers": [
+        "463"
+      ],
+      "explanation": "The report says: \"463 studio apartments\".",
+      "evidence": "463 studio apartments",
+      "category": "detail",
+      "options": [
+        "463",
+        "102",
+        "2,000"
+      ]
+    },
+    {
+      "id": "l14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "Who lives alongside Dutch students and graduates?",
+      "answers": [
+        "Refugees with permits"
+      ],
+      "explanation": "The report says: \"refugees who have official permits\".",
+      "evidence": "refugees who have official permits",
+      "category": "detail",
+      "options": [
+        "Refugees with permits",
+        "Tourists",
+        "Professors"
+      ]
+    },
+    {
+      "id": "l15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "What must residents do for low-cost housing?",
+      "answers": [
+        "Care for the property together"
+      ],
+      "explanation": "The report says: \"take care of the property together\".",
+      "evidence": "take care of the property together",
+      "category": "detail",
+      "options": [
+        "Care for the property together",
+        "Pay double rent",
+        "Work at university"
+      ]
+    },
+    {
+      "id": "l16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "What is the age range of residents?",
+      "answers": [
+        "18 to 27"
+      ],
+      "explanation": "The report says: \"between the ages of 18 and 27\".",
+      "evidence": "between the ages of 18 and 27",
+      "category": "detail",
+      "options": [
+        "18 to 27",
+        "12 to 18",
+        "30 to 45"
+      ]
+    },
+    {
+      "id": "l17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "Which country did Abdellah leave?",
+      "answers": [
+        "Syria"
+      ],
+      "explanation": "The report says: \"Abdellah Zkert fled the war in Syria\".",
+      "evidence": "Abdellah Zkert fled the war in Syria",
+      "category": "detail",
+      "options": [
+        "Syria",
+        "Eritrea",
+        "The Netherlands"
+      ]
+    },
+    {
+      "id": "l18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "What does Abdellah value about Startblok?",
+      "answers": [
+        "Friendship"
+      ],
+      "explanation": "The report says: \"it's the friendship\".",
+      "evidence": "it's the friendship",
+      "category": "detail",
+      "options": [
+        "Friendship",
+        "Free transport",
+        "A private garden"
+      ]
+    },
+    {
+      "id": "l19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "Why did Tequisha move there?",
+      "answers": [
+        "She needed affordable housing"
+      ],
+      "explanation": "The report says: \"could not find low-cost housing in Amsterdam\".",
+      "evidence": "could not find low-cost housing in Amsterdam",
+      "category": "detail",
+      "options": [
+        "She needed affordable housing",
+        "She got a job there",
+        "She wanted to study abroad"
+      ]
+    },
+    {
+      "id": "l20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "How have other cities responded?",
+      "answers": [
+        "Representatives visited"
+      ],
+      "explanation": "The report says: \"They all came over here and showed interest\".",
+      "evidence": "They all came over here and showed interest",
+      "category": "detail",
+      "options": [
+        "Representatives visited",
+        "They banned the project",
+        "They paid residents"
+      ]
+    }
+  ]
+}
