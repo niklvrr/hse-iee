@@ -1,0 +1,174 @@
+{
+  "id": "reading-1",
+  "title": "Who benefits from a heritage visit?",
+  "text": "A. A visitor may see a historic district as a place for a short walk and a few photographs. For its residents, the same streets are the route to work, school and shops. Tourism plans often begin with a count of arrivals, yet that number alone cannot show whether daily life has improved. A busy season may support jobs and still make an ordinary journey difficult. The question for a destination is how to welcome guests while keeping the place usable for people who live there.\n\nB. Local businesses do not all gain in the same way. A family-run café may receive new customers, while a supplier outside the area may take most of the income from a large hotel. Tour operators can also buy services elsewhere and bring visitors through without leaving much money behind. Managers therefore need to ask where visitor spending goes. Giving local firms a fair chance to supply food, guiding or transport can keep a greater share of the benefits in the community.\n\nC. Income is only one issue. Residents may need access to a religious building, a market or a path at particular times. If a ticketing system blocks that access, a visitor programme can damage a living tradition even when the building itself remains in good condition. UNESCO's guidance asks managers to listen to communities and protect access to sites that matter in everyday life. A conversation held after all decisions are final gives residents little power to shape the result.\n\nD. A community is not a single voice. Shop owners may welcome a longer opening season; neighbours near a narrow lane may want fewer groups in the evening. Young people and older residents may use public space differently. Managers can use meetings, short surveys and ongoing contact with local organisations to hear these different experiences. They should explain which proposals changed after this input, because participation loses meaning if no one can see its effect.\n\nE. Some responses are practical. A route can guide groups away from a crowded doorway. Guides can explain when photography is inappropriate. A market can reserve space for local shoppers at peak hours. These measures need testing: a quieter street may simply move the problem to the next street. Monitoring should include residents' experience as well as visitor numbers and business income.\n\nF. A destination cannot promise that every interest will agree. It can make trade-offs visible and review them. If the community helps define what success means, managers can notice problems before resentment grows. The aim is a place that people still choose to live in, where visitors learn from local life instead of displacing it.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://whc.unesco.org/en/sustainabletourismtoolkit/guide4/",
+    "attribution": "Original project passage informed by the linked official guidance. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "Why is an arrival count insufficient for judging local tourism?",
+      "answers": [
+        "It does not show the effect on daily life"
+      ],
+      "explanation": "The passage says: \"that number alone cannot show whether daily life has improved\".",
+      "evidence": "that number alone cannot show whether daily life has improved",
+      "category": "inference",
+      "options": [
+        "It does not show the effect on daily life",
+        "It measures only the weather",
+        "It always excludes day visitors"
+      ]
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "Which business might receive new customers directly?",
+      "answers": [
+        "A family-run café"
+      ],
+      "explanation": "The passage says: \"A family-run café may receive new customers\".",
+      "evidence": "A family-run café may receive new customers",
+      "category": "detail",
+      "options": [
+        "A family-run café",
+        "A distant supplier only",
+        "A satellite company"
+      ]
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "completion",
+      "prompt": "Managers should ask where visitor ______ goes. ONE WORD.",
+      "answers": [
+        "spending"
+      ],
+      "explanation": "The passage says: \"where visitor spending goes\".",
+      "evidence": "where visitor spending goes",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "What can help retain a larger share of tourism income locally?",
+      "answers": [
+        "Giving local firms a fair chance to supply services"
+      ],
+      "explanation": "The passage says: \"Giving local firms a fair chance to supply food, guiding or transport\".",
+      "evidence": "Giving local firms a fair chance to supply food, guiding or transport",
+      "category": "inference",
+      "options": [
+        "Giving local firms a fair chance to supply services",
+        "Closing every market",
+        "Buying all services outside the area"
+      ]
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "A ticketing system can harm a living tradition even if the building is maintained.",
+      "answers": [
+        "TRUE"
+      ],
+      "explanation": "The passage says: \"a visitor programme can damage a living tradition even when the building itself remains in good condition\".",
+      "evidence": "a visitor programme can damage a living tradition even when the building itself remains in good condition",
+      "category": "tfng",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "When should residents be able to influence decisions?",
+      "answers": [
+        "Before decisions are final"
+      ],
+      "explanation": "The passage says: \"A conversation held after all decisions are final gives residents little power\".",
+      "evidence": "A conversation held after all decisions are final gives residents little power",
+      "category": "detail",
+      "options": [
+        "Before decisions are final",
+        "Only after construction ends",
+        "Only after the tourist season"
+      ]
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "All residents are described as having identical interests.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage says: \"A community is not a single voice\".",
+      "evidence": "A community is not a single voice",
+      "category": "tfng",
+      "options": [
+        "FALSE",
+        "TRUE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "completion",
+      "prompt": "Managers can use meetings, short surveys and ongoing contact with local ______. ONE WORD.",
+      "answers": [
+        "organisations"
+      ],
+      "explanation": "The passage says: \"ongoing contact with local organisations\".",
+      "evidence": "ongoing contact with local organisations",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "What should monitoring include besides visitor numbers and income?",
+      "answers": [
+        "Residents' experience"
+      ],
+      "explanation": "The passage says: \"Monitoring should include residents' experience\".",
+      "evidence": "Monitoring should include residents' experience",
+      "category": "detail",
+      "options": [
+        "Residents' experience",
+        "Only ticket design",
+        "Only hotel colour"
+      ]
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What does the final paragraph suggest managers should do with trade-offs?",
+      "answers": [
+        "Make them visible and review them"
+      ],
+      "explanation": "The passage says: \"make trade-offs visible and review them\".",
+      "evidence": "make trade-offs visible and review them",
+      "category": "inference",
+      "options": [
+        "Make them visible and review them",
+        "Hide them until the next season",
+        "Assume all interests will agree"
+      ]
+    }
+  ]
+}

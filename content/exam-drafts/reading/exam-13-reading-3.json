@@ -1,0 +1,174 @@
+{
+  "id": "reading-3",
+  "title": "Whose language counts in open science?",
+  "text": "A. A research article can be free to download and still be difficult for many people to use. If it is written only in a language they do not read well, access exists in a technical sense but not in a practical one. A teacher, local official or patient may need a clear explanation before applying a finding. UNESCO's recommendation on open science includes multilingual knowledge and wider participation in the production and discussion of science. It treats access as more than the absence of a paywall.\n\nB. Translating every specialist paper into every language is not a realistic task for one laboratory. Researchers can still make useful choices. They may prepare a short account for people affected by a study, define technical terms and invite questions in the community's language. A translation must keep the limits of a finding, not only its most attractive claim. If a study concerns one region, a short summary should not imply that its result applies everywhere.\n\nC. Open science also concerns the materials behind a publication. A reader may need data, software or a description of the method to understand a claim. UNESCO describes scientific knowledge as including publications, research data and code, among other outputs. Those materials need clear labels and a suitable licence if others are expected to reuse them. 'Free to read' and 'free to adapt' are different permissions. A user should be able to tell which one applies.\n\nD. More voices can change the research question itself. Residents living near a river may notice a seasonal change that a visiting team did not plan to measure. Their observation is not automatically proof of a cause, but it can guide what the team tests. Collaboration works best when researchers explain how evidence will be evaluated and when local participants can challenge an interpretation. Inviting comments only after the final report leaves little room for that exchange.\n\nE. Openness has limits. Sharing an exact location could put a threatened species at risk. Publishing a private record could harm a person. Some communities may hold knowledge that they regard as sacred or secret. UNESCO's approach allows restrictions for such reasons. The aim is to give the widest responsible access, with a clear account of why particular information cannot be released. A blanket promise that everything will be public would ignore these duties.\n\nF. A multilingual summary, a reusable dataset and a community meeting solve different problems. None can stand in for the others. Together they can make a study easier to understand and easier to question. A research team can ask who is currently able to use its work, who is missing and what practical change would help. That question turns openness into a series of decisions throughout the study rather than a label attached at the end.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.unesco.org/en/legal-affairs/recommendation-open-science",
+    "attribution": "Original project passage informed by the linked official guidance. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "Why might a free article still be difficult to use?",
+      "answers": [
+        "Readers may not understand its language"
+      ],
+      "explanation": "The passage says: \"written only in a language they do not read well\".",
+      "evidence": "written only in a language they do not read well",
+      "category": "inference",
+      "options": [
+        "Readers may not understand its language",
+        "It contains no title",
+        "A free article cannot include data"
+      ]
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "What should a translated summary preserve?",
+      "answers": [
+        "The limits of the finding"
+      ],
+      "explanation": "The passage says: \"keep the limits of a finding\".",
+      "evidence": "keep the limits of a finding",
+      "category": "detail",
+      "options": [
+        "The limits of the finding",
+        "Only the most attractive claim",
+        "Every original sentence"
+      ]
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "A short account of a regional study should claim universal results.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage says: \"should not imply that its result applies everywhere\".",
+      "evidence": "should not imply that its result applies everywhere",
+      "category": "tfng",
+      "options": [
+        "FALSE",
+        "TRUE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "Which material besides publications is named as scientific knowledge?",
+      "answers": [
+        "Research data"
+      ],
+      "explanation": "The passage says: \"publications, research data and code\".",
+      "evidence": "publications, research data and code",
+      "category": "detail",
+      "options": [
+        "Research data",
+        "Only advertising posters",
+        "Only admission tickets"
+      ]
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "completion",
+      "prompt": "Reusable materials need clear labels and a suitable ______. ONE WORD.",
+      "answers": [
+        "licence"
+      ],
+      "explanation": "The passage says: \"a suitable licence\".",
+      "evidence": "a suitable licence",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "What can residents near a river contribute?",
+      "answers": [
+        "An observation that guides a new test"
+      ],
+      "explanation": "The passage says: \"it can guide what the team tests\".",
+      "evidence": "it can guide what the team tests",
+      "category": "inference",
+      "options": [
+        "An observation that guides a new test",
+        "Automatic proof of a cause",
+        "A replacement for every measurement"
+      ]
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "When can local participants best challenge an interpretation?",
+      "answers": [
+        "During the research process"
+      ],
+      "explanation": "The passage says: \"when local participants can challenge an interpretation\".",
+      "evidence": "when local participants can challenge an interpretation",
+      "category": "detail",
+      "options": [
+        "During the research process",
+        "Only after the final report",
+        "Only before a question exists"
+      ]
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "Why might a species location be withheld?",
+      "answers": [
+        "To avoid putting it at risk"
+      ],
+      "explanation": "The passage says: \"put a threatened species at risk\".",
+      "evidence": "put a threatened species at risk",
+      "category": "detail",
+      "options": [
+        "To avoid putting it at risk",
+        "To make a paywall",
+        "To shorten a paper"
+      ]
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "completion",
+      "prompt": "Some communities regard certain knowledge as sacred or ______. ONE WORD.",
+      "answers": [
+        "secret"
+      ],
+      "explanation": "The passage says: \"sacred or secret\".",
+      "evidence": "sacred or secret",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "How does the final paragraph describe openness?",
+      "answers": [
+        "A set of decisions throughout a study"
+      ],
+      "explanation": "The passage says: \"a series of decisions throughout the study rather than a label attached at the end\".",
+      "evidence": "a series of decisions throughout the study rather than a label attached at the end",
+      "category": "inference",
+      "options": [
+        "A set of decisions throughout a study",
+        "A label added only at the end",
+        "One translation that solves every problem"
+      ]
+    }
+  ]
+}
