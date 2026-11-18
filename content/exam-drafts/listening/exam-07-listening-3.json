@@ -1,0 +1,181 @@
+{
+  "id": "listening-3",
+  "title": "Making Polite Requests in Email",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2022/07/21/09690000-0a00-0242-5521-08da6b2f37a4_hq.mp3?download=1",
+  "audioSha256": "fe79aad33804bb93356c6998081b76ec004b9334660369eb30ef4d7ac464397e",
+  "durationSeconds": 331.572,
+  "transcriptFile": "exam-07-listening-3.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/making-polite-requests-in-email/6667153.html",
+    "attribution": "Faith Pirlo, VOA Learning English. Audio and transcript: VOA Learning English; reused with credit under VOA's public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "Why did Samuel write to the programme?",
+      "options": [
+        "To ask about effective email communication",
+        "To report a lost bag",
+        "To ask about a national park"
+      ],
+      "answers": [
+        "To ask about effective email communication"
+      ],
+      "explanation": "The programme credits his question.",
+      "evidence": "asking about how to communicate more effectively in email",
+      "category": "detail"
+    },
+    {
+      "id": "l22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "Which situation especially needs polite English email?",
+      "options": [
+        "Writing for a job or school",
+        "Only ordering a meal",
+        "Only playing a game"
+      ],
+      "answers": [
+        "Writing for a job or school"
+      ],
+      "explanation": "The introduction names both settings.",
+      "evidence": "emailing in English for a job or school",
+      "category": "detail"
+    },
+    {
+      "id": "l23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "What is the first suggested way to soften a request?",
+      "options": [
+        "Turn a command into a question",
+        "Remove the subject",
+        "Write only capital letters"
+      ],
+      "answers": [
+        "Turn a command into a question"
+      ],
+      "explanation": "The lesson begins with this conversion.",
+      "evidence": "turn the request into a question",
+      "category": "detail"
+    },
+    {
+      "id": "l24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "What is the question version of 'Please meet me at 5 PM'?",
+      "options": [
+        "Do you want to meet me at 5 PM?",
+        "Meet me at 5 PM!",
+        "I met you at 5 PM."
+      ],
+      "answers": [
+        "Do you want to meet me at 5 PM?"
+      ],
+      "explanation": "The programme supplies a yes/no question.",
+      "evidence": "Do you want to meet me at 5 PM?",
+      "category": "detail"
+    },
+    {
+      "id": "l25",
+      "number": 25,
+      "type": "completion",
+      "prompt": "A yes/no question can follow auxiliary verb + subject + main ______. ONE WORD.",
+      "answers": [
+        "verb"
+      ],
+      "maxWords": 1,
+      "explanation": "The lesson gives the pattern.",
+      "evidence": "Auxiliary Verb + Subject + Main Verb",
+      "category": "completion"
+    },
+    {
+      "id": "l26",
+      "number": 26,
+      "type": "tfng",
+      "prompt": "The word 'please' must appear in every polite email request.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The programme says it is not always required.",
+      "evidence": "We do not always have to use please",
+      "category": "tfng"
+    },
+    {
+      "id": "l27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "Which phrase is used to offer or request politely without 'please'?",
+      "options": [
+        "Would you like",
+        "You must",
+        "I order you"
+      ],
+      "answers": [
+        "Would you like"
+      ],
+      "explanation": "The report calls this a polite expression.",
+      "evidence": "Using “would like” is a polite way",
+      "category": "detail"
+    },
+    {
+      "id": "l28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "Which two modal verbs are described as more polite request forms?",
+      "options": [
+        "Could and would",
+        "Will and can",
+        "Must and shall"
+      ],
+      "answers": [
+        "Could and would"
+      ],
+      "explanation": "The lesson identifies could and would.",
+      "evidence": "“Could” and “Would” are the more polite forms",
+      "category": "detail"
+    },
+    {
+      "id": "l29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "Which sentence is an example of a polite modal request?",
+      "options": [
+        "Would you have time to help me?",
+        "Help me now.",
+        "You should not help me."
+      ],
+      "answers": [
+        "Would you have time to help me?"
+      ],
+      "explanation": "The modal example appears in the lesson.",
+      "evidence": "Would you have time to help me?",
+      "category": "detail"
+    },
+    {
+      "id": "l30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "How many ways to make email requests more polite are reviewed?",
+      "options": [
+        "Three",
+        "One",
+        "Seven"
+      ],
+      "answers": [
+        "Three"
+      ],
+      "explanation": "The closing recap counts them.",
+      "evidence": "three ways to make our requests more polite",
+      "category": "detail"
+    }
+  ]
+}

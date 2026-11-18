@@ -1,0 +1,178 @@
+{
+  "id": "reading-2",
+  "title": "When a hillside starts to move",
+  "text": "A. A landslide is the movement of rock, soil or debris down a slope. The word may suggest one dramatic wall of mud, but it covers different movements, including falls, slides and flows. Some happen rapidly, while others develop slowly. Gravity pulls material downhill all the time. Movement begins when that pull exceeds the strength holding a part of the slope in place.\n\nB. A slope's strength can change. Rain may enter the ground and alter the forces acting within soil. Snowmelt, changes in groundwater, stream erosion or construction can also matter. An earthquake can shake a slope that was already near failure. It is tempting to name one event as the sole cause, but many landslides result from several conditions acting together.\n\nC. Water is important, but the same amount of rain does not have the same effect everywhere. A steep hillside with loose debris responds differently from a gentler slope with stronger material. Past land use, vegetation and drainage also influence the setting. A rainfall warning should therefore be interpreted alongside local geology and observations rather than treated as a universal threshold for every hill.\n\nD. Monitoring can help scientists see change. Instruments may record rainfall, soil moisture, groundwater pressure and the movement of the slope itself. Repeated measurements can reveal a trend that a single visit would miss. Such data are still provisional at first: a sensor can malfunction, and a plot needs checking before it supports a strong conclusion. Monitoring improves knowledge, but it does not promise a precise prediction for every failure.\n\nE. Landslides can affect roads, homes and rivers. A flow that blocks a stream may create a separate flood risk; a slide entering water may generate waves. Those consequences show why planning cannot focus only on the place where movement begins. A community may map exposed areas, manage drainage and decide how to communicate warnings. The appropriate response depends on the site and on reliable local advice.\n\nF. The useful question is not merely whether rain fell before a landslide. It is how gravity, material strength, water and human activity interacted on a particular slope. This broader view helps scientists interpret monitoring records and helps planners reduce exposure. Uncertainty remains, but it is a reason to gather better evidence and prepare sensible responses, not to ignore the hazard.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.usgs.gov/faqs/what-a-landslide-and-what-causes-one?page=0",
+    "attribution": "Original project passage informed by the U.S. Geological Survey's landslide explanation and monitoring guide. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "What is a landslide?",
+      "options": [
+        "Material moving down a slope",
+        "A cloud moving across the sky",
+        "A tide rising at a coast"
+      ],
+      "answers": [
+        "Material moving down a slope"
+      ],
+      "explanation": "The opening defines the term.",
+      "evidence": "movement of rock, soil or debris down a slope",
+      "category": "detail"
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "tfng",
+      "prompt": "All landslides move as one fast wall of mud.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage lists different types and speeds.",
+      "evidence": "different movements, including falls, slides and flows",
+      "category": "tfng"
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "When does slope movement begin?",
+      "options": [
+        "When downhill forces exceed resistance",
+        "Only when a volcano erupts",
+        "Only after a road is built"
+      ],
+      "answers": [
+        "When downhill forces exceed resistance"
+      ],
+      "explanation": "Paragraph A explains the balance of forces.",
+      "evidence": "pull exceeds the strength holding a part of the slope",
+      "category": "detail"
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "Which event can shake an already unstable slope?",
+      "options": [
+        "An earthquake",
+        "A solar eclipse",
+        "A full moon"
+      ],
+      "answers": [
+        "An earthquake"
+      ],
+      "explanation": "Paragraph B names earthquake shaking.",
+      "evidence": "An earthquake can shake a slope",
+      "category": "detail"
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "tfng",
+      "prompt": "Every landslide has exactly one cause.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage explains interacting factors.",
+      "evidence": "many landslides result from several conditions",
+      "category": "tfng"
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "Why does equal rainfall not produce equal effects on every hill?",
+      "options": [
+        "Slope material and shape differ",
+        "Rain has no effect on soil",
+        "All slopes have identical drainage"
+      ],
+      "answers": [
+        "Slope material and shape differ"
+      ],
+      "explanation": "Paragraph C compares slopes.",
+      "evidence": "same amount of rain does not have the same effect everywhere",
+      "category": "detail"
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "completion",
+      "prompt": "Instruments may measure groundwater ______. ONE WORD.",
+      "answers": [
+        "pressure"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph D lists monitoring variables.",
+      "evidence": "groundwater pressure",
+      "category": "completion"
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "Why should new sensor data be checked?",
+      "options": [
+        "A sensor can malfunction",
+        "Every instrument is always wrong",
+        "Only photographs count"
+      ],
+      "answers": [
+        "A sensor can malfunction"
+      ],
+      "explanation": "The passage explains the provisional nature of data.",
+      "evidence": "a sensor can malfunction",
+      "category": "detail"
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "What secondary risk can follow a blocked stream?",
+      "options": [
+        "Flooding",
+        "A meteor shower",
+        "A drought in every region"
+      ],
+      "answers": [
+        "Flooding"
+      ],
+      "explanation": "Paragraph E connects blockage and flood risk.",
+      "evidence": "may create a separate flood risk",
+      "category": "detail"
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What is the main lesson of the passage?",
+      "options": [
+        "Assess interacting causes and prepare locally",
+        "Treat rain as the only cause",
+        "Assume monitoring predicts every slide"
+      ],
+      "answers": [
+        "Assess interacting causes and prepare locally"
+      ],
+      "explanation": "The conclusion emphasizes interactions and preparation.",
+      "evidence": "gravity, material strength, water and human activity interacted",
+      "category": "detail"
+    }
+  ]
+}

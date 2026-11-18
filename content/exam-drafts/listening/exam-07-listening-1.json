@@ -1,0 +1,177 @@
+{
+  "id": "listening-1",
+  "title": "History and Nature at Dry Tortugas",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2016/04/07/fdd52876-dc36-4a6b-ae54-5c9a52c5dcab_hq.mp3?download=1",
+  "audioSha256": "5677f040ddef1e28b6a25b8ee50fdb37a15f36428d1516e9baadf2f0ab30c5e9",
+  "durationSeconds": 578.22,
+  "transcriptFile": "exam-07-listening-1.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/history-and-nature-at-dry-tortugas-national-park/3275242.html",
+    "attribution": "Ashley Thompson, VOA Learning English, with National Park Service material. Audio and transcript: VOA Learning English; reused with credit under VOA's public-domain policy."
+  },
+  "questions": [
+    {
+      "id": "l1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "How many small islands are in Dry Tortugas National Park?",
+      "options": [
+        "Seven",
+        "Three",
+        "Twelve"
+      ],
+      "answers": [
+        "Seven"
+      ],
+      "explanation": "The opening gives the island count.",
+      "evidence": "It includes seven small islands",
+      "category": "detail"
+    },
+    {
+      "id": "l2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "How far are the islands from the Florida coast?",
+      "options": [
+        "About 200 kilometres",
+        "About 20 kilometres",
+        "About 2,000 kilometres"
+      ],
+      "answers": [
+        "About 200 kilometres"
+      ],
+      "explanation": "The distance is stated near the beginning.",
+      "evidence": "about 200 kilometers off the coast",
+      "category": "detail"
+    },
+    {
+      "id": "l3",
+      "number": 3,
+      "type": "completion",
+      "prompt": "Ponce de Leon arrived by ship in ______. ONE NUMBER.",
+      "answers": [
+        "1513"
+      ],
+      "maxWords": 1,
+      "explanation": "The speaker dates the explorer's arrival.",
+      "evidence": "He arrived by ship in 1513",
+      "category": "completion"
+    },
+    {
+      "id": "l4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "What does the Spanish word 'tortuga' mean?",
+      "options": [
+        "Turtle",
+        "Fort",
+        "Island"
+      ],
+      "answers": [
+        "Turtle"
+      ],
+      "explanation": "The report translates the word.",
+      "evidence": "Spanish word for “turtle",
+      "category": "detail"
+    },
+    {
+      "id": "l5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "Why did early maps add 'dry' to the islands' name?",
+      "options": [
+        "There was no fresh water",
+        "There were no trees",
+        "The islands had no rain ever"
+      ],
+      "answers": [
+        "There was no fresh water"
+      ],
+      "explanation": "Ships were warned about water supply.",
+      "evidence": "they could not find fresh water there",
+      "category": "detail"
+    },
+    {
+      "id": "l6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "What did Thomas Jefferson hope the islands would help protect?",
+      "options": [
+        "Ships in the Florida Straits",
+        "Mountain climbers",
+        "Railway stations"
+      ],
+      "answers": [
+        "Ships in the Florida Straits"
+      ],
+      "explanation": "His proposal concerned maritime defence.",
+      "evidence": "help protect ships traveling",
+      "category": "detail"
+    },
+    {
+      "id": "l7",
+      "number": 7,
+      "type": "completion",
+      "prompt": "Construction on Fort Jefferson began in ______. ONE NUMBER.",
+      "answers": [
+        "1848"
+      ],
+      "maxWords": 1,
+      "explanation": "The building date follows U.S. control of Florida.",
+      "evidence": "Construction on a military fort began in 1848",
+      "category": "completion"
+    },
+    {
+      "id": "l8",
+      "number": 8,
+      "type": "tfng",
+      "prompt": "Fort Jefferson was fully completed and never needed repairs.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The report says it was unfinished and needed continuing work.",
+      "evidence": "Fort Jefferson was never really completed",
+      "category": "tfng"
+    },
+    {
+      "id": "l9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "Why did the army leave Fort Jefferson in 1874?",
+      "options": [
+        "Modern artillery made it less useful",
+        "All islands disappeared",
+        "The fort became a hotel"
+      ],
+      "answers": [
+        "Modern artillery made it less useful"
+      ],
+      "explanation": "New weapons made the fort obsolete.",
+      "evidence": "Modern artillery made the fort no longer useful",
+      "category": "detail"
+    },
+    {
+      "id": "l10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "Why are visitors barred from some park islands?",
+      "options": [
+        "To protect nesting birds",
+        "To protect a railway",
+        "To keep people away from a school"
+      ],
+      "answers": [
+        "To protect nesting birds"
+      ],
+      "explanation": "Restrictions protect birds laying eggs.",
+      "evidence": "to protect birds that are laying eggs",
+      "category": "detail"
+    }
+  ]
+}
