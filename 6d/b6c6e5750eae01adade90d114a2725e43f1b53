@@ -1,0 +1,45 @@
+content/exam-drafts/listening/transcripts/exam-12-listening-1.txt
+  s_fe0fd92ea6db40::t_94d62e0dfe0a82 1-75
+content/exam-drafts/listening/exam-12-listening-2.json
+  s_fe0fd92ea6db40::t_1de556ff8f59d4 1-181
+vercel.json
+  s_fe0fd92ea6db40::t_a5c5d5cec8bf0c 4
+content/exam-drafts/listening/transcripts/exam-12-listening-3.txt
+  s_fe0fd92ea6db40::t_829e8a55558009 1-82
+tests/e2e/app.spec.ts
+  s_fe0fd92ea6db40::t_3b6dd87cb87832 53,55,58,67
+  s_fe0fd92ea6db40::t_f39957c442d5ca 69
+content/exam-drafts/README.md
+  s_fe0fd92ea6db40::t_3c98d83663753d 7,9,11
+README.md
+  s_fe0fd92ea6db40::t_4141234d389ea0 70
+CLOUD_IMPLEMENTATION_STATUS.md
+  s_fe0fd92ea6db40::t_e790099a9c5bd0 3,37
+IMPLEMENTATION_STATUS.md
+  s_fe0fd92ea6db40::t_dd779e1154a270 7-9,15-16,29,31,65
+  s_fe0fd92ea6db40::t_d897751e69cc65 37-38
+  s_fe0fd92ea6db40::t_7212e28bfe9811 30,57
+content/exam-drafts/listening/transcripts/exam-12-listening-2.txt
+  s_fe0fd92ea6db40::t_a12048abf7e7c4 1-26
+content/exam-drafts/listening/exam-12-listening-3.json
+  s_fe0fd92ea6db40::t_1de556ff8f59d4 1-181
+content/exam-drafts/listening/exam-12-listening-1.json
+  s_fe0fd92ea6db40::t_1de556ff8f59d4 1-119,122-136,139-153,156-177
+  s_fe0fd92ea6db40::t_f2b1555b95d1ea 120-121,137-138,154-155
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6db6c6e5750eae01adade90d114a2725e43f1b53",
+  "prompts": {},
+  "sessions": {
+    "s_fe0fd92ea6db40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e7cb-3147-7e30-9a3f-1ccd2f4d1272",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}
