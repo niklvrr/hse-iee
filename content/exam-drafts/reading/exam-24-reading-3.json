@@ -1,0 +1,182 @@
+{
+  "id": "reading-3",
+  "title": "A monument needs a place, not only an idea",
+  "text": "A. A group proposes a monument to a local scientist. It has a drawing and a fundraising plan, but the proposed square is already crowded with market stalls and a bus stop. The work may be admirable while the location is unsuitable. A public monument is a decision about shared space as well as a decision about who deserves recognition.\n\nB. New York City's guidance for proposed monuments asks groups to suggest a site, while the responsible city agency makes the final location choice. Officials consider control of the land, feasibility, maintenance, safety and connection to the subject. These factors can pull in different directions. A historically meaningful corner may be too narrow for safe access, while a wide plaza may have little link to the person being remembered.\n\nC. The design should be understood from more than one viewpoint. A monument seen from a path may look different from one viewed across a street. People with limited vision may need an accessible description or a way to approach safely. A tall base can make an inscription impossible to read. A site visit with varied users can reveal these issues before construction.\n\nD. Memory also changes over time. New research may add complexity to a celebrated person's story. The city can provide context through a label, a digital resource or public programmes, rather than assuming a statue can explain everything by itself. That does not settle every disagreement, but it gives visitors a way to learn why the work was placed there and what evidence supports its interpretation.\n\nE. The area around a monument must still work for daily life. Deliveries, emergency access, shade, seating and pedestrian movement are not minor details. If the work blocks a route, people may come to resent it. A good design allows reflection without making ordinary use of the square difficult.\n\nF. Choosing a monument site is therefore a public planning process. The subject, artwork and place should support one another. A persuasive proposal explains not just who should be remembered, but why this location can carry the memory safely and meaningfully for years.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.nyc.gov/site/dclapercentforart/about/monuments-criteria.page",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "Why can a good monument proposal still be unsuitable?",
+      "answers": [
+        "The site may be crowded"
+      ],
+      "explanation": "The passage says: \"location is unsuitable\".",
+      "evidence": "location is unsuitable",
+      "category": "detail",
+      "options": [
+        "The site may be crowded",
+        "The subject is a scientist",
+        "It has a drawing"
+      ]
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "Who makes the final NYC site choice?",
+      "answers": [
+        "The responsible city agency"
+      ],
+      "explanation": "The passage says: \"responsible city agency makes the final location choice\".",
+      "evidence": "responsible city agency makes the final location choice",
+      "category": "detail",
+      "options": [
+        "The responsible city agency",
+        "Only the proposing group",
+        "Only tourists"
+      ]
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "What is one factor in site selection?",
+      "answers": [
+        "Land control"
+      ],
+      "explanation": "The passage says: \"control of the land, feasibility\".",
+      "evidence": "control of the land, feasibility",
+      "category": "detail",
+      "options": [
+        "Land control",
+        "Only paint color",
+        "Only ticket demand"
+      ]
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "Why might a historic corner be rejected?",
+      "answers": [
+        "It may be too narrow for access"
+      ],
+      "explanation": "The passage says: \"too narrow for safe access\".",
+      "evidence": "too narrow for safe access",
+      "category": "detail",
+      "options": [
+        "It may be too narrow for access",
+        "It has a history",
+        "It has too much shade"
+      ]
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "Why view a design from different positions?",
+      "answers": [
+        "Its appearance and access change"
+      ],
+      "explanation": "The passage says: \"look different from one viewed across a street\".",
+      "evidence": "look different from one viewed across a street",
+      "category": "detail",
+      "options": [
+        "Its appearance and access change",
+        "Only artists walk",
+        "The square is always empty"
+      ]
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "What can make an inscription unreadable?",
+      "answers": [
+        "A tall base"
+      ],
+      "explanation": "The passage says: \"tall base can make an inscription impossible to read\".",
+      "evidence": "tall base can make an inscription impossible to read",
+      "category": "detail",
+      "options": [
+        "A tall base",
+        "A clear label",
+        "A low path"
+      ]
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "How can a city add context to a statue?",
+      "answers": [
+        "Labels or public programmes"
+      ],
+      "explanation": "The passage says: \"through a label, a digital resource or public programmes\".",
+      "evidence": "through a label, a digital resource or public programmes",
+      "category": "detail",
+      "options": [
+        "Labels or public programmes",
+        "Only more stone",
+        "Only a higher base"
+      ]
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "What daily uses must remain possible?",
+      "answers": [
+        "Deliveries and pedestrian movement"
+      ],
+      "explanation": "The passage says: \"Deliveries, emergency access, shade, seating and pedestrian movement\".",
+      "evidence": "Deliveries, emergency access, shade, seating and pedestrian movement",
+      "category": "detail",
+      "options": [
+        "Deliveries and pedestrian movement",
+        "Only photography",
+        "Only ceremonies"
+      ]
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "What may happen if a monument blocks a route?",
+      "answers": [
+        "People may resent it"
+      ],
+      "explanation": "The passage says: \"people may come to resent it\".",
+      "evidence": "people may come to resent it",
+      "category": "detail",
+      "options": [
+        "People may resent it",
+        "The route widens",
+        "The work becomes safer"
+      ]
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What must a persuasive proposal explain?",
+      "answers": [
+        "Why the location fits the memory"
+      ],
+      "explanation": "The passage says: \"why this location can carry the memory\".",
+      "evidence": "why this location can carry the memory",
+      "category": "detail",
+      "options": [
+        "Why the location fits the memory",
+        "Only a fundraising total",
+        "Only the artist's biography"
+      ]
+    }
+  ]
+}

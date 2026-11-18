@@ -1,0 +1,182 @@
+{
+  "id": "reading-2",
+  "title": "Who looks after the sculpture?",
+  "text": "A. A city installs a sculpture beside a library. On opening day the surface is polished and the artist explains its meaning. Five years later, rain has stained one side and a small piece is loose. Nobody remembers which department promised to inspect it. The problem began before installation, when the project had no clear plan for the work's life after the ceremony.\n\nB. New York City's public design review checklist asks for a maintenance plan as an artwork proposal develops. Such a plan can name materials, expected life, methods of cleaning, responsible staff and funding. The details differ for a stone sculpture, a digital screen and a painted wall. A generic promise to 'maintain as needed' gives future staff too little guidance.\n\nC. The artist's intention matters during repair. Replacing a worn part with a shiny modern material may alter the work's appearance. A conservator can help decide what should be cleaned, replaced or left visible as part of aging. The plan can record the artist's preferences while the artist is available to explain them. That record helps when the original project team has moved on.\n\nD. Money must be considered honestly. If only installation is funded, the city may inherit a work it cannot care for. Setting aside funds or identifying a long-term owner reduces that risk. This is not a reason to avoid public art; it is part of treating art as a public asset rather than a temporary decoration.\n\nE. Some works have a limited intended life. A mural may be planned for ten years, while a monument may be expected to last far longer. The city should decide what happens when a work reaches the end of its useful life. Removal, relocation or replacement can be sensitive, especially if residents have built memories around it. An open process helps explain the choice.\n\nF. Good stewardship continues after a work is unveiled. Regular inspection can catch a small problem before it becomes dangerous or expensive. A clear record of materials and responsibilities lets future staff act without guessing. Public art remains public only when the city accepts the duty to care for it.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.nyc.gov/assets/designcommission/downloads/pdf/checklists/PDC_Checklist_Artwork_Install.pdf",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "What went wrong with the library sculpture project?",
+      "answers": [
+        "No long-term care plan"
+      ],
+      "explanation": "The passage says: \"no clear plan for the work's life\".",
+      "evidence": "no clear plan for the work's life",
+      "category": "detail",
+      "options": [
+        "No long-term care plan",
+        "No opening ceremony",
+        "No artist statement"
+      ]
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "What does NYC's review checklist request?",
+      "answers": [
+        "A maintenance plan"
+      ],
+      "explanation": "The passage says: \"asks for a maintenance plan\".",
+      "evidence": "asks for a maintenance plan",
+      "category": "detail",
+      "options": [
+        "A maintenance plan",
+        "Only visitor votes",
+        "Only ticket prices"
+      ]
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "Why is 'maintain as needed' weak?",
+      "answers": [
+        "It gives too little guidance"
+      ],
+      "explanation": "The passage says: \"too little guidance\".",
+      "evidence": "too little guidance",
+      "category": "detail",
+      "options": [
+        "It gives too little guidance",
+        "It costs too much ink",
+        "It names too many people"
+      ]
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "Why record the artist's preferences?",
+      "answers": [
+        "To guide later repairs"
+      ],
+      "explanation": "The passage says: \"record the artist's preferences\".",
+      "evidence": "record the artist's preferences",
+      "category": "detail",
+      "options": [
+        "To guide later repairs",
+        "To avoid conservation",
+        "To shorten the work's life"
+      ]
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "Who can advise on a worn part?",
+      "answers": [
+        "A conservator"
+      ],
+      "explanation": "The passage says: \"A conservator can help decide\".",
+      "evidence": "A conservator can help decide",
+      "category": "detail",
+      "options": [
+        "A conservator",
+        "Only a bus driver",
+        "Only visitors"
+      ]
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "What happens if only installation is funded?",
+      "answers": [
+        "Care may lack money"
+      ],
+      "explanation": "The passage says: \"inherit a work it cannot care for\".",
+      "evidence": "inherit a work it cannot care for",
+      "category": "detail",
+      "options": [
+        "Care may lack money",
+        "The work never ages",
+        "Staff have a larger budget"
+      ]
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "Can public artworks have different intended lifespans?",
+      "answers": [
+        "Yes"
+      ],
+      "explanation": "The passage says: \"limited intended life\".",
+      "evidence": "limited intended life",
+      "category": "detail",
+      "options": [
+        "Yes",
+        "No",
+        "Only digital works do"
+      ]
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "Why can removal be sensitive?",
+      "answers": [
+        "Residents may have memories of the work"
+      ],
+      "explanation": "The passage says: \"residents have built memories around it\".",
+      "evidence": "residents have built memories around it",
+      "category": "detail",
+      "options": [
+        "Residents may have memories of the work",
+        "The work has no owner",
+        "All repairs are illegal"
+      ]
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "What can regular inspection prevent?",
+      "answers": [
+        "Small damage becoming expensive"
+      ],
+      "explanation": "The passage says: \"catch a small problem before it becomes dangerous or expensive\".",
+      "evidence": "catch a small problem before it becomes dangerous or expensive",
+      "category": "detail",
+      "options": [
+        "Small damage becoming expensive",
+        "All weather",
+        "Every opinion"
+      ]
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What duty does a city accept with public art?",
+      "answers": [
+        "To care for it"
+      ],
+      "explanation": "The passage says: \"duty to care for it\".",
+      "evidence": "duty to care for it",
+      "category": "detail",
+      "options": [
+        "To care for it",
+        "To sell it quickly",
+        "To hide it indoors"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": "reading-2",
+  "title": "A dune changes during a storm",
+  "text": "A. A sandy dune can protect homes behind a beach by standing between them and storm water. It is tempting to treat its height as a fixed number in a plan. During a storm, however, waves can move sand, cut into the dune or deposit it elsewhere. A barrier that looks high before the event may change while it is doing its work. Protection depends on the process, not only on the starting shape.\n\nB. A 2026 United States Geological Survey report on dune-based flood mitigation stresses that the benefit depends on both the storm and the way the dune changes during it. Sea level rise can alter the starting water level for future storms. A design based only on past conditions may therefore offer less protection later. The research does not say dunes are useless; it says their performance must be tested under changing conditions.\n\nC. Dunes can be supported by careful management. Vegetation helps hold sand, while marked paths can prevent people from cutting many informal tracks through the slope. After a storm, staff may need to survey the new shape before deciding whether to add sand or allow natural recovery. Rebuilding every dune to an identical profile may ignore how sand moves along the coast.\n\nD. A town must also decide what it is protecting and for how long. A road, homes and a seasonal beach kiosk have different consequences if flooded. The cost of rebuilding a dune after repeated storms may be compared with other measures, including changing land use or moving a vulnerable structure. Those choices involve residents as well as engineers.\n\nE. Maps can show where a dune might reduce flooding, but they include assumptions about storm size and future sea level. A single line on a map should not be read as a promise that water will never pass it. Planners can show a range of possible outcomes and explain where uncertainty is greatest. People then understand why maintenance or an additional measure may be needed.\n\nF. A dune is a changing coastal system. It can provide valuable protection and habitat, but its value should be checked after storms and revisited as conditions change. The strongest plan treats the dune as something to observe and manage, not as a permanent wall made of sand.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.usgs.gov/centers/pcmsc/news/morphodynamics-dune-based-coastal-flood-mitigation-under-sea-level-rise",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "Why is a dune's starting height insufficient?",
+      "answers": [
+        "Storms can reshape it"
+      ],
+      "explanation": "The passage says: \"waves can move sand, cut into the dune\".",
+      "evidence": "waves can move sand, cut into the dune",
+      "category": "detail",
+      "options": [
+        "Storms can reshape it",
+        "Sand is always fixed",
+        "Height is never measured"
+      ]
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "What two factors affect dune protection in the cited report?",
+      "answers": [
+        "Storm conditions and dune change"
+      ],
+      "explanation": "The passage says: \"both the storm and the way the dune changes\".",
+      "evidence": "both the storm and the way the dune changes",
+      "category": "detail",
+      "options": [
+        "Storm conditions and dune change",
+        "Only beach width and visitors",
+        "Only plant color"
+      ]
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "What can sea level rise alter?",
+      "answers": [
+        "The starting water level"
+      ],
+      "explanation": "The passage says: \"starting water level for future storms\".",
+      "evidence": "starting water level for future storms",
+      "category": "detail",
+      "options": [
+        "The starting water level",
+        "The dune's name",
+        "The number of roads"
+      ]
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "Does the report say dunes are useless?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says: \"does not say dunes are useless\".",
+      "evidence": "does not say dunes are useless",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes",
+        "Only in summer"
+      ]
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "What can help hold dune sand?",
+      "answers": [
+        "Vegetation"
+      ],
+      "explanation": "The passage says: \"Vegetation helps hold sand\".",
+      "evidence": "Vegetation helps hold sand",
+      "category": "detail",
+      "options": [
+        "Vegetation",
+        "Informal tracks",
+        "A shopping centre"
+      ]
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "Why survey after a storm?",
+      "answers": [
+        "To see the new dune shape"
+      ],
+      "explanation": "The passage says: \"survey the new shape\".",
+      "evidence": "survey the new shape",
+      "category": "detail",
+      "options": [
+        "To see the new dune shape",
+        "To count only visitors",
+        "To stop all waves"
+      ]
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "Why might identical rebuilding be unwise?",
+      "answers": [
+        "It ignores sand movement"
+      ],
+      "explanation": "The passage says: \"ignore how sand moves along the coast\".",
+      "evidence": "ignore how sand moves along the coast",
+      "category": "detail",
+      "options": [
+        "It ignores sand movement",
+        "It is always required by law",
+        "It prevents surveys"
+      ]
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "What uses have different flood consequences?",
+      "answers": [
+        "Homes and a seasonal kiosk"
+      ],
+      "explanation": "The passage says: \"A road, homes and a seasonal beach kiosk\".",
+      "evidence": "A road, homes and a seasonal beach kiosk",
+      "category": "detail",
+      "options": [
+        "Homes and a seasonal kiosk",
+        "Only identical buildings",
+        "Only open water"
+      ]
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "What should planners explain about maps?",
+      "answers": [
+        "Their assumptions and uncertainty"
+      ],
+      "explanation": "The passage says: \"assumptions about storm size and future sea level\".",
+      "evidence": "assumptions about storm size and future sea level",
+      "category": "detail",
+      "options": [
+        "Their assumptions and uncertainty",
+        "Only their colors",
+        "That they guarantee safety"
+      ]
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "How should a dune be treated in a strong plan?",
+      "answers": [
+        "As a changing system to monitor"
+      ],
+      "explanation": "The passage says: \"something to observe and manage\".",
+      "evidence": "something to observe and manage",
+      "category": "detail",
+      "options": [
+        "As a changing system to monitor",
+        "As a permanent concrete wall",
+        "As decoration only"
+      ]
+    }
+  ]
+}

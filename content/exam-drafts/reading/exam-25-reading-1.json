@@ -1,0 +1,182 @@
+{
+  "id": "reading-1",
+  "title": "The package that never existed",
+  "text": "A. A shop replaces a large box with a smaller one. Customers may still throw the new box away, but less material was produced in the first place. This is source reduction. It is less visible than a bright recycling bin because there is no discarded object to display. Yet avoiding waste can save resources before collection, sorting and processing are needed.\n\nB. The United States Environmental Protection Agency's waste hierarchy places reduction and reuse ahead of recycling. This is a general guide, not a claim that every particular package has the same impact. A heavy reusable container may need many trips to make sense, while a very light single-use wrapper may protect food from spoiling. Comparing options requires attention to materials, transport and how often an item is actually used.\n\nC. A business can reduce packaging by changing the product as well as the box. It might ship concentrated soap that uses less water and a smaller container. It might remove an unnecessary inner tray or design a box that fits its contents more closely. But reduction should not make the product easy to damage. A broken item and replacement delivery can create more waste than the packaging saved.\n\nD. Reuse requires a system. A customer must be able to return a container, and someone must clean and inspect it. A deposit may encourage returns, but it can also make a product harder to afford at the first purchase. A shop should test whether customers can bring containers back conveniently and whether the cleaning process uses reasonable resources.\n\nE. Recycling remains useful when reduction and reuse are not practical. It depends on collection rules and facilities. A label that says a material is technically recyclable does not prove that the local system accepts it. Consumers need clear instructions, and companies need to design packages that can actually be sorted and processed where they are sold.\n\nF. The best waste choice often begins before a package enters a bin. Ask whether the package is needed, whether it can be smaller, and whether a realistic reuse route exists. Recycling is a valuable later step, but it cannot recover material that was never collected or repair a product damaged by poor design.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.epa.gov/smm/sustainable-materials-management-non-hazardous-materials-and-waste-management-hierarchy",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "What is source reduction in the box example?",
+      "answers": [
+        "Using less material at production"
+      ],
+      "explanation": "The passage says: \"less material was produced in the first place\".",
+      "evidence": "less material was produced in the first place",
+      "category": "detail",
+      "options": [
+        "Using less material at production",
+        "Sorting more waste",
+        "Printing a new label"
+      ]
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "Which strategies does EPA place ahead of recycling?",
+      "answers": [
+        "Reduction and reuse"
+      ],
+      "explanation": "The passage says: \"places reduction and reuse ahead of recycling\".",
+      "evidence": "places reduction and reuse ahead of recycling",
+      "category": "detail",
+      "options": [
+        "Reduction and reuse",
+        "Landfill and burning",
+        "Only composting"
+      ]
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "Why may a reusable container need many trips?",
+      "answers": [
+        "To justify its resources"
+      ],
+      "explanation": "The passage says: \"may need many trips\".",
+      "evidence": "may need many trips",
+      "category": "detail",
+      "options": [
+        "To justify its resources",
+        "To become recyclable",
+        "To fit a label"
+      ]
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "What can a light wrapper help prevent?",
+      "answers": [
+        "Food spoilage"
+      ],
+      "explanation": "The passage says: \"protect food from spoiling\".",
+      "evidence": "protect food from spoiling",
+      "category": "detail",
+      "options": [
+        "Food spoilage",
+        "All packaging costs",
+        "Every delivery"
+      ]
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "How could a business reduce package size?",
+      "answers": [
+        "Remove an unnecessary tray"
+      ],
+      "explanation": "The passage says: \"remove an unnecessary inner tray\".",
+      "evidence": "remove an unnecessary inner tray",
+      "category": "detail",
+      "options": [
+        "Remove an unnecessary tray",
+        "Add a second box",
+        "Use more filler"
+      ]
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "Why should packaging not be cut too far?",
+      "answers": [
+        "The product may be damaged"
+      ],
+      "explanation": "The passage says: \"make the product easy to damage\".",
+      "evidence": "make the product easy to damage",
+      "category": "detail",
+      "options": [
+        "The product may be damaged",
+        "The bin may be empty",
+        "The label may be smaller"
+      ]
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "What does a reuse system need?",
+      "answers": [
+        "Returns, cleaning and inspection"
+      ],
+      "explanation": "The passage says: \"clean and inspect it\".",
+      "evidence": "clean and inspect it",
+      "category": "detail",
+      "options": [
+        "Returns, cleaning and inspection",
+        "Only a logo",
+        "Only a larger box"
+      ]
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "What drawback can a deposit have?",
+      "answers": [
+        "Higher first purchase cost"
+      ],
+      "explanation": "The passage says: \"harder to afford at the first purchase\".",
+      "evidence": "harder to afford at the first purchase",
+      "category": "detail",
+      "options": [
+        "Higher first purchase cost",
+        "Lower return rates always",
+        "No cleaning need"
+      ]
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "Does 'recyclable' prove local acceptance?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says: \"does not prove that the local system accepts it\".",
+      "evidence": "does not prove that the local system accepts it",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes",
+        "Only for glass"
+      ]
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What is the first waste question suggested?",
+      "answers": [
+        "Whether the package is needed"
+      ],
+      "explanation": "The passage says: \"whether the package is needed\".",
+      "evidence": "whether the package is needed",
+      "category": "detail",
+      "options": [
+        "Whether the package is needed",
+        "Which bin is brightest",
+        "How to advertise it"
+      ]
+    }
+  ]
+}

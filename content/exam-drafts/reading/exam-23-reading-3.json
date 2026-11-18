@@ -1,0 +1,182 @@
+{
+  "id": "reading-3",
+  "title": "The edge between land and water",
+  "text": "A. A hard sea wall can give a clear boundary between land and water. It may also reflect wave energy and leave little room for a marsh to move as sea level changes. A living shoreline works with a softer edge. Plants, sand and sometimes low structures can hold the bank while preserving habitat. The comparison is not a contest in which one solution always wins; each coast has its own conditions.\n\nB. NOAA explains that living shorelines are commonly used on bays, estuaries and tributaries. Marsh plants can trap sediment from tidal water and gradually raise the surface. Oyster reefs may act as small barriers to waves while providing places for marine life. These effects depend on a healthy system and enough space. A narrow strip squeezed between a road and deep water may have limited room to adapt.\n\nC. A project can have several goals. Residents may want less erosion, clearer water, access to fishing and protection during storms. These goals should be written down before construction. If a design reduces erosion but closes the only public access point, people may reasonably question whether it serves the community. A shoreline project should be evaluated against all its promised outcomes.\n\nD. Measurement takes time. Staff can mark the bank's position, check plant survival and observe how sediment builds up. A single photo after installation shows appearance, not long-term performance. Storms provide demanding tests, but even ordinary tides can reveal whether water is flowing as expected. Results should be reported so future projects can learn from successes and failures.\n\nE. A hard structure may still be needed where wave energy is high or buildings leave no room for a softer approach. A hybrid design can combine a limited structure with habitat features. Engineers should explain the trade-offs, including maintenance costs and effects on neighbouring shorelines. The choice should follow evidence about the site rather than a slogan about nature.\n\nF. Coastal protection is strongest when physical safety and ecological health are planned together. A living shoreline can offer both, but it needs suitable conditions and continuing care. People who use the shore should be able to see what the project is meant to do and whether it is doing it.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://oceanservice.noaa.gov/facts/living-shoreline.html",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "What can a hard sea wall limit?",
+      "answers": [
+        "Marsh movement"
+      ],
+      "explanation": "The passage says: \"little room for a marsh to move\".",
+      "evidence": "little room for a marsh to move",
+      "category": "detail",
+      "options": [
+        "Marsh movement",
+        "All wave action",
+        "Every coastal road"
+      ]
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "Where are living shorelines commonly used?",
+      "answers": [
+        "Bays and estuaries"
+      ],
+      "explanation": "The passage says: \"bays, estuaries and tributaries\".",
+      "evidence": "bays, estuaries and tributaries",
+      "category": "detail",
+      "options": [
+        "Bays and estuaries",
+        "Only open oceans",
+        "Only mountains"
+      ]
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "What can marsh plants trap?",
+      "answers": [
+        "Sediment"
+      ],
+      "explanation": "The passage says: \"trap sediment from tidal water\".",
+      "evidence": "trap sediment from tidal water",
+      "category": "detail",
+      "options": [
+        "Sediment",
+        "Airplanes",
+        "Plastic bottles only"
+      ]
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "What can oyster reefs provide?",
+      "answers": [
+        "Small wave barriers and habitat"
+      ],
+      "explanation": "The passage says: \"small barriers to waves\".",
+      "evidence": "small barriers to waves",
+      "category": "detail",
+      "options": [
+        "Small wave barriers and habitat",
+        "A paved road",
+        "A shopping area"
+      ]
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "Why write project goals before building?",
+      "answers": [
+        "To evaluate outcomes later"
+      ],
+      "explanation": "The passage says: \"goals should be written down before construction\".",
+      "evidence": "goals should be written down before construction",
+      "category": "detail",
+      "options": [
+        "To evaluate outcomes later",
+        "To avoid public meetings",
+        "To guarantee no storms"
+      ]
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "Why might residents question a design?",
+      "answers": [
+        "It could close public access"
+      ],
+      "explanation": "The passage says: \"closes the only public access point\".",
+      "evidence": "closes the only public access point",
+      "category": "detail",
+      "options": [
+        "It could close public access",
+        "It has plants",
+        "It reduces erosion"
+      ]
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "What does one opening-day photo fail to show?",
+      "answers": [
+        "Long-term performance"
+      ],
+      "explanation": "The passage says: \"not long-term performance\".",
+      "evidence": "not long-term performance",
+      "category": "detail",
+      "options": [
+        "Long-term performance",
+        "The color of plants",
+        "The date"
+      ]
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "When might a hard structure still be needed?",
+      "answers": [
+        "Where wave energy is high"
+      ],
+      "explanation": "The passage says: \"where wave energy is high\".",
+      "evidence": "where wave energy is high",
+      "category": "detail",
+      "options": [
+        "Where wave energy is high",
+        "Whenever plants grow",
+        "Only on rivers"
+      ]
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "What can a hybrid design combine?",
+      "answers": [
+        "Structure and habitat features"
+      ],
+      "explanation": "The passage says: \"limited structure with habitat features\".",
+      "evidence": "limited structure with habitat features",
+      "category": "detail",
+      "options": [
+        "Structure and habitat features",
+        "Only sand and tickets",
+        "Only two walls"
+      ]
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What should shoreline users be able to see?",
+      "answers": [
+        "Whether goals are being met"
+      ],
+      "explanation": "The passage says: \"whether it is doing it\".",
+      "evidence": "whether it is doing it",
+      "category": "detail",
+      "options": [
+        "Whether goals are being met",
+        "Only construction cost",
+        "Only the designer's name"
+      ]
+    }
+  ]
+}

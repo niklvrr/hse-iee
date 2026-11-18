@@ -1,0 +1,182 @@
+{
+  "id": "reading-1",
+  "title": "Where a living shoreline belongs",
+  "text": "A. A coastal town wants to stop a riverbank from eroding. One proposal is a wall of concrete; another uses plants, sand and small structures that let the edge remain partly natural. The second approach is often called a living shoreline. It can hold soil while giving fish and birds places to feed or shelter. The name is attractive, but the design still has to fit the site.\n\nB. The United States National Oceanic and Atmospheric Administration describes living shorelines as especially useful along sheltered coasts. They are not typically placed on beaches facing the open ocean, where strong waves may overwhelm the materials. A bay, estuary or tidal creek can provide conditions in which plants establish roots and reduce erosion. Choosing a method by fashion rather than wave energy can waste money and leave homes exposed.\n\nC. Native vegetation is often central to the design. Roots help hold sediment, and stems can slow moving water. Some projects combine plants with oyster reefs, rock sills or anchored wood for added stability. These elements must be arranged so the shoreline continues to support habitat. A bare wall may protect one strip of land but can limit the movement of marshes and change erosion elsewhere.\n\nD. Living shorelines need time. New plants can be damaged before roots become strong, and a major storm soon after installation can test the site severely. A project should include monitoring and a way to replace failed vegetation. It should also allow for water levels and tides that may change over years. 'Natural' does not mean that no maintenance is needed.\n\nE. Local residents may value the shore for fishing, walking or views. Their access needs to be considered when the edge is redesigned. A project that protects a road but blocks a traditional path can create conflict. Public meetings can reveal how people use the water and which places are especially important to them.\n\nF. The best choice may be living, hard or a combination of both. The decision depends on wave conditions, land use and the habitat already present. A living shoreline succeeds when it protects people and lets coastal life continue, not merely when it looks green on opening day.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.habitatblueprint.noaa.gov/living-shorelines/",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "What materials can form a living shoreline?",
+      "answers": [
+        "Plants and sand"
+      ],
+      "explanation": "The passage says: \"plants, sand and small structures\".",
+      "evidence": "plants, sand and small structures",
+      "category": "detail",
+      "options": [
+        "Plants and sand",
+        "Only concrete",
+        "Only metal"
+      ]
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "Where does NOAA particularly encourage living shorelines?",
+      "answers": [
+        "Sheltered coasts"
+      ],
+      "explanation": "The passage says: \"along sheltered coasts\".",
+      "evidence": "along sheltered coasts",
+      "category": "detail",
+      "options": [
+        "Sheltered coasts",
+        "Open-ocean beaches",
+        "Mountain lakes"
+      ]
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "Why can an open-ocean beach be unsuitable?",
+      "answers": [
+        "Strong waves may overwhelm the design"
+      ],
+      "explanation": "The passage says: \"strong waves may overwhelm\".",
+      "evidence": "strong waves may overwhelm",
+      "category": "detail",
+      "options": [
+        "Strong waves may overwhelm the design",
+        "It has no sand",
+        "It has no visitors"
+      ]
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "What do plant roots help hold?",
+      "answers": [
+        "Sediment"
+      ],
+      "explanation": "The passage says: \"Roots help hold sediment\".",
+      "evidence": "Roots help hold sediment",
+      "category": "detail",
+      "options": [
+        "Sediment",
+        "Streetlights",
+        "Boats"
+      ]
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "What can be combined with vegetation?",
+      "answers": [
+        "Oyster reefs or rock sills"
+      ],
+      "explanation": "The passage says: \"oyster reefs, rock sills\".",
+      "evidence": "oyster reefs, rock sills",
+      "category": "detail",
+      "options": [
+        "Oyster reefs or rock sills",
+        "Only parking spaces",
+        "Plastic sheets only"
+      ]
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "Why may a bare wall have wider effects?",
+      "answers": [
+        "It can change marsh movement or erosion"
+      ],
+      "explanation": "The passage says: \"limit the movement of marshes and change erosion elsewhere\".",
+      "evidence": "limit the movement of marshes and change erosion elsewhere",
+      "category": "detail",
+      "options": [
+        "It can change marsh movement or erosion",
+        "It always creates habitat",
+        "It needs no space"
+      ]
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "Why is early monitoring important?",
+      "answers": [
+        "New plants may fail"
+      ],
+      "explanation": "The passage says: \"New plants can be damaged\".",
+      "evidence": "New plants can be damaged",
+      "category": "detail",
+      "options": [
+        "New plants may fail",
+        "Waves stop entirely",
+        "No tides exist"
+      ]
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "Does a natural design need no maintenance?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says: \"does not mean that no maintenance is needed\".",
+      "evidence": "does not mean that no maintenance is needed",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes",
+        "Only in winter"
+      ]
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "What local use might a project affect?",
+      "answers": [
+        "Fishing or walking"
+      ],
+      "explanation": "The passage says: \"fishing, walking or views\".",
+      "evidence": "fishing, walking or views",
+      "category": "detail",
+      "options": [
+        "Fishing or walking",
+        "Only air travel",
+        "Only school exams"
+      ]
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What should decide the coastal method?",
+      "answers": [
+        "Site conditions and uses"
+      ],
+      "explanation": "The passage says: \"wave conditions, land use\".",
+      "evidence": "wave conditions, land use",
+      "category": "detail",
+      "options": [
+        "Site conditions and uses",
+        "Only fashion",
+        "Only plant color"
+      ]
+    }
+  ]
+}

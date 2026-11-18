@@ -1,0 +1,182 @@
+{
+  "id": "reading-3",
+  "title": "Recycling starts at the design table",
+  "text": "A. A food container carries a recycling symbol. After collection, however, it must be identified, separated and processed into a material that can be used again. A symbol on its own does not make that chain work. A dark color, a label that cannot be removed or several bonded layers may complicate sorting. Designers need to know what local plants can process before they promise that a package will be recycled.\n\nB. Food-contact recycling has an additional safety problem. A used container might have held food, but it could also have been misused to store a cleaner or another substance. The European Commission notes that recycled plastics can carry chemical contaminants from production, use or misuse. High processing temperatures may address many microbes, but they do not automatically remove every chemical concern.\n\nC. A safe recycling process needs suitable input material and an effective way to remove contamination. Rules for recycled plastic that will touch food therefore examine the process, not merely the percentage of recycled content. A company cannot assume that any mixed plastic collected from households can be turned directly into a new food tray.\n\nD. Design can make the process easier. A package made from fewer compatible materials is simpler to sort. A label that separates cleanly and clear information about disposal may improve collection. These changes can be made before a product reaches shelves. Trying to fix every problem after waste has been mixed is more difficult and expensive.\n\nE. Consumers play a part, but they cannot redesign the package at home. They can follow local collection instructions and avoid putting unsuitable materials in a recycling bin. Producers and public systems must also provide clear rules and facilities. If the collection route is absent, blaming a household for a package's fate misses the larger design problem.\n\nF. Recycled content can reduce demand for new material when it is safe and genuinely used again. The route from old container to new food package is technical and regulated for a reason. Better packaging makes that route easier while protecting the food inside.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://food.ec.europa.eu/food-safety/chemical-safety/food-contact-materials/plastic-recycling_en",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "Why is a recycling symbol insufficient?",
+      "answers": [
+        "Sorting and processing must work"
+      ],
+      "explanation": "The passage says: \"identified, separated and processed\".",
+      "evidence": "identified, separated and processed",
+      "category": "detail",
+      "options": [
+        "Sorting and processing must work",
+        "Symbols are illegal",
+        "All plastic is identical"
+      ]
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "What can complicate sorting?",
+      "answers": [
+        "Dark colors or bonded layers"
+      ],
+      "explanation": "The passage says: \"dark color, a label that cannot be removed\".",
+      "evidence": "dark color, a label that cannot be removed",
+      "category": "detail",
+      "options": [
+        "Dark colors or bonded layers",
+        "A clear instruction",
+        "A simple material"
+      ]
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "How can used packaging be misused?",
+      "answers": [
+        "To store cleaners"
+      ],
+      "explanation": "The passage says: \"misused to store a cleaner\".",
+      "evidence": "misused to store a cleaner",
+      "category": "detail",
+      "options": [
+        "To store cleaners",
+        "Only to carry food",
+        "Only for transport"
+      ]
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "What may remain after high-temperature processing?",
+      "answers": [
+        "Chemical concerns"
+      ],
+      "explanation": "The passage says: \"do not automatically remove every chemical concern\".",
+      "evidence": "do not automatically remove every chemical concern",
+      "category": "detail",
+      "options": [
+        "Chemical concerns",
+        "All microbes",
+        "Only labels"
+      ]
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "What does food-contact regulation examine?",
+      "answers": [
+        "The recycling process"
+      ],
+      "explanation": "The passage says: \"examine the process\".",
+      "evidence": "examine the process",
+      "category": "detail",
+      "options": [
+        "The recycling process",
+        "Only the logo",
+        "Only the shelf price"
+      ]
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "Can any mixed household plastic become a food tray directly?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says: \"cannot assume that any mixed plastic\".",
+      "evidence": "cannot assume that any mixed plastic",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes",
+        "Only if dark"
+      ]
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "What kind of package is easier to sort?",
+      "answers": [
+        "One with fewer compatible materials"
+      ],
+      "explanation": "The passage says: \"fewer compatible materials\".",
+      "evidence": "fewer compatible materials",
+      "category": "detail",
+      "options": [
+        "One with fewer compatible materials",
+        "One with more bonded layers",
+        "One with hidden labels"
+      ]
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "Who can redesign packaging before sale?",
+      "answers": [
+        "Producers"
+      ],
+      "explanation": "The passage says: \"changes can be made before a product reaches shelves\".",
+      "evidence": "changes can be made before a product reaches shelves",
+      "category": "detail",
+      "options": [
+        "Producers",
+        "Only consumers",
+        "Only waste collectors"
+      ]
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "What can consumers do with local rules?",
+      "answers": [
+        "Follow collection instructions"
+      ],
+      "explanation": "The passage says: \"follow local collection instructions\".",
+      "evidence": "follow local collection instructions",
+      "category": "detail",
+      "options": [
+        "Follow collection instructions",
+        "Redesign the factory",
+        "Ignore materials"
+      ]
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "When can recycled content reduce new material demand?",
+      "answers": [
+        "When safe and genuinely reused"
+      ],
+      "explanation": "The passage says: \"safe and genuinely used again\".",
+      "evidence": "safe and genuinely used again",
+      "category": "detail",
+      "options": [
+        "When safe and genuinely reused",
+        "Whenever printed on a label",
+        "Only when uncollected"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": "reading-1",
+  "title": "The bicycle lane that ends too soon",
+  "text": "A. A new cycle lane can look safe in a photograph. Its value is harder to judge at the next junction, where riders may have to merge suddenly with fast traffic. A route is only as useful as the difficult points along it. People deciding whether to cycle to work think about the whole trip, including crossings, turns and the place where they will leave the bicycle.\n\nB. The World Health Organization identifies separated cycling lanes, footpaths and clear pedestrian crossings as parts of safer walking and cycling infrastructure. Separation can reduce direct conflict with vehicles, but paint that disappears at an intersection may leave the most dangerous decision to the rider. A good design shows drivers and cyclists where each should move before they reach the junction.\n\nC. Speed matters as well as space. A collision is more likely to cause serious injury when vehicles travel quickly. Slower traffic around schools and shopping streets can make a route safer even where a fully separate lane is impossible. Signs alone may not change driving behaviour; street width, raised crossings and enforcement also affect how fast people actually go.\n\nD. Safety should be measured for different users. A confident adult might accept a narrow lane beside buses; a parent riding with a child may avoid it entirely. Counting only current cyclists can miss those who would ride if the route felt safe. Surveys of residents and observations at difficult crossings can show where a network fails to invite wider use.\n\nE. A lane also needs care after construction. Parked cars, broken surfaces and snow can force a rider into traffic. A maintenance plan should name who clears obstacles and how quickly a report is addressed. The route to a school cannot be called continuous if it is usable only on dry days.\n\nF. A safe cycling network is more than kilometres of new lanes. It joins routes, controls speed and keeps crossings understandable. The strongest test is whether people with different levels of confidence can complete ordinary trips without a sudden unsafe gap.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.who.int/teams/environment-climate-change-and-health/healthy-urban-environments/transport/health-risks",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "Why can a new lane be unsafe despite looking good?",
+      "answers": [
+        "It ends at a difficult junction"
+      ],
+      "explanation": "The passage says: \"merge suddenly with fast traffic\".",
+      "evidence": "merge suddenly with fast traffic",
+      "category": "detail",
+      "options": [
+        "It ends at a difficult junction",
+        "It is photographed",
+        "It has a name"
+      ]
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "What must a route cover beyond its main lane?",
+      "answers": [
+        "Crossings and turns"
+      ],
+      "explanation": "The passage says: \"including crossings, turns\".",
+      "evidence": "including crossings, turns",
+      "category": "detail",
+      "options": [
+        "Crossings and turns",
+        "Only its start sign",
+        "Only parking fees"
+      ]
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "Which infrastructure does WHO mention?",
+      "answers": [
+        "Separated lanes and clear crossings"
+      ],
+      "explanation": "The passage says: \"separated cycling lanes, footpaths and clear pedestrian crossings\".",
+      "evidence": "separated cycling lanes, footpaths and clear pedestrian crossings",
+      "category": "detail",
+      "options": [
+        "Separated lanes and clear crossings",
+        "Only signs",
+        "Only underground parking"
+      ]
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "Why is an intersection a weak point?",
+      "answers": [
+        "Separation may disappear there"
+      ],
+      "explanation": "The passage says: \"disappears at an intersection\".",
+      "evidence": "disappears at an intersection",
+      "category": "detail",
+      "options": [
+        "Separation may disappear there",
+        "It always has no cars",
+        "Riders never turn"
+      ]
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "What can help control actual vehicle speed?",
+      "answers": [
+        "Street design and enforcement"
+      ],
+      "explanation": "The passage says: \"street width, raised crossings and enforcement\".",
+      "evidence": "street width, raised crossings and enforcement",
+      "category": "detail",
+      "options": [
+        "Street design and enforcement",
+        "Signs alone",
+        "Cyclist clothing only"
+      ]
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "Why count potential cyclists too?",
+      "answers": [
+        "Current numbers miss people deterred by risk"
+      ],
+      "explanation": "The passage says: \"miss those who would ride if the route felt safe\".",
+      "evidence": "miss those who would ride if the route felt safe",
+      "category": "detail",
+      "options": [
+        "Current numbers miss people deterred by risk",
+        "All residents already cycle",
+        "Surveys replace roads"
+      ]
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "Who might avoid a lane beside buses?",
+      "answers": [
+        "A parent riding with a child"
+      ],
+      "explanation": "The passage says: \"a parent riding with a child may avoid it\".",
+      "evidence": "a parent riding with a child may avoid it",
+      "category": "detail",
+      "options": [
+        "A parent riding with a child",
+        "Only bus drivers",
+        "No one"
+      ]
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "What can force a cyclist into traffic?",
+      "answers": [
+        "Parked cars or broken surfaces"
+      ],
+      "explanation": "The passage says: \"Parked cars, broken surfaces and snow\".",
+      "evidence": "Parked cars, broken surfaces and snow",
+      "category": "detail",
+      "options": [
+        "Parked cars or broken surfaces",
+        "Clear crossings",
+        "Good maintenance"
+      ]
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "What should a maintenance plan specify?",
+      "answers": [
+        "Who removes obstacles and when"
+      ],
+      "explanation": "The passage says: \"who clears obstacles and how quickly\".",
+      "evidence": "who clears obstacles and how quickly",
+      "category": "detail",
+      "options": [
+        "Who removes obstacles and when",
+        "Only paint color",
+        "Only opening day"
+      ]
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What is the strongest test of a network?",
+      "answers": [
+        "Safe ordinary trips for varied riders"
+      ],
+      "explanation": "The passage says: \"complete ordinary trips without a sudden unsafe gap\".",
+      "evidence": "complete ordinary trips without a sudden unsafe gap",
+      "category": "detail",
+      "options": [
+        "Safe ordinary trips for varied riders",
+        "Only total kilometres",
+        "Only a photograph"
+      ]
+    }
+  ]
+}
