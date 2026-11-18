@@ -1,0 +1,54 @@
+content/exam-drafts/README.md
+  s_fe0fd92ea6db40::t_8fa62620f4041e 7,9
+content/exam-drafts/reading/exam-18-reading-3.json
+  s_fe0fd92ea6db40::t_5c9eee4dd1bf0e 1-182
+content/exam-drafts/reading/exam-19-reading-1.json
+  s_fe0fd92ea6db40::t_0229001bcb7deb 1-137,140-182
+  s_fe0fd92ea6db40::t_8f2afa3d293dbe 138-139
+content/exam-drafts/reading/exam-20-reading-3.json
+  s_fe0fd92ea6db40::t_dcbca69e075c77 1-182
+README.md
+  s_fe0fd92ea6db40::t_8fa62620f4041e 70
+tests/e2e/app.spec.ts
+  s_fe0fd92ea6db40::t_8fa62620f4041e 53,58,72-75
+content/exam-drafts/reading/exam-19-reading-3.json
+  s_fe0fd92ea6db40::t_88c1a82860da1a 1-182
+IMPLEMENTATION_STATUS.md
+  s_fe0fd92ea6db40::t_8fa62620f4041e 7,9,15-16,29,31
+  s_fe0fd92ea6db40::t_634e09d6fdaef4 37
+  s_fe0fd92ea6db40::t_a80df45d9401f8 38
+CLOUD_IMPLEMENTATION_STATUS.md
+  s_fe0fd92ea6db40::t_8fa62620f4041e 3
+content/exam-drafts/reading/exam-19-reading-2.json
+  s_fe0fd92ea6db40::t_b37e20d0718518 1-182
+content/exam-drafts/reading/exam-18-reading-2.json
+  s_fe0fd92ea6db40::t_7527b24814eb58 1-182
+content/exam-drafts/reading/exam-18-reading-1.json
+  s_fe0fd92ea6db40::t_ed9a9faf2a8bd7 1-182
+content/exam-drafts/reading/exam-17-reading-2.json
+  s_fe0fd92ea6db40::t_34de88f19d9193 1-182
+content/exam-drafts/reading/exam-20-reading-1.json
+  s_fe0fd92ea6db40::t_6f5b8fb8857c2d 1-182
+content/exam-drafts/reading/exam-17-reading-3.json
+  s_fe0fd92ea6db40::t_018dd33ceb1e8d 1-182
+content/exam-drafts/reading/exam-20-reading-2.json
+  s_fe0fd92ea6db40::t_c9b449d5e1b975 1-182
+content/exam-drafts/reading/exam-17-reading-1.json
+  s_fe0fd92ea6db40::t_7a7189646f14d4 1-182
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8c4a48237a2026ee7c86ebb3011f6d2c344eb4af",
+  "prompts": {},
+  "sessions": {
+    "s_fe0fd92ea6db40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e7cb-3147-7e30-9a3f-1ccd2f4d1272",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}
