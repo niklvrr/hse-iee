@@ -1,0 +1,173 @@
+{
+  "id": "listening-2",
+  "title": "The Wayback Machine Shows History of the Internet",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2017/02/08/3113cd96-a424-48d0-b80f-aa42c032b4a9_hq.mp3?download=1",
+  "audioSha256": "1c9ffb8c5487b8b43aacb134e85cffad82ecb16d81c81f2effb48de9d60e9144",
+  "durationSeconds": 407.693,
+  "transcriptFile": "exam-09-listening-2.txt",
+  "source": {
+    "sourceId": "voa-learning-english",
+    "sourceUrl": "https://learningenglish.voanews.com/a/wayback-machine/3710648.html",
+    "attribution": "Carolyn Nicander Mohr, VOA Learning English. Audio and transcript: VOA Learning English; reused with credit under VOA's public-domain policy. The report describes the Wayback Machine as it appeared in 2017."
+  },
+  "questions": [
+    {
+      "id": "l11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "What problem opens the report?",
+      "options": [
+        "A website has disappeared",
+        "A printer has no paper",
+        "A phone cannot make calls"
+      ],
+      "answers": [
+        "A website has disappeared"
+      ],
+      "explanation": "The speaker starts with a closed website.",
+      "evidence": "when a website closes down",
+      "category": "detail"
+    },
+    {
+      "id": "l12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "What does the Wayback Machine show?",
+      "options": [
+        "Older versions of websites",
+        "Only new television programs",
+        "Private messages from a phone"
+      ],
+      "answers": [
+        "Older versions of websites"
+      ],
+      "explanation": "The tool is described as an internet history.",
+      "evidence": "older versions of current sites",
+      "category": "detail"
+    },
+    {
+      "id": "l13",
+      "number": 13,
+      "type": "tfng",
+      "prompt": "Every public website and every version is available in the archive.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The report explicitly limits coverage.",
+      "evidence": "Not all websites or versions of sites are available",
+      "category": "tfng"
+    },
+    {
+      "id": "l14",
+      "number": 14,
+      "type": "completion",
+      "prompt": "To search, the user must enter the exact web ______. ONE WORD.",
+      "answers": [
+        "address"
+      ],
+      "maxWords": 1,
+      "explanation": "The speaker distinguishes an address from a site name.",
+      "evidence": "enter the exact web address",
+      "category": "completion"
+    },
+    {
+      "id": "l15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "What does a blue dot on a date indicate?",
+      "options": [
+        "The page was saved that day",
+        "The page was removed that day",
+        "The page was translated that day"
+      ],
+      "answers": [
+        "The page was saved that day"
+      ],
+      "explanation": "The calendar marker is explained.",
+      "evidence": "A blue dot on a date shows the page was saved on that day",
+      "category": "detail"
+    },
+    {
+      "id": "l16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "Which old version of a well-known site is shown from 2006?",
+      "options": [
+        "Facebook",
+        "Google",
+        "GeoCities"
+      ],
+      "answers": [
+        "Facebook"
+      ],
+      "explanation": "The report dates the example.",
+      "evidence": "Here is Facebook in 2006",
+      "category": "detail"
+    },
+    {
+      "id": "l17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "What could a buyer inspect before purchasing a domain name?",
+      "options": [
+        "How the site was used in the past",
+        "The owner's private emails",
+        "The age of the buyer's computer"
+      ],
+      "answers": [
+        "How the site was used in the past"
+      ],
+      "explanation": "The report suggests checking earlier site use.",
+      "evidence": "see how it was used before in its earlier life",
+      "category": "inference"
+    },
+    {
+      "id": "l18",
+      "number": 18,
+      "type": "completion",
+      "prompt": "The software behind the archive was developed in ______. ONE NUMBER.",
+      "answers": [
+        "1996"
+      ],
+      "maxWords": 1,
+      "explanation": "The history section gives the year.",
+      "evidence": "software program developed in 1996",
+      "category": "completion"
+    },
+    {
+      "id": "l19",
+      "number": 19,
+      "type": "completion",
+      "prompt": "The Wayback Machine website launched in ______. ONE NUMBER.",
+      "answers": [
+        "2001"
+      ],
+      "maxWords": 1,
+      "explanation": "The next historical date is stated.",
+      "evidence": "was launched in 2001",
+      "category": "completion"
+    },
+    {
+      "id": "l20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What inspired the site's name?",
+      "options": [
+        "A fictional time machine",
+        "A real submarine",
+        "A mountain path"
+      ],
+      "answers": [
+        "A fictional time machine"
+      ],
+      "explanation": "The report names a television time machine.",
+      "evidence": "named after the WABAC Machine, a time machine",
+      "category": "detail"
+    }
+  ]
+}

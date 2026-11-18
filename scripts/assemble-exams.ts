@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {FullExam} from '../packages/shared/full-exam.js';
+import {listeningSourceExamId} from '../packages/shared/listening-reuse.js';
 
 const originalSource={sourceId:'original-2026',sourceUrl:'https://hse-iee.vercel.app/exams',attribution:'Original HSE English Prep task; chart figures are synthetic educational data.'};
 export function assembleExams(root:string){
@@ -10,14 +11,15 @@ export function assembleExams(root:string){
   try{writing=JSON.parse(fs.readFileSync(path.join(drafts,'writing-speaking.json'),'utf8'));}
   catch{return {exams,errors:['Writing/Speaking catalog missing or invalid']};}
   for(const item of writing){
-    const id=String(item.id??''),reading=[],listening=[];
+    const id=String(item.id??''),listeningId=listeningSourceExamId(id),reading=[],listening=[];
+    if(!listeningId)continue;
     for(let index=1;index<=3;index++){
       try{reading.push(JSON.parse(fs.readFileSync(path.join(drafts,'reading',id+'-reading-'+index+'.json'),'utf8')));}
       catch{break;}
     }
     for(let index=1;index<=3;index++){
       try{
-        const part=JSON.parse(fs.readFileSync(path.join(drafts,'listening',id+'-listening-'+index+'.json'),'utf8'));
+        const part=JSON.parse(fs.readFileSync(path.join(drafts,'listening',listeningId+'-listening-'+index+'.json'),'utf8'));
         const transcript=fs.readFileSync(path.join(drafts,'listening/transcripts',part.transcriptFile),'utf8');
         const {transcriptFile:_,...fields}=part;
         listening.push({...fields,transcript});

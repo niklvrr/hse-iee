@@ -6,11 +6,13 @@ import {ReadingSession,loadReadingSection,readingSections} from './reading-secti
 import {ListeningSession,loadListeningSection,listeningSections} from './listening-sections';
 import {SpeakingSection,WritingSection,writingSpeakingSections} from './full-sections';
 import {cacheKey} from './api';
+import {listeningSourceExamId} from '../../packages/shared/listening-reuse';
 
 const labels=['Reading','Listening','Writing','Speaking'] as const;
 type ExamContent={reading:Awaited<ReturnType<typeof loadReadingSection>>;listening:Awaited<ReturnType<typeof loadListeningSection>>};
 export const availableExams=writingSpeakingSections.flatMap(writing=>{
-  const reading=readingSections.find(item=>item.id===writing.id),listening=listeningSections.find(item=>item.id===writing.id);
+  const listeningId=listeningSourceExamId(writing.id);
+  const reading=readingSections.find(item=>item.id===writing.id),listening=listeningSections.find(item=>item.id===listeningId);
   return reading&&listening?[{id:writing.id,writing,reading,listening}]:[];
 });
 

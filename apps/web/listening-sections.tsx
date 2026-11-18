@@ -4,6 +4,7 @@ import {get,set} from 'idb-keyval';
 import {ArrowRight,Headphones,Timer} from 'lucide-react';
 import type {FullExam} from '../../packages/shared/full-exam';
 import {cacheKey} from './api';
+import {listeningSourceExamId,uniqueListeningSections} from '../../packages/shared/listening-reuse';
 
 type Part=FullExam['listening']['parts'][number];
 type DraftPart=Omit<Part,'transcript'>&{transcriptFile:string};
@@ -18,7 +19,8 @@ for(const file of Object.keys(files)){
 }
 export const listeningSections=[...grouped.entries()].filter(([,paths])=>paths.length===3).map(([id])=>({id})).sort((a,b)=>a.id.localeCompare(b.id));
 export async function loadListeningSection(id:string){
-  const paths=grouped.get(id);
+  const sourceId=listeningSourceExamId(id);
+  const paths=sourceId?grouped.get(sourceId):undefined;
   if(!paths||paths.length!==3)throw new Error('Секция Listening не найдена');
   const drafts=await Promise.all(paths.sort().map(file=>files[file]()));
   return Promise.all(drafts.map(async draft=>{
@@ -31,13 +33,13 @@ export async function loadListeningSection(id:string){
 const normal=(value:string)=>value.normalize('NFKC').trim().toLowerCase().replace(/\s+/g,' ');
 
 export function ListeningCards(){
-  return <section className="section-library"><div className="section-head"><div><h2>Listening · записи в приложении</h2><p>Три записи и 30 вопросов в каждом готовом комплекте. Сейчас готово {listeningSections.length} из 30 секций.</p></div></div><div className="exercise-grid">{listeningSections.map(section=><article className="panel" key={section.id}><span className="pill">{section.id.replace('exam-','Вариант ')} · 25 мин</span><h3>Три записи VOA Learning English</h3><p>Каждая запись запускается один раз в рамках попытки. После завершения откроются текст и разбор.</p><Link className="button primary" to={`/sections/listening/${section.id}`}>Слушать на сайте <ArrowRight size={15}/></Link></article>)}</div></section>;
+  return <section className="section-library"><div className="section-head"><div><h2>Listening · записи в приложении</h2><p>Три записи и 30 вопросов в каждом готовом комплекте. Сейчас готово {listeningSections.length} из {uniqueListeningSections} разных секций; в 30 полных вариантах Listening повторяется по два раза.</p></div></div><div className="exercise-grid">{listeningSections.map(section=><article className="panel" key={section.id}><span className="pill">{section.id.replace('exam-','Вариант ')} · 25 мин</span><h3>Три записи VOA Learning English</h3><p>Каждая запись запускается один раз в рамках попытки. После завершения откроются текст и разбор.</p><Link className="button primary" to={`/sections/listening/${section.id}`}>Слушать на сайте <ArrowRight size={15}/></Link></article>)}</div></section>;
 }
 
 export function ListeningPractice(){
   const {id}=useParams(),[parts,setParts]=useState<Part[]|null>(null),[error,setError]=useState('');
   useEffect(()=>{let live=true;setParts(null);setError('');if(!id)return;loadListeningSection(id).then(value=>{if(live)setParts(value);}).catch(()=>{if(live)setError('Не удалось загрузить секцию Listening. Повторите попытку.');});return()=>{live=false;};},[id]);
-  if(!id||!listeningSections.some(item=>item.id===id))return <section className="panel"><h1>Секция Listening не найдена</h1><Link to="/skills/listening">К списку</Link></section>;
+  if(!id||!listeningSections.some(item=>item.id===listeningSourceExamId(id)))return <section className="panel"><h1>Секция Listening не найдена</h1><Link to="/skills/listening">К списку</Link></section>;
   if(error)return <section className="panel"><h1>{error}</h1><Link to="/skills/listening">К списку</Link></section>;
   if(!parts)return <section className="panel"><h1>Загружаем Listening…</h1></section>;
   const scope=new URLSearchParams(window.location.search).get('scope')==='full'?'full':'standalone';

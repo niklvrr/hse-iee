@@ -19,6 +19,6 @@ fluency/pronunciation not_assessed, with null scores and null speaking overall.
 
 `npm run build`, `npm test`, `npm run test:e2e`, `npm run content:validate`.
 For cloud changes also run `npm run lint`, real PostgreSQL tests with DATABASE_TEST_URL and `npm run test:cloud:e2e`. Never use a production database URL in tests.
-The strict content command MUST currently fail: no 30 full exams or 90 licensed audio recordings exist.
+The strict content command MUST currently fail: 30 full exams and 15 distinct reusable Listening sections (45 licensed audio recordings) do not yet exist. Reading, Writing and Speaking remain distinct in all 30 exams.
 `npm run content:validate -- --practice-only` is a limited practice-pack check, not full acceptance.
 Do not weaken the full acceptance gate or generate duplicated exams to get a green status.

@@ -1,0 +1,178 @@
+{
+  "id": "reading-2",
+  "title": "When fishing gear keeps working without fishers",
+  "text": "A. A fishing net that has been lost at sea does not stop behaving like a net. Lines, traps and pots can also remain in the water after a fisher loses control of them. This abandoned or discarded equipment is called derelict fishing gear. It can continue to catch animals, a process often called ghost fishing. The word 'ghost' describes the absence of a person operating the gear, not an invisible threat.\n\nB. The equipment can trap fish and crustaceans long after it stops contributing to a legal catch. Marine mammals, turtles and seabirds can be entangled as well. A trap may keep working because a new animal is attracted to one already caught. The effect varies with the design of the gear, the place where it lies and how long its materials last. The total harm cannot be inferred from finding a single net on one beach.\n\nC. Ghost fishing is not the only problem. Loose gear can scrape or cover sensitive habitats such as seagrass beds and coral reefs. A line around a vessel's propeller can create a navigation hazard. Lost traps may also compete with active fishing gear by taking species that fishers intended to catch sustainably. Wildlife, habitats and livelihoods are therefore connected in the same debris problem.\n\nD. Many modern nets and ropes use durable synthetic fibres. Their strength is useful during a fishing trip, but it also means they may persist after loss. Plastic and metal parts can remain in the environment for years. The fact that gear has disappeared from a boat does not mean it has disappeared from the ecosystem. Prevention at the point of use can be more effective than relying only on later cleanup.\n\nE. Prevention includes keeping equipment in good condition, reducing avoidable loss and making retrieval possible when an item is misplaced. Removal projects must consider safety, local rules and the risk of damaging habitats while pulling gear out. A net caught across a reef cannot always be removed by simply dragging it away. Education helps fishers and coastal communities recognise and report the problem.\n\nF. Scientists still need better information about how much gear is lost, where it collects and which species are most affected. NOAA's Marine Debris Program describes prevention, removal and education as complementary responses. Measuring the problem matters because a dramatic photograph is not a complete estimate. The aim is to prevent equipment designed to harvest a catch from becoming a long-lasting hazard once its owner has left.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://marinedebris.noaa.gov/what-marine-debris/derelict-fishing-gear",
+    "attribution": "Original project passage informed by NOAA Marine Debris Program guidance on derelict fishing gear. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "What is derelict fishing gear?",
+      "options": [
+        "Equipment lost or discarded beyond a fisher's control",
+        "A new type of fish",
+        "Only a net in active use"
+      ],
+      "answers": [
+        "Equipment lost or discarded beyond a fisher's control"
+      ],
+      "explanation": "Paragraph A defines the term.",
+      "evidence": "after a fisher loses control of them",
+      "category": "detail"
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "Why is catching by lost gear called ghost fishing?",
+      "options": [
+        "No person is operating the gear",
+        "The animals are invisible",
+        "The gear is made of glass"
+      ],
+      "answers": [
+        "No person is operating the gear"
+      ],
+      "explanation": "The passage explains the metaphor.",
+      "evidence": "absence of a person operating the gear",
+      "category": "inference"
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "tfng",
+      "prompt": "Only fish and crustaceans can be affected by lost gear.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The text also names mammals, turtles and birds.",
+      "evidence": "Marine mammals, turtles and seabirds can be entangled",
+      "category": "tfng"
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "What can make a trap continue to catch animals?",
+      "options": [
+        "A new animal may be drawn to one already trapped",
+        "The trap needs electricity",
+        "A boat moves it every day"
+      ],
+      "answers": [
+        "A new animal may be drawn to one already trapped"
+      ],
+      "explanation": "Paragraph B describes repeated attraction.",
+      "evidence": "a new animal is attracted to one already caught",
+      "category": "detail"
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "Which habitat can loose gear damage?",
+      "options": [
+        "Seagrass beds",
+        "Only mountain forests",
+        "Desert dunes"
+      ],
+      "answers": [
+        "Seagrass beds"
+      ],
+      "explanation": "Paragraph C names sensitive underwater habitats.",
+      "evidence": "seagrass beds and coral reefs",
+      "category": "detail"
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "completion",
+      "prompt": "A line wrapped around a ship's ______ can create danger. ONE WORD.",
+      "answers": [
+        "propeller"
+      ],
+      "maxWords": 1,
+      "explanation": "The navigation example names this part.",
+      "evidence": "around a vessel's propeller",
+      "category": "completion"
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "Why can synthetic fibres worsen the problem after loss?",
+      "options": [
+        "They can last a long time",
+        "They always dissolve at once",
+        "They make gear invisible to fish"
+      ],
+      "answers": [
+        "They can last a long time"
+      ],
+      "explanation": "Durability has a different consequence after loss.",
+      "evidence": "they may persist after loss",
+      "category": "inference"
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "tfng",
+      "prompt": "Removing a net from a reef is always safe if it is dragged away.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage warns about removal damage.",
+      "evidence": "cannot always be removed by simply dragging it away",
+      "category": "tfng"
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "Which three responses does NOAA describe as complementary?",
+      "options": [
+        "Prevention, removal and education",
+        "Painting, shipping and advertising",
+        "Counting, naming and hiding"
+      ],
+      "answers": [
+        "Prevention, removal and education"
+      ],
+      "explanation": "The final paragraph lists the response types.",
+      "evidence": "prevention, removal and education as complementary responses",
+      "category": "detail"
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "Why does the passage call for better measurements?",
+      "options": [
+        "One striking image cannot estimate the whole problem",
+        "Measurements make all gear vanish",
+        "Only photos can identify species"
+      ],
+      "answers": [
+        "One striking image cannot estimate the whole problem"
+      ],
+      "explanation": "The conclusion separates evidence from impression.",
+      "evidence": "a dramatic photograph is not a complete estimate",
+      "category": "inference"
+    }
+  ]
+}

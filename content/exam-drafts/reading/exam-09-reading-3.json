@@ -1,0 +1,174 @@
+{
+  "id": "reading-3",
+  "title": "A waterway across New York State",
+  "text": "A. In the early nineteenth century, moving a heavy load from the Great Lakes to the Atlantic coast was slow and expensive. The Erie Canal offered a new route across New York State, linking the Hudson River near Albany with Lake Erie at Buffalo. Construction began in 1817 and the canal opened in 1825. Its first route was about 363 miles long. A canal boat could carry goods through places that had previously depended on difficult overland journeys.\n\nB. The project had to solve a problem that a flat map hides: the two ends of the route are at different heights. Water does not run uphill to carry a boat. The original canal used 83 locks to lift or lower boats through a total elevation change of more than 570 feet. A lock is a chamber with gates at each end. Water enters or leaves the chamber until the boat is level with the next stretch of canal.\n\nC. The first canal was narrow and shallow by later standards, about 40 feet wide and four feet deep. Its dimensions limited the size of boats that could pass. Builders also had to cross streams and rivers, using structures called aqueducts to carry the canal over water below. The physical route was therefore a network of engineered solutions, not merely a ditch dug in a straight line.\n\nD. The journey between Albany and Buffalo took around five days by canal boat in 1825, compared with about two weeks by stagecoach. This difference mattered for merchants moving bulky products as well as for travellers. Easier transport helped connect farms and inland towns with eastern markets. It also changed where people settled and where businesses grew. The effects were economic and social, not just a shorter trip on a timetable.\n\nE. Success created a need for larger boats and more capacity. The canal was enlarged more than once after its opening. An enlarged nineteenth-century version was deeper and wider than the 1825 route, and a later barge canal system was constructed in the early twentieth century. Numbers for the original canal should therefore not be treated as measurements of every later channel. Its design was adapted as use changed.\n\nF. Today the canal corridor is remembered for transport, engineering and the communities that developed beside it. A visitor may see an old lock and think of a single mechanical trick. The larger achievement was coordinating many such structures across hundreds of miles while keeping boats supplied with water and a usable route. Studying the canal shows how infrastructure can alter a region, and why successful infrastructure often needs to evolve.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://eriecanalway.org/learn/history-culture/fast-facts",
+    "attribution": "Original project passage informed by Erie Canalway National Heritage Corridor historical facts and timeline. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "Which two waters did the Erie Canal connect?",
+      "options": [
+        "The Hudson River and Lake Erie",
+        "The Atlantic and Pacific directly",
+        "The Nile and Red Sea"
+      ],
+      "answers": [
+        "The Hudson River and Lake Erie"
+      ],
+      "explanation": "Paragraph A names the ends.",
+      "evidence": "linking the Hudson River near Albany with Lake Erie at Buffalo",
+      "category": "detail"
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "completion",
+      "prompt": "Construction of the canal began in ______. ONE NUMBER.",
+      "answers": [
+        "1817"
+      ],
+      "maxWords": 1,
+      "explanation": "The first paragraph gives the start year.",
+      "evidence": "Construction began in 1817",
+      "category": "completion"
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "About how long was the original Erie Canal?",
+      "options": [
+        "363 miles",
+        "36 miles",
+        "3,630 miles"
+      ],
+      "answers": [
+        "363 miles"
+      ],
+      "explanation": "The original length is stated.",
+      "evidence": "about 363 miles long",
+      "category": "detail"
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "Why did the route need locks?",
+      "options": [
+        "To raise and lower boats between different levels",
+        "To stop all water movement permanently",
+        "To make ships travel by rail"
+      ],
+      "answers": [
+        "To raise and lower boats between different levels"
+      ],
+      "explanation": "Locks handled the elevation difference.",
+      "evidence": "locks to lift or lower boats",
+      "category": "inference"
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "completion",
+      "prompt": "How many locks did the original canal use? ONE NUMBER.",
+      "answers": [
+        "83"
+      ],
+      "maxWords": 1,
+      "explanation": "Paragraph B gives the count.",
+      "evidence": "used 83 locks",
+      "category": "completion"
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "tfng",
+      "prompt": "The first canal was deep and wide enough for every later barge.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The original dimensions limited boat size.",
+      "evidence": "Its dimensions limited the size of boats",
+      "category": "tfng"
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "What carried the canal across some rivers and streams?",
+      "options": [
+        "Aqueducts",
+        "Tunnels through the Moon",
+        "Airships"
+      ],
+      "answers": [
+        "Aqueducts"
+      ],
+      "explanation": "Paragraph C names the crossing structures.",
+      "evidence": "aqueducts to carry the canal over water below",
+      "category": "detail"
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "How long did an Albany-to-Buffalo canal trip take in 1825?",
+      "options": [
+        "Around five days",
+        "About two weeks",
+        "Less than one hour"
+      ],
+      "answers": [
+        "Around five days"
+      ],
+      "explanation": "The comparison gives canal travel time.",
+      "evidence": "around five days by canal boat in 1825",
+      "category": "detail"
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "Why should original dimensions not be applied to every later channel?",
+      "options": [
+        "The canal was enlarged several times",
+        "The original canal moved to another country",
+        "The source gives no measurements"
+      ],
+      "answers": [
+        "The canal was enlarged several times"
+      ],
+      "explanation": "Later work changed the waterway.",
+      "evidence": "The canal was enlarged more than once",
+      "category": "inference"
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "tfng",
+      "prompt": "The canal's effects were limited to shorter travel time.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage also mentions settlement and business.",
+      "evidence": "The effects were economic and social, not just a shorter trip",
+      "category": "tfng"
+    }
+  ]
+}
