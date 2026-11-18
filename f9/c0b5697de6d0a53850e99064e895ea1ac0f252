@@ -1,0 +1,24 @@
+vercel.json
+  s_fe0fd92ea6db40::t_979fef6a6dff29 4
+scripts/probe-exam-15-audio.mjs
+  s_fe0fd92ea6db40::t_7835fa804cd879 1-7,11-38,40-44,46,48-51
+  s_fe0fd92ea6db40::t_979fef6a6dff29 8-10,39,45,47
+.vercelignore
+  s_fe0fd92ea6db40::t_979fef6a6dff29 15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f9c0b5697de6d0a53850e99064e895ea1ac0f252",
+  "prompts": {},
+  "sessions": {
+    "s_fe0fd92ea6db40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e7cb-3147-7e30-9a3f-1ccd2f4d1272",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}
