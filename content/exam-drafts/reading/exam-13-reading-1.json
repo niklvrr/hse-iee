@@ -1,0 +1,174 @@
+{
+  "id": "reading-1",
+  "title": "What an open research record includes",
+  "text": "A. A scientific paper usually presents a question, a method and a conclusion. Readers can learn a great deal from it, but they may still be unable to repeat the work. A result depends on choices made before the final graph appears: which observations were removed, how a program handled missing values and which version of a model was used. Open science asks researchers to make more of those choices visible so others can examine the path from evidence to claim.\n\nB. NASA describes openness as part of a collaborative scientific culture. Data and information can be shared with researchers outside the original team and with the wider public. Sharing does not mean placing an unexplained file on a website. A useful dataset needs labels, descriptions of its units and enough context to show how measurements were collected. Code that produces a figure can also help another researcher see what the authors did. Without this context, a downloaded table may be difficult to interpret correctly.\n\nC. Reproducibility is one reason to share methods and tools. If a second team follows the described steps and obtains a similar result, confidence in the claim can grow. If the result differs, the difference can point to an error or to a condition that the first study did not cover. Neither outcome means that the second team has wasted its effort. A failed attempt to reproduce a result may reveal where an explanation needs to be more precise.\n\nD. Technology helps, but it cannot settle every question. A cloud repository can hold a large file and make it easier to find. It cannot decide whether a variable has been documented clearly or whether a method fits the research question. Those decisions require time and judgement from researchers. Openness therefore changes working habits as well as storage tools: teams need to plan what they will record while a study is under way, not only at the moment of publication.\n\nE. Public access may allow a new question to be asked of existing observations. An astronomer might compare an old record with a later one, using a method the first team did not have. This is a possible example, not a report of a particular discovery. The broader point is that well-described data can support work beyond the project that collected it. A new use also demands care: a researcher must check whether the old measurements answer the new question.\n\nF. Openness does not replace careful review. A public dataset may contain mistakes, and a public script may encode an assumption that should be challenged. The benefit is that more people can inspect those materials. A conclusion becomes easier to evaluate when readers can see its evidence, understand the method and test reasonable alternatives. The goal is a stronger account of how knowledge was produced.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://science.nasa.gov/open-science/",
+    "attribution": "Original project passage informed by the linked official guidance. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "Why might a paper alone be insufficient for repeating a study?",
+      "answers": [
+        "Some choices behind the result may be hidden"
+      ],
+      "explanation": "The passage says: \"they may still be unable to repeat the work\".",
+      "evidence": "they may still be unable to repeat the work",
+      "category": "inference",
+      "options": [
+        "Some choices behind the result may be hidden",
+        "Its title is too short",
+        "Every study uses identical data"
+      ]
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "completion",
+      "prompt": "A useful dataset needs labels and descriptions of its ______. ONE WORD.",
+      "answers": [
+        "units"
+      ],
+      "explanation": "The passage says: \"descriptions of its units\".",
+      "evidence": "descriptions of its units",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "What can code used to make a figure show?",
+      "answers": [
+        "What the authors did"
+      ],
+      "explanation": "The passage says: \"Code that produces a figure can also help another researcher see what the authors did\".",
+      "evidence": "Code that produces a figure can also help another researcher see what the authors did",
+      "category": "detail",
+      "options": [
+        "What the authors did",
+        "Only the publication date",
+        "The weather at every laboratory"
+      ]
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "What may happen if a second team obtains a similar result?",
+      "answers": [
+        "Confidence in the claim can grow"
+      ],
+      "explanation": "The passage says: \"confidence in the claim can grow\".",
+      "evidence": "confidence in the claim can grow",
+      "category": "detail",
+      "options": [
+        "Confidence in the claim can grow",
+        "The original data must be deleted",
+        "The method becomes secret"
+      ]
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "An unsuccessful reproduction attempt is always wasted effort.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage says: \"may reveal where an explanation needs to be more precise\".",
+      "evidence": "may reveal where an explanation needs to be more precise",
+      "category": "tfng",
+      "options": [
+        "FALSE",
+        "TRUE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "What can a cloud repository do?",
+      "answers": [
+        "Hold a large file and help people find it"
+      ],
+      "explanation": "The passage says: \"hold a large file and make it easier to find\".",
+      "evidence": "hold a large file and make it easier to find",
+      "category": "detail",
+      "options": [
+        "Hold a large file and help people find it",
+        "Decide whether a method is suitable",
+        "Correct every undocumented variable"
+      ]
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "When should teams plan what to record?",
+      "answers": [
+        "While the study is under way"
+      ],
+      "explanation": "The passage says: \"while a study is under way\".",
+      "evidence": "while a study is under way",
+      "category": "detail",
+      "options": [
+        "While the study is under way",
+        "Only years after publication",
+        "Only when a reviewer asks"
+      ]
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "The astronomer example is presented as a documented discovery.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage says: \"This is a possible example, not a report of a particular discovery\".",
+      "evidence": "This is a possible example, not a report of a particular discovery",
+      "category": "tfng",
+      "options": [
+        "FALSE",
+        "TRUE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "completion",
+      "prompt": "A new use of old measurements demands ______. ONE WORD.",
+      "answers": [
+        "care"
+      ],
+      "explanation": "The passage says: \"A new use also demands care\".",
+      "evidence": "A new use also demands care",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What makes a conclusion easier to evaluate?",
+      "answers": [
+        "Visible evidence and an understandable method"
+      ],
+      "explanation": "The passage says: \"readers can see its evidence, understand the method and test reasonable alternatives\".",
+      "evidence": "readers can see its evidence, understand the method and test reasonable alternatives",
+      "category": "inference",
+      "options": [
+        "Visible evidence and an understandable method",
+        "A larger font in the abstract",
+        "An unpublished script"
+      ]
+    }
+  ]
+}

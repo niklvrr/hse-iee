@@ -16,7 +16,7 @@
       "answers": [
         "It does not show the effect on daily life"
       ],
-      "explanation": "The passage gives the answer in the cited sentence.",
+      "explanation": "The passage says: \"that number alone cannot show whether daily life has improved\".",
       "evidence": "that number alone cannot show whether daily life has improved",
       "category": "inference",
       "options": [
@@ -33,7 +33,7 @@
       "answers": [
         "A family-run café"
       ],
-      "explanation": "The passage gives the answer in the cited sentence.",
+      "explanation": "The passage says: \"A family-run café may receive new customers\".",
       "evidence": "A family-run café may receive new customers",
       "category": "detail",
       "options": [
@@ -50,7 +50,7 @@
       "answers": [
         "spending"
       ],
-      "explanation": "The missing word appears in the cited sentence.",
+      "explanation": "The passage says: \"where visitor spending goes\".",
       "evidence": "where visitor spending goes",
       "category": "completion",
       "maxWords": 1
@@ -63,7 +63,7 @@
       "answers": [
         "Giving local firms a fair chance to supply services"
       ],
-      "explanation": "The passage gives the answer in the cited sentence.",
+      "explanation": "The passage says: \"Giving local firms a fair chance to supply food, guiding or transport\".",
       "evidence": "Giving local firms a fair chance to supply food, guiding or transport",
       "category": "inference",
       "options": [
@@ -80,7 +80,7 @@
       "answers": [
         "TRUE"
       ],
-      "explanation": "The passage gives the answer in the cited sentence.",
+      "explanation": "The passage says: \"a visitor programme can damage a living tradition even when the building itself remains in good condition\".",
       "evidence": "a visitor programme can damage a living tradition even when the building itself remains in good condition",
       "category": "tfng",
       "options": [
@@ -97,7 +97,7 @@
       "answers": [
         "Before decisions are final"
       ],
-      "explanation": "The passage gives the answer in the cited sentence.",
+      "explanation": "The passage says: \"A conversation held after all decisions are final gives residents little power\".",
       "evidence": "A conversation held after all decisions are final gives residents little power",
       "category": "detail",
       "options": [
@@ -114,7 +114,7 @@
       "answers": [
         "FALSE"
       ],
-      "explanation": "The passage gives the answer in the cited sentence.",
+      "explanation": "The passage says: \"A community is not a single voice\".",
       "evidence": "A community is not a single voice",
       "category": "tfng",
       "options": [
@@ -131,7 +131,7 @@
       "answers": [
         "organisations"
       ],
-      "explanation": "The missing word appears in the cited sentence.",
+      "explanation": "The passage says: \"ongoing contact with local organisations\".",
       "evidence": "ongoing contact with local organisations",
       "category": "completion",
       "maxWords": 1
@@ -144,7 +144,7 @@
       "answers": [
         "Residents' experience"
       ],
-      "explanation": "The passage gives the answer in the cited sentence.",
+      "explanation": "The passage says: \"Monitoring should include residents' experience\".",
       "evidence": "Monitoring should include residents' experience",
       "category": "detail",
       "options": [
@@ -161,7 +161,7 @@
       "answers": [
         "Make them visible and review them"
       ],
-      "explanation": "The passage gives the answer in the cited sentence.",
+      "explanation": "The passage says: \"make trade-offs visible and review them\".",
       "evidence": "make trade-offs visible and review them",
       "category": "inference",
       "options": [

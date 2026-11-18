@@ -16,7 +16,7 @@
       "answers": [
         "The space and activity differ"
       ],
-      "explanation": "The passage gives the answer in the cited sentence.",
+      "explanation": "The passage says: \"Ten people at a narrow viewpoint might prevent others from passing; ten people on a wide path might have little effect\".",
       "evidence": "Ten people at a narrow viewpoint might prevent others from passing; ten people on a wide path might have little effect",
       "category": "inference",
       "options": [
@@ -33,7 +33,7 @@
       "answers": [
         "Conditions they want to maintain"
       ],
-      "explanation": "The passage gives the answer in the cited sentence.",
+      "explanation": "The passage says: \"which conditions they want to maintain\".",
       "evidence": "which conditions they want to maintain",
       "category": "detail",
       "options": [
@@ -50,7 +50,7 @@
       "answers": [
         "type"
       ],
-      "explanation": "The missing word appears in the cited sentence.",
+      "explanation": "The passage says: \"amount and type of use\".",
       "evidence": "amount and type of use",
       "category": "completion",
       "maxWords": 1
@@ -63,7 +63,7 @@
       "answers": [
         "FALSE"
       ],
-      "explanation": "The passage gives the answer in the cited sentence.",
+      "explanation": "The passage says: \"might reflect a slow ticket check rather than pressure across the whole park\".",
       "evidence": "might reflect a slow ticket check rather than pressure across the whole park",
       "category": "tfng",
       "options": [
@@ -80,7 +80,7 @@
       "answers": [
         "Trail erosion"
       ],
-      "explanation": "The passage gives the answer in the cited sentence.",
+      "explanation": "The passage says: \"suffer erosion after repeated use in wet weather\".",
       "evidence": "suffer erosion after repeated use in wet weather",
       "category": "detail",
       "options": [
@@ -97,7 +97,7 @@
       "answers": [
         "A visit at another hour"
       ],
-      "explanation": "The passage gives the answer in the cited sentence.",
+      "explanation": "The passage says: \"come at another hour or try a different route\".",
       "evidence": "come at another hour or try a different route",
       "category": "detail",
       "options": [
@@ -114,7 +114,7 @@
       "answers": [
         "Permits"
       ],
-      "explanation": "The passage gives the answer in the cited sentence.",
+      "explanation": "The passage says: \"permits can pace entry\".",
       "evidence": "permits can pace entry",
       "category": "detail",
       "options": [
@@ -131,7 +131,7 @@
       "answers": [
         "People with limited internet access"
       ],
-      "explanation": "The passage gives the answer in the cited sentence.",
+      "explanation": "The passage says: \"people with limited internet access\".",
       "evidence": "people with limited internet access",
       "category": "detail",
       "options": [
@@ -148,7 +148,7 @@
       "answers": [
         "conditions"
       ],
-      "explanation": "The missing word appears in the cited sentence.",
+      "explanation": "The passage says: \"measure the same conditions again\".",
       "evidence": "measure the same conditions again",
       "category": "completion",
       "maxWords": 1
@@ -161,7 +161,7 @@
       "answers": [
         "It reduces its target problem without a larger new one"
       ],
-      "explanation": "The passage gives the answer in the cited sentence.",
+      "explanation": "The passage says: \"reduces the problem it was designed to address without creating a larger one elsewhere\".",
       "evidence": "reduces the problem it was designed to address without creating a larger one elsewhere",
       "category": "inference",
       "options": [

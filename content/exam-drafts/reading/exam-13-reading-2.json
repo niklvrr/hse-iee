@@ -1,0 +1,174 @@
+{
+  "id": "reading-2",
+  "title": "Sharing research data with care",
+  "text": "A. Imagine that a team studies how people recover after an illness. Other scientists might learn from the measurements, particularly if they can compare them with a different population. The team might therefore want to share its data. Yet a record about a person is not the same as a reading from an empty machine. It can contain details that someone could use to identify the participant. The choice is not simply between publishing every row and hiding the whole study.\n\nB. A data management and sharing plan helps researchers think before they collect the first measurement. The plan describes which data will be kept, how they will be documented and where they may be shared. For research supported by the US National Institutes of Health, researchers are expected to maximise appropriate sharing of scientific data. NIH also recognises that ethical, legal or technical factors may limit sharing. A plan should explain a foreseeable limit and why it is needed.\n\nC. Consent is one important limit. A participant may have agreed to a particular use of information, not to every future use imaginable. A research team cannot treat an old consent form as permission for a new purpose without examining its terms. Removing names may reduce risk, but it does not always make a dataset anonymous. Several ordinary details, when combined, could point to one person. A team must consider the chance of re-identification, especially when information is sensitive.\n\nD. Restrictions need not end all useful exchange. Some datasets can be shared after removing direct identifiers and checking the remaining risk. Others may require controlled access, so a qualified researcher must apply and agree to conditions before using them. A summary of methods or aggregate results can sometimes be public even when individual records cannot. The correct approach depends on the consent, the law and the kind of data. An open file is not automatically the most responsible form of sharing.\n\nE. Good documentation still matters when access is restricted. A future researcher needs to know how a measurement was defined, what a missing value means and which participants were included. A vague label can make a carefully protected dataset nearly impossible to use. Clear descriptions also help reviewers judge whether a later analysis fits the original study. Privacy and usability are therefore two questions that a plan should address together.\n\nF. Researchers should revisit the plan if a project changes. A new instrument may collect more detailed information than expected, or participants may raise concerns that the team did not anticipate. The team can then adjust access rules and record the reason. Responsible sharing is a process of making the greatest useful amount of evidence available while respecting the people who helped produce it.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://grants.nih.gov/policy-and-compliance/policy-topics/sharing-policies/dms/writing-dms-plan",
+    "attribution": "Original project passage informed by the linked official guidance. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "Why might an individual health record require special care?",
+      "answers": [
+        "Its details could identify a participant"
+      ],
+      "explanation": "The passage says: \"details that someone could use to identify the participant\".",
+      "evidence": "details that someone could use to identify the participant",
+      "category": "inference",
+      "options": [
+        "Its details could identify a participant",
+        "It has no measurement units",
+        "It is always stored on paper"
+      ]
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "When does a data sharing plan begin to help?",
+      "answers": [
+        "Before the first measurement"
+      ],
+      "explanation": "The passage says: \"before they collect the first measurement\".",
+      "evidence": "before they collect the first measurement",
+      "category": "detail",
+      "options": [
+        "Before the first measurement",
+        "Only after the final paper",
+        "After all data have been deleted"
+      ]
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "completion",
+      "prompt": "NIH recognises ethical, legal or ______ factors that may limit sharing. ONE WORD.",
+      "answers": [
+        "technical"
+      ],
+      "explanation": "The passage says: \"ethical, legal or technical factors\".",
+      "evidence": "ethical, legal or technical factors",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "What should a plan do if a limit on sharing is foreseeable?",
+      "answers": [
+        "Explain the limit and its reason"
+      ],
+      "explanation": "The passage says: \"explain a foreseeable limit and why it is needed\".",
+      "evidence": "explain a foreseeable limit and why it is needed",
+      "category": "detail",
+      "options": [
+        "Explain the limit and its reason",
+        "Ignore the limit until publication",
+        "Delete all documentation"
+      ]
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "A participant’s consent for one use automatically allows every future use.",
+      "answers": [
+        "FALSE"
+      ],
+      "explanation": "The passage says: \"not to every future use imaginable\".",
+      "evidence": "not to every future use imaginable",
+      "category": "tfng",
+      "options": [
+        "FALSE",
+        "TRUE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "Why might removing names be insufficient?",
+      "answers": [
+        "Combined details could identify someone"
+      ],
+      "explanation": "The passage says: \"Several ordinary details, when combined, could point to one person\".",
+      "evidence": "Several ordinary details, when combined, could point to one person",
+      "category": "detail",
+      "options": [
+        "Combined details could identify someone",
+        "Names are the only sensitive field",
+        "It changes the study title"
+      ]
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "What is controlled access?",
+      "answers": [
+        "Researchers apply and accept conditions before use"
+      ],
+      "explanation": "The passage says: \"a qualified researcher must apply and agree to conditions before using them\".",
+      "evidence": "a qualified researcher must apply and agree to conditions before using them",
+      "category": "detail",
+      "options": [
+        "Researchers apply and accept conditions before use",
+        "All records are posted without review",
+        "Only the original author can ever read a summary"
+      ]
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "What might be public when individual records cannot be?",
+      "answers": [
+        "Aggregate results"
+      ],
+      "explanation": "The passage says: \"aggregate results can sometimes be public\".",
+      "evidence": "aggregate results can sometimes be public",
+      "category": "detail",
+      "options": [
+        "Aggregate results",
+        "Every private address",
+        "A participant’s full identity"
+      ]
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "completion",
+      "prompt": "A future researcher needs to know what a missing ______ means. ONE WORD.",
+      "answers": [
+        "value"
+      ],
+      "explanation": "The passage says: \"what a missing value means\".",
+      "evidence": "what a missing value means",
+      "category": "completion",
+      "maxWords": 1
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What should happen if a new instrument collects unexpected detail?",
+      "answers": [
+        "The team should revisit its sharing plan"
+      ],
+      "explanation": "The passage says: \"A new instrument may collect more detailed information than expected\".",
+      "evidence": "A new instrument may collect more detailed information than expected",
+      "category": "inference",
+      "options": [
+        "The team should revisit its sharing plan",
+        "The team should pretend nothing changed",
+        "The consent terms should be ignored"
+      ]
+    }
+  ]
+}

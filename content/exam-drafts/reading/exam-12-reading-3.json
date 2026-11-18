@@ -16,7 +16,7 @@
       "answers": [
         "It says little about how the place works today"
       ],
-      "explanation": "The passage gives the answer in the cited sentence.",
+      "explanation": "The passage says: \"it gives little guidance about how the place works today\".",
       "evidence": "it gives little guidance about how the place works today",
       "category": "inference",
       "options": [
@@ -33,7 +33,7 @@
       "answers": [
         "Site staff, guides and residents"
       ],
-      "explanation": "The passage gives the answer in the cited sentence.",
+      "explanation": "The passage says: \"Site staff, local guides and residents may each notice a different problem\".",
       "evidence": "Site staff, local guides and residents may each notice a different problem",
       "category": "detail",
       "options": [
@@ -50,7 +50,7 @@
       "answers": [
         "doorway"
       ],
-      "explanation": "The missing word appears in the cited sentence.",
+      "explanation": "The passage says: \"groups stopping in a doorway\".",
       "evidence": "groups stopping in a doorway",
       "category": "completion",
       "maxWords": 1
@@ -63,7 +63,7 @@
       "answers": [
         "A quieter time or accessible route"
       ],
-      "explanation": "The passage gives the answer in the cited sentence.",
+      "explanation": "The passage says: \"choose a quieter time or an accessible route\".",
       "evidence": "choose a quieter time or an accessible route",
       "category": "detail",
       "options": [
@@ -80,7 +80,7 @@
       "answers": [
         "TRUE"
       ],
-      "explanation": "The passage gives the answer in the cited sentence.",
+      "explanation": "The passage says: \"explain why a path is closed rather than merely ordering people away\".",
       "evidence": "explain why a path is closed rather than merely ordering people away",
       "category": "tfng",
       "options": [
@@ -97,7 +97,7 @@
       "answers": [
         "A simple map"
       ],
-      "explanation": "The passage gives the answer in the cited sentence.",
+      "explanation": "The passage says: \"a simple map can help a person who speaks another language\".",
       "evidence": "a simple map can help a person who speaks another language",
       "category": "detail",
       "options": [
@@ -114,7 +114,7 @@
       "answers": [
         "FALSE"
       ],
-      "explanation": "The passage gives the answer in the cited sentence.",
+      "explanation": "The passage says: \"a phone signal or battery cannot be assumed at every site\".",
       "evidence": "a phone signal or battery cannot be assumed at every site",
       "category": "tfng",
       "options": [
@@ -131,7 +131,7 @@
       "answers": [
         "Many visitors go there at once"
       ],
-      "explanation": "The passage gives the answer in the cited sentence.",
+      "explanation": "The passage says: \"many people may head to that spot at the same time\".",
       "evidence": "many people may head to that spot at the same time",
       "category": "detail",
       "options": [
@@ -148,7 +148,7 @@
       "answers": [
         "directions"
       ],
-      "explanation": "The missing word appears in the cited sentence.",
+      "explanation": "The passage says: \"reveal unclear directions\".",
       "evidence": "reveal unclear directions",
       "category": "completion",
       "maxWords": 1
@@ -161,7 +161,7 @@
       "answers": [
         "Check its effect"
       ],
-      "explanation": "The passage gives the answer in the cited sentence.",
+      "explanation": "The passage says: \"change the wording, placement or channel and check the effect\".",
       "evidence": "change the wording, placement or channel and check the effect",
       "category": "inference",
       "options": [
