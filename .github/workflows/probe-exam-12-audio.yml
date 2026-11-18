@@ -1,0 +1,24 @@
+name: Probe exam 12 audio
+on:
+  push:
+    branches: [codex/exam-12-content]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Inspect public VOA recordings
+        shell: bash
+        run: |
+          set -euo pipefail
+          urls=(
+            'https://voa-audio.voanews.eu/vle/2024/02/01/01000000-0a00-0242-743c-08dc23481558_hq.mp3?download=1'
+            'https://voa-audio.voanews.eu/vle/2021/12/09/f05d7b88-cc77-4284-858f-cae9c6bc2313_hq.mp3?download=1'
+            'https://voa-audio.voanews.eu/vle/2021/07/13/7b12a577-7978-4b11-b10b-4809c8b28ed5_hq.mp3?download=1'
+          )
+          for index in "${!urls[@]}"; do
+            file="$RUNNER_TEMP/exam-12-listening-$((index + 1)).mp3"
+            curl --fail --location --retry 3 --silent --show-error --output "$file" "${urls[$index]}"
+            echo "recording=$((index + 1)) sha256=$(sha256sum "$file" | cut -d ' ' -f 1) duration=$(ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 "$file") bytes=$(wc -c < "$file")"
+          done
