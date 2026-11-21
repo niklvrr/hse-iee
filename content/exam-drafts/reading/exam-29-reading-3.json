@@ -1,0 +1,182 @@
+{
+  "id": "reading-3",
+  "title": "Measuring access across a route",
+  "text": "A. A transport operator may report that every bus in its fleet has an accessibility feature. That figure describes equipment, not necessarily the passenger's experience. A practical audit follows a route at the times people travel and records what happens at each stage. It can reveal problems that a vehicle inventory does not show.\n\nB. First consider information before the trip. Can a traveller find an accurate timetable and learn whether a stop or vehicle is temporarily unavailable? A route planner should explain disruptions clearly enough for a person to choose another path. If an accessible stop is closed without notice, the theoretical route may be useless on the day it is needed.\n\nC. Next examine the stop. A passenger needs a usable approach, space to wait and a way to identify the arriving line. FTA guidance discusses route identification at stops shared by several routes. An operator who relies only on a waiting person waving may miss someone who cannot see the approaching bus. A practice of stopping for waiting passengers makes service more dependable.\n\nD. Boarding and travel must then be observed in ordinary conditions. Was the boarding device available? Did staff know how to use it? Were stops announced at useful moments? These are service questions as much as engineering questions. Training, maintenance and clear responsibilities can matter as much as the original purchase specification.\n\nE. An audit should record both successes and failures, including the time, place and cause when known. One failed trip should not be hidden by a high overall fleet score. Repeated observations can show whether a particular stop, shift or piece of equipment needs attention. Passenger reports can supply details that an inspector might otherwise miss.\n\nF. Finally, results should lead to a specific change and another check. Moving an obstacle, repairing a device or revising an announcement procedure is only a proposed solution until riders can use it. An accessible transport system is sustained through measurement and response, not through a one-time statement that the fleet meets a design rule.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.transit.dot.gov/sites/fta.dot.gov/files/docs/Final_FTA_ADA_Circular_C_4710.1.pdf",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "What does a fleet equipment figure fail to describe?",
+      "answers": [
+        "The full passenger experience"
+      ],
+      "explanation": "The passage says: \"not necessarily the passenger's experience\".",
+      "evidence": "not necessarily the passenger's experience",
+      "category": "detail",
+      "options": [
+        "The full passenger experience",
+        "The number of vehicles",
+        "The purchase date"
+      ]
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "What does a practical audit follow?",
+      "answers": [
+        "A route at real travel times"
+      ],
+      "explanation": "The passage says: \"a route at the times people travel\".",
+      "evidence": "a route at the times people travel",
+      "category": "detail",
+      "options": [
+        "A route at real travel times",
+        "Only a factory tour",
+        "Only a website"
+      ]
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "What should a planner explain?",
+      "answers": [
+        "Disruptions clearly"
+      ],
+      "explanation": "The passage says: \"explain disruptions clearly\".",
+      "evidence": "explain disruptions clearly",
+      "category": "detail",
+      "options": [
+        "Disruptions clearly",
+        "Vehicle paint colours",
+        "The history of every road"
+      ]
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "Why can a closed stop defeat a planned trip?",
+      "answers": [
+        "The route may be unusable that day"
+      ],
+      "explanation": "The passage says: \"useless on the day it is needed\".",
+      "evidence": "useless on the day it is needed",
+      "category": "detail",
+      "options": [
+        "The route may be unusable that day",
+        "The timetable becomes shorter",
+        "Every bus changes colour"
+      ]
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "Where is route identification particularly relevant?",
+      "answers": [
+        "Stops shared by several routes"
+      ],
+      "explanation": "The passage says: \"stops shared by several routes\".",
+      "evidence": "stops shared by several routes",
+      "category": "detail",
+      "options": [
+        "Stops shared by several routes",
+        "Single line depots only",
+        "Roads without stops"
+      ]
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "Why is waving an unreliable boarding signal?",
+      "answers": [
+        "Some passengers cannot see the bus"
+      ],
+      "explanation": "The passage says: \"someone who cannot see the approaching bus\".",
+      "evidence": "someone who cannot see the approaching bus",
+      "category": "detail",
+      "options": [
+        "Some passengers cannot see the bus",
+        "It takes too much paper",
+        "It changes the fare"
+      ]
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "What must be checked during boarding?",
+      "answers": [
+        "Availability of the boarding device"
+      ],
+      "explanation": "The passage says: \"the boarding device available\".",
+      "evidence": "the boarding device available",
+      "category": "detail",
+      "options": [
+        "Availability of the boarding device",
+        "The bus advertisement",
+        "The ticket colour"
+      ]
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "What can repeated observations identify?",
+      "answers": [
+        "A recurring stop or shift problem"
+      ],
+      "explanation": "The passage says: \"a particular stop, shift or piece of equipment needs attention\".",
+      "evidence": "a particular stop, shift or piece of equipment needs attention",
+      "category": "detail",
+      "options": [
+        "A recurring stop or shift problem",
+        "Only the average fare",
+        "A new city boundary"
+      ]
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "Who can supply details inspectors miss?",
+      "answers": [
+        "Passengers"
+      ],
+      "explanation": "The passage says: \"Passenger reports\".",
+      "evidence": "Passenger reports",
+      "category": "detail",
+      "options": [
+        "Passengers",
+        "Only manufacturers",
+        "Only advertisers"
+      ]
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "When is a proposed fix confirmed?",
+      "answers": [
+        "When riders can use it"
+      ],
+      "explanation": "The passage says: \"until riders can use it\".",
+      "evidence": "until riders can use it",
+      "category": "detail",
+      "options": [
+        "When riders can use it",
+        "When it is announced",
+        "When it appears in a plan"
+      ]
+    }
+  ]
+}

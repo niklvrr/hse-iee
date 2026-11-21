@@ -1,0 +1,182 @@
+{
+  "id": "reading-1",
+  "title": "A headline is a starting point",
+  "text": "A. A striking headline can be useful because it tells a reader what to investigate, but it cannot establish that the claim is true. In a crowded feed, the first task is to identify who produced the story. A familiar logo may be copied, and a screenshot may remove the name of the original publisher. The address of the actual page is more informative than a cropped image of it.\n\nB. UNESCO describes media and information literacy as the ability to examine a message's source, credibility, accuracy and purpose. These are separate questions. A respected organisation can publish an old article that no longer describes the present. A correct number can be presented in a way that hides the population it measures. Verification asks what the evidence says, not merely whether a post looks professional.\n\nC. The date of a story matters especially when the subject changes quickly. A photo from an earlier storm may be attached to a fresh warning, creating a false impression without altering the image itself. Search for the earliest available version of the photograph and compare the event, place and date in its caption. An image can be authentic while its new description is wrong.\n\nD. Readers should also identify the intended audience and the purpose of a message. An advertisement may use the language of independent reporting while directing attention to a product. A campaign message may select a real fact and omit a qualification that would change its meaning. Neither a dramatic tone nor a calm tone is proof; the claim needs supporting evidence that a reader can inspect.\n\nE. Before sharing, open the linked report rather than relying on a quotation in a social post. Ask whether the report directly supports the precise claim being made. If a post says 'all schools', a study of one district cannot prove it. Look for an independent account that names its sources, and notice whether the accounts are copying the same unverified statement.\n\nF. Verification takes time, so it is reasonable to postpone a share when evidence is unclear. That small delay protects other readers from receiving a confident claim with a weak foundation. The goal is not to distrust every message. It is to make confidence proportional to the quality of the evidence that can actually be checked.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.unesco.org/en/articles/do-you-trust-what-you-watch-or-read",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "What should a reader identify first in a crowded feed?",
+      "answers": [
+        "Who produced the story"
+      ],
+      "explanation": "The passage says: \"first task is to identify who produced the story\".",
+      "evidence": "first task is to identify who produced the story",
+      "category": "detail",
+      "options": [
+        "Who produced the story",
+        "The number of reactions",
+        "The colour of a logo"
+      ]
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "What is more informative than a cropped screenshot?",
+      "answers": [
+        "The address of the actual page"
+      ],
+      "explanation": "The passage says: \"The address of the actual page\".",
+      "evidence": "The address of the actual page",
+      "category": "detail",
+      "options": [
+        "The address of the actual page",
+        "The size of the image",
+        "The number of emojis"
+      ]
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "Which four features does UNESCO's framework examine?",
+      "answers": [
+        "Source, credibility, accuracy and purpose"
+      ],
+      "explanation": "The passage says: \"source, credibility, accuracy and purpose\".",
+      "evidence": "source, credibility, accuracy and purpose",
+      "category": "detail",
+      "options": [
+        "Source, credibility, accuracy and purpose",
+        "Speed, price, length and font",
+        "Shares, likes, comments and views"
+      ]
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "Why might an old article mislead?",
+      "answers": [
+        "It may no longer describe the present"
+      ],
+      "explanation": "The passage says: \"no longer describes the present\".",
+      "evidence": "no longer describes the present",
+      "category": "detail",
+      "options": [
+        "It may no longer describe the present",
+        "It cannot contain numbers",
+        "It always has a false author"
+      ]
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "How can an authentic photograph still mislead?",
+      "answers": [
+        "Its new description may be wrong"
+      ],
+      "explanation": "The passage says: \"its new description is wrong\".",
+      "evidence": "its new description is wrong",
+      "category": "detail",
+      "options": [
+        "Its new description may be wrong",
+        "Its colours are too bright",
+        "It has a caption"
+      ]
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "What should be compared when checking a reused photo?",
+      "answers": [
+        "Event, place and date"
+      ],
+      "explanation": "The passage says: \"event, place and date\".",
+      "evidence": "event, place and date",
+      "category": "detail",
+      "options": [
+        "Event, place and date",
+        "File size and resolution",
+        "Likes and comments"
+      ]
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "What may an advertisement imitate?",
+      "answers": [
+        "Independent reporting"
+      ],
+      "explanation": "The passage says: \"the language of independent reporting\".",
+      "evidence": "the language of independent reporting",
+      "category": "detail",
+      "options": [
+        "Independent reporting",
+        "A weather forecast only",
+        "A scientific instrument"
+      ]
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "Why cannot a one-district study prove an all-schools claim?",
+      "answers": [
+        "The evidence covers a narrower group"
+      ],
+      "explanation": "The passage says: \"a study of one district cannot prove it\".",
+      "evidence": "a study of one district cannot prove it",
+      "category": "detail",
+      "options": [
+        "The evidence covers a narrower group",
+        "The claim uses quotation marks",
+        "Schools never publish studies"
+      ]
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "What should a second account name?",
+      "answers": [
+        "Its sources"
+      ],
+      "explanation": "The passage says: \"names its sources\".",
+      "evidence": "names its sources",
+      "category": "detail",
+      "options": [
+        "Its sources",
+        "Its preferred colour",
+        "Its advertising rate"
+      ]
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What can a reader do when evidence is unclear?",
+      "answers": [
+        "Postpone sharing"
+      ],
+      "explanation": "The passage says: \"postpone a share\".",
+      "evidence": "postpone a share",
+      "category": "detail",
+      "options": [
+        "Postpone sharing",
+        "Repeat the headline",
+        "Remove the date"
+      ]
+    }
+  ]
+}

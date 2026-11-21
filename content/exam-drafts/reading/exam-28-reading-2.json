@@ -1,0 +1,182 @@
+{
+  "id": "reading-2",
+  "title": "What a survey can reveal about checking news",
+  "text": "A. Researchers at the Reuters Institute asked people what they would usually do if they suspected that an important online news item was false. The wording matters: respondents described a possible action, rather than being observed checking a real story. A survey can reveal how people think about verification, but it cannot by itself prove how often they complete every step they describe.\n\nB. The most widely named destinations were trusted news outlets, official sources and search engines. Respondents often named more than one place. That variety can be useful because an original document and an independent news report answer different questions. A search engine is a route to sources, however, and its results still need evaluation; the search page does not certify their accuracy.\n\nC. Fact-checking websites were also named even though their routine audiences are often smaller than those of large news organisations. A person may seek one out at a particular moment of doubt. The challenge is matching a specific check to the claim seen by that person. A broad verdict about a related topic is not automatically a verdict about the exact sentence in a post.\n\nD. Age patterns in the survey were more complicated than a simple divide between old and young. Younger adults often named the same institutional sources as older adults, but they were also more likely to mention user comments, social platforms and AI chatbots. Naming a tool does not mean treating every answer it gives as reliable. A chatbot can suggest where to look, while the underlying source must still be inspected.\n\nE. Education and income were associated with differences in the number and type of sources named. People with less formal education were more likely to say they did not know where to go, and more likely to name only one option if they did. These responses point to an access problem for institutions that aim to provide authoritative information, rather than proving that any individual is unwilling to check.\n\nF. Because answers are self-reported, the researchers caution that people may overestimate their own checking. The survey is still useful for designing clearer routes to trustworthy evidence. An effective guide should show the next practical step: find the original claim, locate the relevant primary record and compare it with reporting that makes its evidence visible.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/how-public-checks-information-it-thinks-might-be-wrong",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "What did respondents describe?",
+      "answers": [
+        "What they would usually do"
+      ],
+      "explanation": "The passage says: \"what they would usually do\".",
+      "evidence": "what they would usually do",
+      "category": "detail",
+      "options": [
+        "What they would usually do",
+        "Actions recorded on a screen",
+        "A compulsory school exercise"
+      ]
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "Why can the survey not prove actual checking frequency?",
+      "answers": [
+        "It records self-reported intentions"
+      ],
+      "explanation": "The passage says: \"rather than being observed checking\".",
+      "evidence": "rather than being observed checking",
+      "category": "detail",
+      "options": [
+        "It records self-reported intentions",
+        "It excludes online news",
+        "It contains no questions"
+      ]
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "Which destination was among the most widely named?",
+      "answers": [
+        "Official sources"
+      ],
+      "explanation": "The passage says: \"official sources\".",
+      "evidence": "official sources",
+      "category": "detail",
+      "options": [
+        "Official sources",
+        "Anonymous screenshots",
+        "Advertising agencies"
+      ]
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "What is a search engine in this context?",
+      "answers": [
+        "A route to sources"
+      ],
+      "explanation": "The passage says: \"a route to sources\".",
+      "evidence": "a route to sources",
+      "category": "detail",
+      "options": [
+        "A route to sources",
+        "A certificate of accuracy",
+        "A primary record"
+      ]
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "Why might someone visit a fact-checking site?",
+      "answers": [
+        "At a moment of doubt"
+      ],
+      "explanation": "The passage says: \"a particular moment of doubt\".",
+      "evidence": "a particular moment of doubt",
+      "category": "detail",
+      "options": [
+        "At a moment of doubt",
+        "To avoid reading any claim",
+        "Because all newspapers require it"
+      ]
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "What must a fact-check match?",
+      "answers": [
+        "The exact claim seen"
+      ],
+      "explanation": "The passage says: \"the claim seen by that person\".",
+      "evidence": "the claim seen by that person",
+      "category": "detail",
+      "options": [
+        "The exact claim seen",
+        "Only the broad topic",
+        "The number of comments"
+      ]
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "What extra sources did younger adults mention more often?",
+      "answers": [
+        "Comments, platforms and AI chatbots"
+      ],
+      "explanation": "The passage says: \"user comments, social platforms and AI chatbots\".",
+      "evidence": "user comments, social platforms and AI chatbots",
+      "category": "detail",
+      "options": [
+        "Comments, platforms and AI chatbots",
+        "Printed maps and timetables",
+        "Only official archives"
+      ]
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "What may a chatbot help suggest?",
+      "answers": [
+        "Where to look"
+      ],
+      "explanation": "The passage says: \"suggest where to look\".",
+      "evidence": "suggest where to look",
+      "category": "detail",
+      "options": [
+        "Where to look",
+        "That every answer is reliable",
+        "The final official verdict"
+      ]
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "What were less educated respondents more likely to say?",
+      "answers": [
+        "They did not know where to go"
+      ],
+      "explanation": "The passage says: \"they did not know where to go\".",
+      "evidence": "they did not know where to go",
+      "category": "detail",
+      "options": [
+        "They did not know where to go",
+        "They never read news",
+        "They used only libraries"
+      ]
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What survey limitation do the researchers note?",
+      "answers": [
+        "People may overestimate their checking"
+      ],
+      "explanation": "The passage says: \"people may overestimate their own checking\".",
+      "evidence": "people may overestimate their own checking",
+      "category": "detail",
+      "options": [
+        "People may overestimate their checking",
+        "The questions were translated",
+        "Only one country was surveyed"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": "reading-2",
+  "title": "Why a stop needs to be heard",
+  "text": "A. A passenger who cannot read a sign outside the window must still know where the vehicle is. Audible stop announcements can provide that orientation. The US Federal Transit Administration explains that fixed-route operators must announce at least transfer points, major intersections or destinations and enough points between them for passengers with visual impairments or other disabilities to follow their location.\n\nB. The announcement can be made by staff or a recording system. Technology alone does not guarantee that the right information reaches riders. A recorded message that is too quiet or played after the bus passes the stop cannot guide a timely decision. Staff need a way to respond when a system is unavailable or the information is wrong.\n\nC. The rule also requires an announcement of any stop requested by an individual with a disability. This matters because a minor stop may be essential to one passenger even if it is not a major landmark. A request should be heard, understood and acted on; a policy written in an office is insufficient if daily practice ignores it.\n\nD. Route identification presents a different problem before boarding. At a stop served by several lines, a passenger may hear a bus arrive but not know which one it is. The agency needs a means for that person to identify the proper vehicle or be identified to its operator. External speech, station announcements and other methods can solve the same practical problem.\n\nE. Information should be consistent across stages. A route announced outside the bus, a stop announced inside it and a clear timetable together make independent travel easier. Conflicting names for the same place can make an unfamiliar journey confusing. Agencies can test announcements with riders and compare what is heard with the actual location.\n\nF. Audible information also helps people who are unfamiliar with the area or distracted by crowding. Yet it should complement, rather than remove, visual information. Passengers differ in how they receive a message. The aim is for a person to know which vehicle to board and when to leave without relying on a stranger to interpret every stage.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.transit.dot.gov/are-fixed-route-transit-providers-required-provide-audible-stop-announcements",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "Why are audible stop announcements useful?",
+      "answers": [
+        "They orient passengers who cannot read signs"
+      ],
+      "explanation": "The passage says: \"provide that orientation\".",
+      "evidence": "provide that orientation",
+      "category": "detail",
+      "options": [
+        "They orient passengers who cannot read signs",
+        "They replace all timetables",
+        "They reduce vehicle weight"
+      ]
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "Which stops are among the minimum required announcements?",
+      "answers": [
+        "Transfer points"
+      ],
+      "explanation": "The passage says: \"transfer points\".",
+      "evidence": "transfer points",
+      "category": "detail",
+      "options": [
+        "Transfer points",
+        "Only the final stop",
+        "Only stops near offices"
+      ]
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "Who may make an announcement?",
+      "answers": [
+        "Staff or a recording system"
+      ],
+      "explanation": "The passage says: \"staff or a recording system\".",
+      "evidence": "staff or a recording system",
+      "category": "detail",
+      "options": [
+        "Staff or a recording system",
+        "Only a passenger",
+        "Only a traffic camera"
+      ]
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "Why might an automated message fail to help?",
+      "answers": [
+        "It may play after the stop"
+      ],
+      "explanation": "The passage says: \"played after the bus passes the stop\".",
+      "evidence": "played after the bus passes the stop",
+      "category": "detail",
+      "options": [
+        "It may play after the stop",
+        "It is recorded",
+        "It uses a speaker"
+      ]
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "What can a passenger with a disability request?",
+      "answers": [
+        "Announcement of any stop"
+      ],
+      "explanation": "The passage says: \"announcement of any stop\".",
+      "evidence": "announcement of any stop",
+      "category": "detail",
+      "options": [
+        "Announcement of any stop",
+        "A new bus route",
+        "A refund for all riders"
+      ]
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "When is route identification especially important?",
+      "answers": [
+        "When several lines use one stop"
+      ],
+      "explanation": "The passage says: \"a stop served by several lines\".",
+      "evidence": "a stop served by several lines",
+      "category": "detail",
+      "options": [
+        "When several lines use one stop",
+        "When a bus is empty",
+        "When the road is straight"
+      ]
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "What must the passenger be able to identify?",
+      "answers": [
+        "The proper vehicle"
+      ],
+      "explanation": "The passage says: \"the proper vehicle\".",
+      "evidence": "the proper vehicle",
+      "category": "detail",
+      "options": [
+        "The proper vehicle",
+        "The driver's name",
+        "The tyre model"
+      ]
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "What can conflicting place names cause?",
+      "answers": [
+        "Confusion on an unfamiliar trip"
+      ],
+      "explanation": "The passage says: \"make an unfamiliar journey confusing\".",
+      "evidence": "make an unfamiliar journey confusing",
+      "category": "detail",
+      "options": [
+        "Confusion on an unfamiliar trip",
+        "A shorter journey",
+        "A louder engine"
+      ]
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "How can agencies test the information?",
+      "answers": [
+        "Compare rider experience with actual location"
+      ],
+      "explanation": "The passage says: \"compare what is heard with the actual location\".",
+      "evidence": "compare what is heard with the actual location",
+      "category": "detail",
+      "options": [
+        "Compare rider experience with actual location",
+        "Count advertisements",
+        "Remove all recordings"
+      ]
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What should audible information complement?",
+      "answers": [
+        "Visual information"
+      ],
+      "explanation": "The passage says: \"visual information\".",
+      "evidence": "visual information",
+      "category": "detail",
+      "options": [
+        "Visual information",
+        "Only paper tickets",
+        "Vehicle maintenance"
+      ]
+    }
+  ]
+}

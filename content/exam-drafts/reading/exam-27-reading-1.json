@@ -1,0 +1,182 @@
+{
+  "id": "reading-1",
+  "title": "Small green spaces can form a network",
+  "text": "A. A city may protect one large park while filling every smaller green gap with buildings. The park still offers habitat, but animals and plants can become isolated from other suitable places. Biodiversity planning looks at connections as well as total area. A chain of gardens, street trees and waterways may help species move through neighbourhoods and find food at different times of year.\n\nB. The Convention on Biological Diversity urges cities to protect, connect and restore ecosystems, plant local species and improve green spaces. The word 'connect' matters. A patch that is beautiful to people may not help a small animal if it is separated by wide roads and bare ground. Connections can be physical corridors or a series of nearby patches that a species can cross.\n\nC. Different species need different networks. A bee may travel between flower beds, while a ground-dwelling animal may need continuous cover. A city should therefore name the organisms it hopes to support rather than assuming any green strip works for all. Monitoring can show whether a new planting is used and whether a crossing remains a barrier.\n\nD. Maintenance choices can help or harm. Cutting every verge at the same time removes flowers across a whole district. Leaving some areas to bloom can provide food, but residents may worry that an untended space is neglected. A sign and a clear path can explain why part of the grass is longer while keeping the area usable. Management can then be adjusted from observations rather than fixed by one rule.\n\nE. Local plants can support familiar insects and birds, but a list of native species is only a starting point. Soil, shade and water determine whether a plant survives. A tree planted in a tiny paved hole may not offer much habitat if it cannot grow. Choosing a suitable site and caring for young plants are as important as the species name on a plan.\n\nF. An urban biodiversity network is built from many decisions: where space is protected, how land is managed and who checks the results. A large park is valuable, yet small connected places can extend its role into daily city life.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.cbd.int/article/idb2023-22-actions-for-biodiversity",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "Why can one large park still be insufficient?",
+      "answers": [
+        "Other habitats may be isolated"
+      ],
+      "explanation": "The passage says: \"animals and plants can become isolated\".",
+      "evidence": "animals and plants can become isolated",
+      "category": "detail",
+      "options": [
+        "Other habitats may be isolated",
+        "It has too many paths",
+        "It is too easy to visit"
+      ]
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "What does CBD urge cities to do with ecosystems?",
+      "answers": [
+        "Protect, connect and restore them"
+      ],
+      "explanation": "The passage says: \"protect, connect and restore ecosystems\".",
+      "evidence": "protect, connect and restore ecosystems",
+      "category": "detail",
+      "options": [
+        "Protect, connect and restore them",
+        "Only count them",
+        "Replace them with parking"
+      ]
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "What can a series of nearby patches provide?",
+      "answers": [
+        "A route for movement"
+      ],
+      "explanation": "The passage says: \"a series of nearby patches\".",
+      "evidence": "a series of nearby patches",
+      "category": "detail",
+      "options": [
+        "A route for movement",
+        "A single building",
+        "A barrier for all species"
+      ]
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "Why must a city name target organisms?",
+      "answers": [
+        "Species need different connections"
+      ],
+      "explanation": "The passage says: \"Different species need different networks\".",
+      "evidence": "Different species need different networks",
+      "category": "detail",
+      "options": [
+        "Species need different connections",
+        "All species travel equally",
+        "Only bees use parks"
+      ]
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "Which animal may need continuous cover?",
+      "answers": [
+        "A ground-dwelling animal"
+      ],
+      "explanation": "The passage says: \"ground-dwelling animal may need continuous cover\".",
+      "evidence": "ground-dwelling animal may need continuous cover",
+      "category": "detail",
+      "options": [
+        "A ground-dwelling animal",
+        "A flying bee",
+        "A bird in flight"
+      ]
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "What can simultaneous verge cutting remove?",
+      "answers": [
+        "Flowers across a district"
+      ],
+      "explanation": "The passage says: \"removes flowers across a whole district\".",
+      "evidence": "removes flowers across a whole district",
+      "category": "detail",
+      "options": [
+        "Flowers across a district",
+        "All roads",
+        "All streetlights"
+      ]
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "How can longer grass be explained?",
+      "answers": [
+        "Signs and clear paths"
+      ],
+      "explanation": "The passage says: \"A sign and a clear path\".",
+      "evidence": "A sign and a clear path",
+      "category": "detail",
+      "options": [
+        "Signs and clear paths",
+        "By hiding it",
+        "By banning visitors"
+      ]
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "Why may a native tree still fail?",
+      "answers": [
+        "Its site may not support growth"
+      ],
+      "explanation": "The passage says: \"tiny paved hole\".",
+      "evidence": "tiny paved hole",
+      "category": "detail",
+      "options": [
+        "Its site may not support growth",
+        "Native species never grow",
+        "It has no name"
+      ]
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "What is important besides choosing a species?",
+      "answers": [
+        "Suitable site and care"
+      ],
+      "explanation": "The passage says: \"Choosing a suitable site and caring\".",
+      "evidence": "Choosing a suitable site and caring",
+      "category": "detail",
+      "options": [
+        "Suitable site and care",
+        "Only a photograph",
+        "Only a list"
+      ]
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What extends a large park's role into the city?",
+      "answers": [
+        "Connected smaller places"
+      ],
+      "explanation": "The passage says: \"small connected places\".",
+      "evidence": "small connected places",
+      "category": "detail",
+      "options": [
+        "Connected smaller places",
+        "A taller fence",
+        "Fewer gardens"
+      ]
+    }
+  ]
+}

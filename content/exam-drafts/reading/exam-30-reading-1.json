@@ -1,0 +1,182 @@
+{
+  "id": "reading-1",
+  "title": "Learning after the school years",
+  "text": "A. Education is often imagined as a sequence that ends with a diploma. In practice, adults may need new skills when work changes, when they move to another place or when they take on a new role at home. Adult learning includes formal courses, shorter organised training and learning through everyday tasks. The relevant question is whether a person can use what they learn, not merely whether a classroom was involved.\n\nB. The OECD notes that participation in training is lowest among some of the adults who could benefit most, including people with low skills. This pattern is not explained by one simple lack of interest. An adult may want to study but be unable to leave paid work, pay a fee or arrange care for a child. The design of an opportunity shapes who can take it.\n\nC. A useful programme starts with a clear objective. Someone who needs to read workplace instructions may require different teaching from someone learning a new software tool. Both learners need chances to practise the skill in a realistic setting. A course certificate alone says less than a demonstration that the learner can apply the skill.\n\nD. Flexible delivery can reduce barriers, but flexibility must be real. A recorded lesson helps a shift worker only if materials are accessible and feedback is available later. A weekend class may suit one family and exclude another. Providers should ask potential learners about schedules and equipment before deciding that an online or evening format solves the problem.\n\nE. Employers can support learning with time, mentoring and opportunities to use a new skill. If training is offered only to workers already in advanced roles, gaps may grow. Public and community providers can reach people outside a workplace, including those seeking work or returning after care responsibilities. Partnerships can join practical experience with independent guidance.\n\nF. Progress should be checked after a course as well as during it. A learner may perform well in a classroom yet struggle when a real task is less predictable. Follow-up can reveal whether the training needs a different pace or more practice. Lifelong learning works best when opportunities remain open at several stages of life, rather than depending on one early decision.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/adult-learning.html",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "What forms can adult learning take?",
+      "answers": [
+        "Courses, training and everyday tasks"
+      ],
+      "explanation": "The passage says: \"formal courses, shorter organised training and learning through everyday tasks\".",
+      "evidence": "formal courses, shorter organised training and learning through everyday tasks",
+      "category": "detail",
+      "options": [
+        "Courses, training and everyday tasks",
+        "Only university degrees",
+        "Only workplace exams"
+      ]
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "What matters beyond classroom attendance?",
+      "answers": [
+        "Whether a learner can use the skill"
+      ],
+      "explanation": "The passage says: \"whether a person can use what they learn\".",
+      "evidence": "whether a person can use what they learn",
+      "category": "detail",
+      "options": [
+        "Whether a learner can use the skill",
+        "The classroom size",
+        "The course logo"
+      ]
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "Among whom can training participation be lowest?",
+      "answers": [
+        "Some adults with low skills"
+      ],
+      "explanation": "The passage says: \"people with low skills\".",
+      "evidence": "people with low skills",
+      "category": "detail",
+      "options": [
+        "Some adults with low skills",
+        "Only those with degrees",
+        "Only school pupils"
+      ]
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "What may prevent a willing adult from studying?",
+      "answers": [
+        "Work, fees or childcare"
+      ],
+      "explanation": "The passage says: \"leave paid work, pay a fee or arrange care for a child\".",
+      "evidence": "leave paid work, pay a fee or arrange care for a child",
+      "category": "detail",
+      "options": [
+        "Work, fees or childcare",
+        "A lack of all books",
+        "A mandatory university place"
+      ]
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "How should a programme begin?",
+      "answers": [
+        "With a clear objective"
+      ],
+      "explanation": "The passage says: \"a clear objective\".",
+      "evidence": "a clear objective",
+      "category": "detail",
+      "options": [
+        "With a clear objective",
+        "With a certificate design",
+        "With an advertisement"
+      ]
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "What says more than a certificate alone?",
+      "answers": [
+        "Applying the skill"
+      ],
+      "explanation": "The passage says: \"apply the skill\".",
+      "evidence": "apply the skill",
+      "category": "detail",
+      "options": [
+        "Applying the skill",
+        "The number of chairs",
+        "The course duration only"
+      ]
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "When does a recorded lesson help a shift worker?",
+      "answers": [
+        "When materials and feedback remain accessible"
+      ],
+      "explanation": "The passage says: \"materials are accessible and feedback is available later\".",
+      "evidence": "materials are accessible and feedback is available later",
+      "category": "detail",
+      "options": [
+        "When materials and feedback remain accessible",
+        "When it is watched at noon",
+        "When it has no exercises"
+      ]
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "What should providers ask about before choosing format?",
+      "answers": [
+        "Schedules and equipment"
+      ],
+      "explanation": "The passage says: \"schedules and equipment\".",
+      "evidence": "schedules and equipment",
+      "category": "detail",
+      "options": [
+        "Schedules and equipment",
+        "Favourite films",
+        "Previous school uniforms"
+      ]
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "How can employers support learning?",
+      "answers": [
+        "Time, mentoring and chances to use skills"
+      ],
+      "explanation": "The passage says: \"time, mentoring and opportunities to use a new skill\".",
+      "evidence": "time, mentoring and opportunities to use a new skill",
+      "category": "detail",
+      "options": [
+        "Time, mentoring and chances to use skills",
+        "Only a higher title",
+        "Only a new badge"
+      ]
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "When should progress be checked?",
+      "answers": [
+        "During and after a course"
+      ],
+      "explanation": "The passage says: \"after a course as well as during it\".",
+      "evidence": "after a course as well as during it",
+      "category": "detail",
+      "options": [
+        "During and after a course",
+        "Only before enrolment",
+        "Only at graduation"
+      ]
+    }
+  ]
+}

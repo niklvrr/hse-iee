@@ -1,0 +1,182 @@
+{
+  "id": "reading-3",
+  "title": "The city after the lights come on",
+  "text": "A. A city park is busy by day and brightly lit at night. Lighting can help visitors find paths, but light that shines into trees or the sky can affect animals that use darkness. A moth drawn to a lamp may spend less time feeding or avoid an area where it would normally move. Planning for urban biodiversity includes the hours when people are asleep.\n\nB. The United States National Park Service describes light pollution as a growing environmental issue with ecological effects. Some nocturnal animals navigate, hunt or reproduce in darkness. A bright installation can change their behaviour even if it does not remove a tree or a pond. The effect depends on the species, the color and direction of light, and when it is used.\n\nC. More light is not always the same as better visibility. Glare can make it harder to see beyond a bright fixture. A shielded lamp directs light toward a path instead of into nearby habitat or a visitor's eyes. Timers or sensors can reduce unnecessary light after the park closes. These choices may also save energy.\n\nD. Safety needs to be considered honestly. A dark route may feel uncomfortable to some residents, and important crossings may need clear illumination. The answer is not simply to turn everything off. Planners can identify where light is necessary, make it even and avoid shining it upward or into natural areas. They can ask visitors and ecologists to review the plan.\n\nE. Measuring change is possible. A team can record where lights are placed, how bright they are and whether wildlife uses the area before and after a change. One quiet night proves little, because weather and season affect animal activity. Longer observation gives a better view of whether the design helped.\n\nF. Urban nature is not limited to parks in daylight. By directing light carefully, a city can keep routes usable and leave some darker places for wildlife. The goal is a thoughtful pattern of illumination, not an argument that every lamp is bad.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.nps.gov/subjects/nightskies/lightpollution.htm",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "When does urban biodiversity also matter?",
+      "answers": [
+        "At night"
+      ],
+      "explanation": "The passage says: \"hours when people are asleep\".",
+      "evidence": "hours when people are asleep",
+      "category": "detail",
+      "options": [
+        "At night",
+        "Only at noon",
+        "Only in winter"
+      ]
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "What may a lamp change for a moth?",
+      "answers": [
+        "Its feeding or movement"
+      ],
+      "explanation": "The passage says: \"less time feeding or avoid an area\".",
+      "evidence": "less time feeding or avoid an area",
+      "category": "detail",
+      "options": [
+        "Its feeding or movement",
+        "Its wings instantly",
+        "The weather"
+      ]
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "What does NPS identify as an environmental issue?",
+      "answers": [
+        "Light pollution"
+      ],
+      "explanation": "The passage says: \"light pollution as a growing environmental issue\".",
+      "evidence": "light pollution as a growing environmental issue",
+      "category": "detail",
+      "options": [
+        "Light pollution",
+        "Only park noise",
+        "Only litter"
+      ]
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "What can artificial light change without removing habitat?",
+      "answers": [
+        "Animal behaviour"
+      ],
+      "explanation": "The passage says: \"change their behaviour\".",
+      "evidence": "change their behaviour",
+      "category": "detail",
+      "options": [
+        "Animal behaviour",
+        "The number of trees",
+        "The pond's size"
+      ]
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "Why is more light not always better?",
+      "answers": [
+        "Glare can reduce visibility"
+      ],
+      "explanation": "The passage says: \"Glare can make it harder to see\".",
+      "evidence": "Glare can make it harder to see",
+      "category": "detail",
+      "options": [
+        "Glare can reduce visibility",
+        "All lamps are broken",
+        "Darkness is illegal"
+      ]
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "What does a shielded lamp do?",
+      "answers": [
+        "Direct light toward a path"
+      ],
+      "explanation": "The passage says: \"directs light toward a path\".",
+      "evidence": "directs light toward a path",
+      "category": "detail",
+      "options": [
+        "Direct light toward a path",
+        "Brighten the sky",
+        "Attract all insects"
+      ]
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "What can reduce light after closing?",
+      "answers": [
+        "Timers or sensors"
+      ],
+      "explanation": "The passage says: \"Timers or sensors\".",
+      "evidence": "Timers or sensors",
+      "category": "detail",
+      "options": [
+        "Timers or sensors",
+        "More signs only",
+        "More tall lamps"
+      ]
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "Does the passage recommend turning every lamp off?",
+      "answers": [
+        "No"
+      ],
+      "explanation": "The passage says: \"not simply to turn everything off\".",
+      "evidence": "not simply to turn everything off",
+      "category": "detail",
+      "options": [
+        "No",
+        "Yes",
+        "Only on weekends"
+      ]
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "Why is one quiet night weak evidence?",
+      "answers": [
+        "Animal activity varies with conditions"
+      ],
+      "explanation": "The passage says: \"weather and season affect animal activity\".",
+      "evidence": "weather and season affect animal activity",
+      "category": "detail",
+      "options": [
+        "Animal activity varies with conditions",
+        "No animals live in cities",
+        "Lights never change"
+      ]
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What is the planning goal?",
+      "answers": [
+        "Useful routes and darker habitat"
+      ],
+      "explanation": "The passage says: \"keep routes usable and leave some darker places\".",
+      "evidence": "keep routes usable and leave some darker places",
+      "category": "detail",
+      "options": [
+        "Useful routes and darker habitat",
+        "Maximum light everywhere",
+        "No park access"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": "reading-3",
+  "title": "The method behind a fact-check",
+  "text": "A. A fact-check is more useful when a reader can repeat its essential steps. The International Fact-Checking Network's principles ask organisations to be transparent about sources and methods. A verdict without a trail of evidence gives the reader little way to tell whether a mistake was made. A transparent article identifies the exact public claim before evaluating it.\n\nB. The next step is to trace the claim to a document, recording or named witness whenever possible. A screenshot of a table may omit its heading, so a checker should open the full report and examine what its figures measure. When the primary source cannot be public, the article should explain enough about the limitation for readers to understand why they cannot inspect it themselves.\n\nC. Source transparency includes more than placing many links on a page. Each link should have a clear role: a record may establish a date, while an expert may explain a technical term. A chain of articles that all repeat the same unnamed source is not independent confirmation. The reader needs to know which statement each piece of evidence supports.\n\nD. Method transparency means showing how a verdict was reached. If a calculation is central, the numbers and operation should be visible. If a quotation is disputed, the surrounding words should be considered rather than a fragment chosen for effect. The decision should distinguish what is established from what remains uncertain instead of forcing every claim into a simple label.\n\nE. Organisations also need a public corrections policy. New evidence or a discovered error may require a change to the article. A dated note describing the correction helps readers understand what was revised and why. Quietly replacing the text leaves an earlier reader unable to explain the difference between versions.\n\nF. Finally, funding and organisational information can help readers assess possible conflicts. Disclosure does not prove that every conclusion is correct, but it makes relevant relationships visible. Readers can then judge the work on the evidence while understanding who supports the organisation. Trust is strongest when a checking process can be inspected and corrected.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.ifcncodeofprinciples.poynter.org/application-guidelines.pdf",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "What should a transparent article identify first?",
+      "answers": [
+        "The exact public claim"
+      ],
+      "explanation": "The passage says: \"the exact public claim\".",
+      "evidence": "the exact public claim",
+      "category": "detail",
+      "options": [
+        "The exact public claim",
+        "A preferred verdict",
+        "The author's favourite source"
+      ]
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "Why is a verdict without evidence less useful?",
+      "answers": [
+        "Its steps cannot be checked"
+      ],
+      "explanation": "The passage says: \"little way to tell whether a mistake was made\".",
+      "evidence": "little way to tell whether a mistake was made",
+      "category": "detail",
+      "options": [
+        "Its steps cannot be checked",
+        "It is always too short",
+        "It contains no headline"
+      ]
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "What should be opened when a table screenshot is unclear?",
+      "answers": [
+        "The full report"
+      ],
+      "explanation": "The passage says: \"the full report\".",
+      "evidence": "the full report",
+      "category": "detail",
+      "options": [
+        "The full report",
+        "A different screenshot",
+        "A comment thread"
+      ]
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "What should an article explain about a non-public source?",
+      "answers": [
+        "Why readers cannot inspect it"
+      ],
+      "explanation": "The passage says: \"why they cannot inspect it themselves\".",
+      "evidence": "why they cannot inspect it themselves",
+      "category": "detail",
+      "options": [
+        "Why readers cannot inspect it",
+        "That it is certainly wrong",
+        "That all sources are secret"
+      ]
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "What does a link need in a check?",
+      "answers": [
+        "A clear role in the evidence"
+      ],
+      "explanation": "The passage says: \"a clear role\".",
+      "evidence": "a clear role",
+      "category": "detail",
+      "options": [
+        "A clear role in the evidence",
+        "A colourful label",
+        "A minimum number of shares"
+      ]
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "Why are copied articles weak confirmation?",
+      "answers": [
+        "They may repeat one unnamed source"
+      ],
+      "explanation": "The passage says: \"all repeat the same unnamed source\".",
+      "evidence": "all repeat the same unnamed source",
+      "category": "detail",
+      "options": [
+        "They may repeat one unnamed source",
+        "They are published online",
+        "They use similar fonts"
+      ]
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "What should be visible for a central calculation?",
+      "answers": [
+        "The numbers and operation"
+      ],
+      "explanation": "The passage says: \"the numbers and operation\".",
+      "evidence": "the numbers and operation",
+      "category": "detail",
+      "options": [
+        "The numbers and operation",
+        "Only the answer",
+        "The publication logo"
+      ]
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "What should a verdict distinguish?",
+      "answers": [
+        "Established facts from uncertainty"
+      ],
+      "explanation": "The passage says: \"what is established from what remains uncertain\".",
+      "evidence": "what is established from what remains uncertain",
+      "category": "detail",
+      "options": [
+        "Established facts from uncertainty",
+        "Long articles from short ones",
+        "Old sources from new domains"
+      ]
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "What helps readers follow a correction?",
+      "answers": [
+        "A dated note describing the change"
+      ],
+      "explanation": "The passage says: \"A dated note describing the correction\".",
+      "evidence": "A dated note describing the correction",
+      "category": "detail",
+      "options": [
+        "A dated note describing the change",
+        "A silent text replacement",
+        "A new advertisement"
+      ]
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What can funding disclosure reveal?",
+      "answers": [
+        "Possible conflicts or relationships"
+      ],
+      "explanation": "The passage says: \"possible conflicts\".",
+      "evidence": "possible conflicts",
+      "category": "detail",
+      "options": [
+        "Possible conflicts or relationships",
+        "Proof that every conclusion is correct",
+        "The identity of every reader"
+      ]
+    }
+  ]
+}
