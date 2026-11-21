@@ -1,0 +1,182 @@
+{
+  "id": "reading-2",
+  "title": "The barriers hidden behind enrolment",
+  "text": "A. A training brochure may list hundreds of courses and still reach few people. Availability on paper is different from access in daily life. The OECD identifies time and money as major barriers to adult training, while location, equipment, prerequisites and accessibility can also matter. A learner who cannot travel to the site at the scheduled hour cannot use a place that technically exists.\n\nB. Time pressure has several forms. Paid work can occupy the hours when a class meets, and care duties can continue after the shift ends. Training leave may create space during working hours, while evening or weekend classes suit some schedules. No single timetable is flexible for everyone, so providers may need several routes into the same subject.\n\nC. Money is more than the tuition price. A participant may lose wages, pay for transport or arrange childcare. A course advertised as free can therefore remain expensive to attend. Scholarships, paid study leave and support for related costs address different parts of that burden. The choice of support should match the reason a learner is excluded.\n\nD. Location can also be decisive, particularly where people are spread across rural areas. Online teaching removes some travel but assumes a device, a connection and a space in which to study. A blended course may combine local practice with remote material. It should not quietly make digital equipment a new entry requirement for people it hopes to include.\n\nE. Entry prerequisites deserve close examination. A course may require earlier qualifications because they are genuinely needed, or because its design assumes a particular educational path. An initial assessment can identify what a learner already knows and what bridging support is needed. Removing a needless barrier does not mean removing the skill target.\n\nF. Good policy follows the person from interest to enrolment and completion. A funded seat has little value if the learner cannot attend regularly. Providers can collect reasons for withdrawal and adjust timing, support or teaching. Counting enrolments alone may hide whether people gained a skill they can use.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.oecd.org/en/publications/helping-adults-overcome-barriers-to-training_1d108027-en/full-report.html",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "What differs from access in daily life?",
+      "answers": [
+        "Availability on paper"
+      ],
+      "explanation": "The passage says: \"Availability on paper\".",
+      "evidence": "Availability on paper",
+      "category": "detail",
+      "options": [
+        "Availability on paper",
+        "Course quality",
+        "Public funding"
+      ]
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "Which two barriers are described as major?",
+      "answers": [
+        "Time and money"
+      ],
+      "explanation": "The passage says: \"time and money\".",
+      "evidence": "time and money",
+      "category": "detail",
+      "options": [
+        "Time and money",
+        "Weather and language only",
+        "Age and height"
+      ]
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "Why might a scheduled place be unusable?",
+      "answers": [
+        "The learner cannot travel at that hour"
+      ],
+      "explanation": "The passage says: \"cannot travel to the site at the scheduled hour\".",
+      "evidence": "cannot travel to the site at the scheduled hour",
+      "category": "detail",
+      "options": [
+        "The learner cannot travel at that hour",
+        "The brochure is too long",
+        "The course has a title"
+      ]
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "What can create space during working hours?",
+      "answers": [
+        "Training leave"
+      ],
+      "explanation": "The passage says: \"Training leave\".",
+      "evidence": "Training leave",
+      "category": "detail",
+      "options": [
+        "Training leave",
+        "A later bus only",
+        "A longer brochure"
+      ]
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "Why can a free course still be costly?",
+      "answers": [
+        "Lost wages and related expenses"
+      ],
+      "explanation": "The passage says: \"lose wages, pay for transport or arrange childcare\".",
+      "evidence": "lose wages, pay for transport or arrange childcare",
+      "category": "detail",
+      "options": [
+        "Lost wages and related expenses",
+        "It has no teacher",
+        "It always requires travel abroad"
+      ]
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "What should support match?",
+      "answers": [
+        "The reason the learner is excluded"
+      ],
+      "explanation": "The passage says: \"the reason a learner is excluded\".",
+      "evidence": "the reason a learner is excluded",
+      "category": "detail",
+      "options": [
+        "The reason the learner is excluded",
+        "The colour of the brochure",
+        "The age of the building"
+      ]
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "What does online teaching still assume?",
+      "answers": [
+        "Device, connection and study space"
+      ],
+      "explanation": "The passage says: \"a device, a connection and a space in which to study\".",
+      "evidence": "a device, a connection and a space in which to study",
+      "category": "detail",
+      "options": [
+        "Device, connection and study space",
+        "Only a library card",
+        "A university degree"
+      ]
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "What can an initial assessment identify?",
+      "answers": [
+        "Existing knowledge and needed support"
+      ],
+      "explanation": "The passage says: \"what a learner already knows and what bridging support is needed\".",
+      "evidence": "what a learner already knows and what bridging support is needed",
+      "category": "detail",
+      "options": [
+        "Existing knowledge and needed support",
+        "The final exam date",
+        "The course sponsor"
+      ]
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "What should removing a needless prerequisite preserve?",
+      "answers": [
+        "The skill target"
+      ],
+      "explanation": "The passage says: \"does not mean removing the skill target\".",
+      "evidence": "does not mean removing the skill target",
+      "category": "detail",
+      "options": [
+        "The skill target",
+        "The original timetable",
+        "The course price"
+      ]
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What can enrolment counts hide?",
+      "answers": [
+        "Whether learners gain usable skills"
+      ],
+      "explanation": "The passage says: \"whether people gained a skill they can use\".",
+      "evidence": "whether people gained a skill they can use",
+      "category": "detail",
+      "options": [
+        "Whether learners gain usable skills",
+        "The number of seats",
+        "The size of the room"
+      ]
+    }
+  ]
+}

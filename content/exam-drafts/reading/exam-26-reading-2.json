@@ -1,0 +1,182 @@
+{
+  "id": "reading-2",
+  "title": "The mentor needs training too",
+  "text": "A. A company chooses its best technician to mentor a new apprentice. Technical skill helps, but it does not automatically make someone a good teacher. The technician may work quickly without explaining decisions, or may take a task away when the learner makes a mistake. A mentor needs time and methods for showing a skill, observing practice and giving useful feedback.\n\nB. The International Labour Organization describes in-company trainers as central to quality apprenticeships. It links their support to preventing dropout or failure. The ILO's 2026 training material covers understanding roles, preparing a plan, delivering training and evaluating it. This sequence suggests that mentorship is work to be organized, not a favour added to an already full day.\n\nC. A clear demonstration can start with the purpose of a task and the risks involved. The mentor may show one operation, describe what to notice and then let the apprentice repeat it under supervision. Feedback should name the specific action that worked or needs change. 'Be more careful' is weaker than explaining which check was missed and why it matters.\n\nD. Mistakes are part of learning, but not all mistakes are safe to practise on real equipment. A training space or simulation can let an apprentice try an unfamiliar procedure before using it with customers. The mentor decides when the learner is ready for a more demanding task. This judgement should be recorded so another supervisor knows what the apprentice has already demonstrated.\n\nE. The apprentice also needs a way to speak. If instructions are unclear or a task feels unsafe, they should know whom to ask without fearing punishment for a question. Regular short meetings can reveal a gap before it becomes a reason to leave the programme. A mentor who listens may learn that a textbook explanation did not match what happens at the workplace.\n\nF. Employers should recognize mentoring in schedules and evaluation. A skilled worker cannot teach well if every minute is measured only by the number of units produced. Training the trainer is therefore an investment in the apprentice and in the quality of the company's future work.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.ilo.org/resource/training-material/competency-based-training-apprentice-trainers-companies",
+    "attribution": "Original project passage informed by the linked source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "Why may the best technician still need mentor training?",
+      "answers": [
+        "Teaching is a separate skill"
+      ],
+      "explanation": "The passage says: \"does not automatically make someone a good teacher\".",
+      "evidence": "does not automatically make someone a good teacher",
+      "category": "detail",
+      "options": [
+        "Teaching is a separate skill",
+        "Technicians cannot work",
+        "Apprentices need no help"
+      ]
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "What does ILO link mentor support with preventing?",
+      "answers": [
+        "Dropout or failure"
+      ],
+      "explanation": "The passage says: \"preventing dropout or failure\".",
+      "evidence": "preventing dropout or failure",
+      "category": "detail",
+      "options": [
+        "Dropout or failure",
+        "All holidays",
+        "All pay increases"
+      ]
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "What is included in ILO trainer material?",
+      "answers": [
+        "Planning and evaluation"
+      ],
+      "explanation": "The passage says: \"preparing a plan, delivering training and evaluating it\".",
+      "evidence": "preparing a plan, delivering training and evaluating it",
+      "category": "detail",
+      "options": [
+        "Planning and evaluation",
+        "Only recruitment",
+        "Only advertising"
+      ]
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "What should a demonstration explain?",
+      "answers": [
+        "Purpose and risks"
+      ],
+      "explanation": "The passage says: \"purpose of a task and the risks involved\".",
+      "evidence": "purpose of a task and the risks involved",
+      "category": "detail",
+      "options": [
+        "Purpose and risks",
+        "Only speed",
+        "Only pay"
+      ]
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "What makes feedback more useful than 'be careful'?",
+      "answers": [
+        "Naming a missed action"
+      ],
+      "explanation": "The passage says: \"name the specific action\".",
+      "evidence": "name the specific action",
+      "category": "detail",
+      "options": [
+        "Naming a missed action",
+        "Making it louder",
+        "Waiting months"
+      ]
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "Where can risky tasks first be practised?",
+      "answers": [
+        "In simulation or training space"
+      ],
+      "explanation": "The passage says: \"training space or simulation\".",
+      "evidence": "training space or simulation",
+      "category": "detail",
+      "options": [
+        "In simulation or training space",
+        "Only with customers",
+        "Only at home"
+      ]
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "Why record an apprentice's demonstrated skill?",
+      "answers": [
+        "Other supervisors need to know"
+      ],
+      "explanation": "The passage says: \"another supervisor knows what the apprentice has already demonstrated\".",
+      "evidence": "another supervisor knows what the apprentice has already demonstrated",
+      "category": "detail",
+      "options": [
+        "Other supervisors need to know",
+        "To replace training",
+        "To avoid feedback"
+      ]
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "What should an apprentice be able to raise?",
+      "answers": [
+        "Unclear or unsafe instructions"
+      ],
+      "explanation": "The passage says: \"instructions are unclear or a task feels unsafe\".",
+      "evidence": "instructions are unclear or a task feels unsafe",
+      "category": "detail",
+      "options": [
+        "Unclear or unsafe instructions",
+        "Only holiday requests",
+        "Only exam scores"
+      ]
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "What can short meetings reveal?",
+      "answers": [
+        "A learning gap"
+      ],
+      "explanation": "The passage says: \"reveal a gap\".",
+      "evidence": "reveal a gap",
+      "category": "detail",
+      "options": [
+        "A learning gap",
+        "Only the weather",
+        "Only sales totals"
+      ]
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What should employers recognize in schedules?",
+      "answers": [
+        "Mentoring time"
+      ],
+      "explanation": "The passage says: \"recognize mentoring in schedules\".",
+      "evidence": "recognize mentoring in schedules",
+      "category": "detail",
+      "options": [
+        "Mentoring time",
+        "Only production units",
+        "Only travel time"
+      ]
+    }
+  ]
+}

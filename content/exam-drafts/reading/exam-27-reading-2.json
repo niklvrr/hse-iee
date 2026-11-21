@@ -1,0 +1,182 @@
+{
+  "id": "reading-2",
+  "title": "The pollinator garden between houses",
+  "text": "A. A neighbourhood plants a strip of flowers for bees. In spring it is bright, but by late summer almost nothing is blooming. A pollinator garden needs a sequence of food sources, not only a dramatic opening week. It also needs places for insects to nest and shelter. The value of the planting depends on its use through the season.\n\nB. The United States Natural Resources Conservation Service provides a habitat guide for yards, gardens and parks. It notes that some bees collect pollen from particular native plants and that many butterfly and moth caterpillars depend on specific host leaves. A generic seed mix can look colourful while missing the plants that local insects need. Matching species to local pollinators is more useful than buying flowers by appearance alone.\n\nC. Space around the garden matters. Nearby natural areas or other flower patches can help insects move and find resources. A small bed isolated by broad roads may be less useful than several modest patches within reach of one another. Gardeners can cooperate across properties: one group offers early flowers, another plants later bloomers, and a third leaves suitable nesting material.\n\nD. Maintenance can accidentally remove habitat. Cutting all stems in autumn may take away overwintering places. Leaving some leaf litter or stems can help, provided paths and entrances stay clear. Pesticide use also deserves care, because a garden designed for insects should not expose them unnecessarily to harmful chemicals. The plan should tell volunteers why some areas are left less tidy.\n\nE. A count of flowers is not a complete measure. Observers can record which insects visit, when they appear and whether the planting survives dry periods. They should avoid claiming that one garden has 'saved' a species from a single afternoon of sightings. Repeated observations give a more reliable picture.\n\nF. A successful pollinator garden is a small piece of a larger habitat network. It provides food across seasons, supports life stages beyond the adult insect and connects with nearby places. Its design comes from understanding local species, not merely from making a colourful display.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.nrcs.usda.gov/sites/default/files/2024-04/19-038_02_HAG_Yard-Park-Garden.pdf",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r11",
+      "number": 11,
+      "type": "choice",
+      "prompt": "Why can a spring-only display be insufficient?",
+      "answers": [
+        "Food is needed across seasons"
+      ],
+      "explanation": "The passage says: \"sequence of food sources\".",
+      "evidence": "sequence of food sources",
+      "category": "detail",
+      "options": [
+        "Food is needed across seasons",
+        "Bees never visit spring flowers",
+        "Flowers must be indoors"
+      ]
+    },
+    {
+      "id": "r12",
+      "number": 12,
+      "type": "choice",
+      "prompt": "What else do pollinators need besides flowers?",
+      "answers": [
+        "Nesting and shelter"
+      ],
+      "explanation": "The passage says: \"places for insects to nest and shelter\".",
+      "evidence": "places for insects to nest and shelter",
+      "category": "detail",
+      "options": [
+        "Nesting and shelter",
+        "Only water fountains",
+        "Only bright signs"
+      ]
+    },
+    {
+      "id": "r13",
+      "number": 13,
+      "type": "choice",
+      "prompt": "What does the NRCS guide cover?",
+      "answers": [
+        "Yards, gardens and parks"
+      ],
+      "explanation": "The passage says: \"yards, gardens and parks\".",
+      "evidence": "yards, gardens and parks",
+      "category": "detail",
+      "options": [
+        "Yards, gardens and parks",
+        "Only deserts",
+        "Only farms overseas"
+      ]
+    },
+    {
+      "id": "r14",
+      "number": 14,
+      "type": "choice",
+      "prompt": "Why might a generic seed mix miss the goal?",
+      "answers": [
+        "Local insects need specific plants"
+      ],
+      "explanation": "The passage says: \"missing the plants that local insects need\".",
+      "evidence": "missing the plants that local insects need",
+      "category": "detail",
+      "options": [
+        "Local insects need specific plants",
+        "It has too many colors",
+        "It grows too slowly"
+      ]
+    },
+    {
+      "id": "r15",
+      "number": 15,
+      "type": "choice",
+      "prompt": "What can nearby patches help insects do?",
+      "answers": [
+        "Move and find resources"
+      ],
+      "explanation": "The passage says: \"move and find resources\".",
+      "evidence": "move and find resources",
+      "category": "detail",
+      "options": [
+        "Move and find resources",
+        "Avoid all flowers",
+        "Build roads"
+      ]
+    },
+    {
+      "id": "r16",
+      "number": 16,
+      "type": "choice",
+      "prompt": "How can neighbours cooperate?",
+      "answers": [
+        "Plant at different blooming times"
+      ],
+      "explanation": "The passage says: \"one group offers early flowers, another plants later bloomers\".",
+      "evidence": "one group offers early flowers, another plants later bloomers",
+      "category": "detail",
+      "options": [
+        "Plant at different blooming times",
+        "Use identical grass",
+        "Cut all flowers together"
+      ]
+    },
+    {
+      "id": "r17",
+      "number": 17,
+      "type": "choice",
+      "prompt": "Why leave some stems in autumn?",
+      "answers": [
+        "They can provide overwintering sites"
+      ],
+      "explanation": "The passage says: \"overwintering places\".",
+      "evidence": "overwintering places",
+      "category": "detail",
+      "options": [
+        "They can provide overwintering sites",
+        "They stop all rain",
+        "They replace flowers"
+      ]
+    },
+    {
+      "id": "r18",
+      "number": 18,
+      "type": "choice",
+      "prompt": "Why consider pesticide use?",
+      "answers": [
+        "It may harm intended insects"
+      ],
+      "explanation": "The passage says: \"expose them unnecessarily to harmful chemicals\".",
+      "evidence": "expose them unnecessarily to harmful chemicals",
+      "category": "detail",
+      "options": [
+        "It may harm intended insects",
+        "It always feeds bees",
+        "It cannot reach gardens"
+      ]
+    },
+    {
+      "id": "r19",
+      "number": 19,
+      "type": "choice",
+      "prompt": "Why repeat insect observations?",
+      "answers": [
+        "One sighting is weak evidence"
+      ],
+      "explanation": "The passage says: \"Repeated observations give a more reliable picture\".",
+      "evidence": "Repeated observations give a more reliable picture",
+      "category": "detail",
+      "options": [
+        "One sighting is weak evidence",
+        "Insects never move",
+        "Only flowers count"
+      ]
+    },
+    {
+      "id": "r20",
+      "number": 20,
+      "type": "choice",
+      "prompt": "What makes the garden part of a network?",
+      "answers": [
+        "Connections with nearby places"
+      ],
+      "explanation": "The passage says: \"connects with nearby places\".",
+      "evidence": "connects with nearby places",
+      "category": "detail",
+      "options": [
+        "Connections with nearby places",
+        "Only a large fence",
+        "Only a sign"
+      ]
+    }
+  ]
+}

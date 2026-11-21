@@ -1,0 +1,182 @@
+{
+  "id": "reading-1",
+  "title": "An accessible bus begins before boarding",
+  "text": "A. Transport accessibility is often pictured as a ramp on a bus. That device is important, but a journey begins at a stop and continues through the vehicle. A passenger must be able to reach the boarding point, identify the correct service, enter safely and find a usable place inside. Improving only one link may leave the entire trip impossible.\n\nB. US Access Board vehicle guidelines describe boarding devices such as lifts and ramps and the clearances needed for a wheelchair user to reach a securement location. The requirement is about movement, not the mere presence of a piece of equipment. A ramp blocked by luggage cannot serve its purpose, and a wheelchair space reached only through a narrow aisle is not practically available.\n\nC. The boarding area outside a vehicle matters as well. If a bus stops next to a deep puddle, a broken kerb or an obstruction, deploying a ramp may still be difficult. Agencies need to consider the interface between vehicle and street. A stop can be marked on a map yet remain inaccessible in real conditions if the route to it has barriers.\n\nD. Equipment must also work on the day of travel. A lift that fails without a clear response procedure can leave a passenger waiting for a replacement. Training staff to operate and check devices turns a design feature into a reliable service. Recording failures helps an agency find recurring problems rather than treating each incident as an isolated surprise.\n\nE. Inside, a securement place needs enough room and a safe way for the chair to be held during travel. Other passengers may benefit from priority seats, handles and clear signs. Accessibility features serve people with different needs, including those who cannot stand for long. Good design allows people to travel with less dependence on improvised help.\n\nF. A useful evaluation follows a complete trip, from pavement to destination. It asks whether a person can plan the route, board and leave the vehicle at the intended stop. A single successful ramp demonstration in a depot proves less than repeated observations on ordinary streets. Accessibility becomes meaningful when the whole chain works consistently.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.access-board.gov/ada/vehicles/subpart-b/",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "Where does an accessible journey begin?",
+      "answers": [
+        "At the stop"
+      ],
+      "explanation": "The passage says: \"a journey begins at a stop\".",
+      "evidence": "a journey begins at a stop",
+      "category": "detail",
+      "options": [
+        "At the stop",
+        "At the depot only",
+        "Inside the driver's office"
+      ]
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "What must a passenger identify before entering?",
+      "answers": [
+        "The correct service"
+      ],
+      "explanation": "The passage says: \"identify the correct service\".",
+      "evidence": "identify the correct service",
+      "category": "detail",
+      "options": [
+        "The correct service",
+        "The vehicle manufacturer",
+        "The bus age"
+      ]
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "What do vehicle guidelines require beyond a ramp?",
+      "answers": [
+        "Clearance to reach a securement location"
+      ],
+      "explanation": "The passage says: \"clearances needed for a wheelchair user to reach a securement location\".",
+      "evidence": "clearances needed for a wheelchair user to reach a securement location",
+      "category": "detail",
+      "options": [
+        "Clearance to reach a securement location",
+        "A larger ticket",
+        "A second engine"
+      ]
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "Why can a ramp be unusable despite being installed?",
+      "answers": [
+        "Luggage may block it"
+      ],
+      "explanation": "The passage says: \"A ramp blocked by luggage\".",
+      "evidence": "A ramp blocked by luggage",
+      "category": "detail",
+      "options": [
+        "Luggage may block it",
+        "It has a painted edge",
+        "It is visible on a map"
+      ]
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "What can make a marked stop inaccessible?",
+      "answers": [
+        "Barriers on the route to it"
+      ],
+      "explanation": "The passage says: \"the route to it has barriers\".",
+      "evidence": "the route to it has barriers",
+      "category": "detail",
+      "options": [
+        "Barriers on the route to it",
+        "A printed timetable",
+        "A nearby library"
+      ]
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "What helps when a lift fails?",
+      "answers": [
+        "A clear response procedure"
+      ],
+      "explanation": "The passage says: \"a clear response procedure\".",
+      "evidence": "a clear response procedure",
+      "category": "detail",
+      "options": [
+        "A clear response procedure",
+        "No record of the event",
+        "Only a new poster"
+      ]
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "Why record equipment failures?",
+      "answers": [
+        "To find recurring problems"
+      ],
+      "explanation": "The passage says: \"find recurring problems\".",
+      "evidence": "find recurring problems",
+      "category": "detail",
+      "options": [
+        "To find recurring problems",
+        "To change the route number",
+        "To shorten the timetable"
+      ]
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "What must a securement place provide?",
+      "answers": [
+        "Enough room and a safe restraint"
+      ],
+      "explanation": "The passage says: \"enough room and a safe way for the chair to be held\".",
+      "evidence": "enough room and a safe way for the chair to be held",
+      "category": "detail",
+      "options": [
+        "Enough room and a safe restraint",
+        "An advertising screen",
+        "A window seat for everyone"
+      ]
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "Who else may benefit from priority seats?",
+      "answers": [
+        "People who cannot stand long"
+      ],
+      "explanation": "The passage says: \"those who cannot stand for long\".",
+      "evidence": "those who cannot stand for long",
+      "category": "detail",
+      "options": [
+        "People who cannot stand long",
+        "Only the driver",
+        "Only tourists"
+      ]
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What is the best unit for evaluating accessibility?",
+      "answers": [
+        "A complete trip"
+      ],
+      "explanation": "The passage says: \"a complete trip\".",
+      "evidence": "a complete trip",
+      "category": "detail",
+      "options": [
+        "A complete trip",
+        "One depot demonstration",
+        "The vehicle logo"
+      ]
+    }
+  ]
+}

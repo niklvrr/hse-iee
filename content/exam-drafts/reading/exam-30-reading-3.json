@@ -1,0 +1,182 @@
+{
+  "id": "reading-3",
+  "title": "A city that makes room to learn",
+  "text": "A. Lifelong learning is easier to imagine when it is visible outside a school. A city can host classes in libraries, workplaces, community centres and cultural spaces. The UNESCO Global Network of Learning Cities treats learning as a local effort linked to inclusion, sustainability and resilience. Its approach brings different institutions together rather than assigning every need to one education department.\n\nB. A library might provide digital help for older residents, while a community group offers language practice for newcomers. Employers may contribute technical expertise, and local authorities can coordinate access to spaces. These partners serve different people and purposes. Their value lies partly in making a next learning step visible to someone who would never search a university catalogue.\n\nC. A local network should ask who is absent from its programmes. People with care duties may need short sessions near home; someone with a disability may need an accessible venue and materials. Publishing a course online does not guarantee that every resident can attend. Outreach and practical support are as important as the number of events advertised.\n\nD. Learning can also respond to civic challenges. Residents may study how to prepare for heat, understand a local budget or reduce household energy use. Such topics connect knowledge with decisions people make in their neighbourhoods. A course succeeds when participants can act on what they learned, not just repeat a definition at the end.\n\nE. Shared planning helps avoid duplication. If several organisations teach the same introductory skill while no one offers a next level, learners can get stuck. Partners can map opportunities and refer people from a first workshop to more advanced practice. Feedback from residents can reveal missing times, languages or formats.\n\nF. A city should measure results carefully. Attendance shows reach, but it does not by itself show whether people felt welcome or gained useful skills. Follow-up conversations and practical demonstrations may provide a fuller picture. The aim is a durable culture in which learning remains possible through changing jobs, ages and circumstances.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.uil.unesco.org/en/gnlcacademy",
+    "attribution": "Original project passage informed by the linked official source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "Where can city learning take place?",
+      "answers": [
+        "Libraries, workplaces and community spaces"
+      ],
+      "explanation": "The passage says: \"libraries, workplaces, community centres and cultural spaces\".",
+      "evidence": "libraries, workplaces, community centres and cultural spaces",
+      "category": "detail",
+      "options": [
+        "Libraries, workplaces and community spaces",
+        "Only in schools",
+        "Only online"
+      ]
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "Which goals does UNESCO link to learning cities?",
+      "answers": [
+        "Inclusion, sustainability and resilience"
+      ],
+      "explanation": "The passage says: \"inclusion, sustainability and resilience\".",
+      "evidence": "inclusion, sustainability and resilience",
+      "category": "detail",
+      "options": [
+        "Inclusion, sustainability and resilience",
+        "Advertising, tourism and sport only",
+        "Exams, uniforms and rankings"
+      ]
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "Why do partners work together?",
+      "answers": [
+        "They serve different people and purposes"
+      ],
+      "explanation": "The passage says: \"different people and purposes\".",
+      "evidence": "different people and purposes",
+      "category": "detail",
+      "options": [
+        "They serve different people and purposes",
+        "They must teach identical courses",
+        "They share one building"
+      ]
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "What might a library offer older residents?",
+      "answers": [
+        "Digital help"
+      ],
+      "explanation": "The passage says: \"digital help\".",
+      "evidence": "digital help",
+      "category": "detail",
+      "options": [
+        "Digital help",
+        "Only bus tickets",
+        "A compulsory degree"
+      ]
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "Who should a network consider?",
+      "answers": [
+        "People absent from programmes"
+      ],
+      "explanation": "The passage says: \"who is absent from its programmes\".",
+      "evidence": "who is absent from its programmes",
+      "category": "detail",
+      "options": [
+        "People absent from programmes",
+        "Only enrolled students",
+        "Only employers"
+      ]
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "What may a person with a disability need?",
+      "answers": [
+        "Accessible venue and materials"
+      ],
+      "explanation": "The passage says: \"an accessible venue and materials\".",
+      "evidence": "an accessible venue and materials",
+      "category": "detail",
+      "options": [
+        "Accessible venue and materials",
+        "A longer advertisement",
+        "An earlier closing time"
+      ]
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "What can civic learning address?",
+      "answers": [
+        "Heat, budgets or energy use"
+      ],
+      "explanation": "The passage says: \"prepare for heat, understand a local budget or reduce household energy use\".",
+      "evidence": "prepare for heat, understand a local budget or reduce household energy use",
+      "category": "detail",
+      "options": [
+        "Heat, budgets or energy use",
+        "Only school grades",
+        "Only election slogans"
+      ]
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "Why map courses across organisations?",
+      "answers": [
+        "To find gaps and avoid duplication"
+      ],
+      "explanation": "The passage says: \"avoid duplication\".",
+      "evidence": "avoid duplication",
+      "category": "detail",
+      "options": [
+        "To find gaps and avoid duplication",
+        "To close libraries",
+        "To shorten every lesson"
+      ]
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "What can resident feedback reveal?",
+      "answers": [
+        "Missing times, languages or formats"
+      ],
+      "explanation": "The passage says: \"missing times, languages or formats\".",
+      "evidence": "missing times, languages or formats",
+      "category": "detail",
+      "options": [
+        "Missing times, languages or formats",
+        "Only the weather",
+        "The number of books"
+      ]
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What does attendance alone fail to show?",
+      "answers": [
+        "Whether people gained useful skills"
+      ],
+      "explanation": "The passage says: \"whether people felt welcome or gained useful skills\".",
+      "evidence": "whether people felt welcome or gained useful skills",
+      "category": "detail",
+      "options": [
+        "Whether people gained useful skills",
+        "How many people came",
+        "The room capacity"
+      ]
+    }
+  ]
+}

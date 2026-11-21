@@ -1,0 +1,182 @@
+{
+  "id": "reading-1",
+  "title": "A job with a learning plan",
+  "text": "A. A young person starts work in a workshop and learns by watching experienced staff. That can be valuable, but watching alone is not a full apprenticeship. A training programme should say which skills the person will learn, how practice will be supervised and how progress will be checked. Without a plan, the apprentice may spend months on repetitive tasks that help the employer but do little for future work.\n\nB. In the United States, a registered apprenticeship combines paid employment with structured learning on the job and instruction away from immediate production. The employer commits to wage progression as skills grow. The programme also leads to a portable credential. These elements distinguish the arrangement from an unpaid trial or a short internship with no clear outcome.\n\nC. A training plan makes expectations visible. It might list safe use of tools, diagnosis of common faults and communication with customers. Some tasks can be practised in a classroom before they are attempted on a real machine. A mentor can then observe the apprentice at work and give feedback. The goal is competence, not simply a required number of hours at a bench.\n\nD. Employers benefit when training matches real work, but this does not mean using apprentices only to fill gaps in a schedule. If the most urgent task every day is sweeping the floor, learning will stop. Managers need to protect time for instruction and give mentors enough space to teach. They should ask apprentices what they have practised and what they still cannot do independently.\n\nE. A portable credential matters because a learner may change employer or move to another region. Evidence of recognized skills can travel with the worker. It also gives the programme a standard against which its claims can be judged. A certificate should follow assessment, not merely attendance.\n\nF. A good apprenticeship is both a job and a route to capability. Pay makes participation possible; structured training makes the work educational. Its success should be visible in new skills, increasing responsibility and a qualification that remains useful after the first employer.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program/build/create",
+    "attribution": "Original project passage informed by the linked source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "number": 1,
+      "type": "choice",
+      "prompt": "Why is watching coworkers alone insufficient?",
+      "answers": [
+        "Learning needs a plan"
+      ],
+      "explanation": "The passage says: \"watching alone is not a full apprenticeship\".",
+      "evidence": "watching alone is not a full apprenticeship",
+      "category": "detail",
+      "options": [
+        "Learning needs a plan",
+        "Workshops need no tools",
+        "Mentors never help"
+      ]
+    },
+    {
+      "id": "r2",
+      "number": 2,
+      "type": "choice",
+      "prompt": "What does a registered apprenticeship combine?",
+      "answers": [
+        "Paid work and structured learning"
+      ],
+      "explanation": "The passage says: \"paid employment with structured learning\".",
+      "evidence": "paid employment with structured learning",
+      "category": "detail",
+      "options": [
+        "Paid work and structured learning",
+        "Only unpaid observation",
+        "Only classroom study"
+      ]
+    },
+    {
+      "id": "r3",
+      "number": 3,
+      "type": "choice",
+      "prompt": "What happens to wages as skills grow?",
+      "answers": [
+        "They progress"
+      ],
+      "explanation": "The passage says: \"wage progression as skills grow\".",
+      "evidence": "wage progression as skills grow",
+      "category": "detail",
+      "options": [
+        "They progress",
+        "They always disappear",
+        "They are unrelated to work"
+      ]
+    },
+    {
+      "id": "r4",
+      "number": 4,
+      "type": "choice",
+      "prompt": "What does the programme lead to?",
+      "answers": [
+        "A portable credential"
+      ],
+      "explanation": "The passage says: \"portable credential\".",
+      "evidence": "portable credential",
+      "category": "detail",
+      "options": [
+        "A portable credential",
+        "Only an attendance list",
+        "A temporary badge"
+      ]
+    },
+    {
+      "id": "r5",
+      "number": 5,
+      "type": "choice",
+      "prompt": "What can a training plan make visible?",
+      "answers": [
+        "Expected skills"
+      ],
+      "explanation": "The passage says: \"expectations visible\".",
+      "evidence": "expectations visible",
+      "category": "detail",
+      "options": [
+        "Expected skills",
+        "Only workshop rent",
+        "Only holiday dates"
+      ]
+    },
+    {
+      "id": "r6",
+      "number": 6,
+      "type": "choice",
+      "prompt": "Why practice some tasks in class first?",
+      "answers": [
+        "Before trying them on real equipment"
+      ],
+      "explanation": "The passage says: \"before they are attempted on a real machine\".",
+      "evidence": "before they are attempted on a real machine",
+      "category": "detail",
+      "options": [
+        "Before trying them on real equipment",
+        "To avoid all work",
+        "To replace mentors"
+      ]
+    },
+    {
+      "id": "r7",
+      "number": 7,
+      "type": "choice",
+      "prompt": "What should a mentor provide at work?",
+      "answers": [
+        "Observation and feedback"
+      ],
+      "explanation": "The passage says: \"observe the apprentice at work and give feedback\".",
+      "evidence": "observe the apprentice at work and give feedback",
+      "category": "detail",
+      "options": [
+        "Observation and feedback",
+        "Only a certificate",
+        "Only a schedule"
+      ]
+    },
+    {
+      "id": "r8",
+      "number": 8,
+      "type": "choice",
+      "prompt": "Why is constant sweeping a problem?",
+      "answers": [
+        "It stops skill development"
+      ],
+      "explanation": "The passage says: \"learning will stop\".",
+      "evidence": "learning will stop",
+      "category": "detail",
+      "options": [
+        "It stops skill development",
+        "It is always unsafe",
+        "It requires certification"
+      ]
+    },
+    {
+      "id": "r9",
+      "number": 9,
+      "type": "choice",
+      "prompt": "Why does portability matter?",
+      "answers": [
+        "Skills evidence can move with the worker"
+      ],
+      "explanation": "The passage says: \"travel with the worker\".",
+      "evidence": "travel with the worker",
+      "category": "detail",
+      "options": [
+        "Skills evidence can move with the worker",
+        "The worker must stay forever",
+        "It removes assessment"
+      ]
+    },
+    {
+      "id": "r10",
+      "number": 10,
+      "type": "choice",
+      "prompt": "What should a certificate follow?",
+      "answers": [
+        "Assessment"
+      ],
+      "explanation": "The passage says: \"follow assessment\".",
+      "evidence": "follow assessment",
+      "category": "detail",
+      "options": [
+        "Assessment",
+        "Only attendance",
+        "Only a fee"
+      ]
+    }
+  ]
+}

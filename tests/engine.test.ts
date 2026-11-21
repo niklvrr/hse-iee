@@ -35,7 +35,7 @@ describe('learning algorithms',()=>{
 });
 describe('content quality gate',()=>{
   it('validates current practice pack',()=>{expect(validateContent(false)).toMatchObject({ok:true,practiceExercises:7});});
-  it('fails full acceptance rather than pretending 30 exams exist',()=>{expect(validateContent(true).ok).toBe(false);});
+  it('accepts 30 complete exams with 15 reusable Listening sections',()=>{expect(validateContent(true)).toMatchObject({ok:true,readingDraftSections:30,listeningDraftSections:15,writingSpeakingDraftPairs:30,completeExams:30});});
 });
 describe('review schema',()=>{
   it('rejects unknown root fields and incomplete structures',()=>{expect(AssessmentResult.safeParse({schemaVersion:'1.0',secret:'x'}).success).toBe(false);});

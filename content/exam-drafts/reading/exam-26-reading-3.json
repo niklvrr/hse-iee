@@ -1,0 +1,182 @@
+{
+  "id": "reading-3",
+  "title": "Who protects an apprentice's interests?",
+  "text": "A. An apprenticeship promises learning through work. The apprentice is also a worker who may depend on the wage and hesitate to challenge a supervisor. A programme can look impressive in a brochure while giving people little instruction or asking them to work unsafe hours. Quality therefore requires more than a curriculum; it needs a way to protect rights and hear concerns.\n\nB. A 2026 guide from the International Labour Organization describes how workers' organizations can help shape and monitor apprenticeships. They can argue for inclusion, defend apprentices' rights and watch for misuse. The aim is not to remove employers from the process. Employers know which skills are needed, while worker representatives can help make sure the route to those skills is fair.\n\nC. An apprentice should know the terms of work and training. The agreement can state pay, hours, supervision, learning goals and how progress will be assessed. If classroom instruction is promised but repeatedly cancelled, the learner needs a route to raise the problem. A named contact outside the direct supervisor can make it easier to speak honestly.\n\nD. Inclusion matters at the point of entry and during the programme. Advertising a place broadly is not enough if recruitment assumes everyone already knows someone in the trade. Selection criteria should be clear. Equipment and instruction may need to accommodate disability. A person who has to leave because the workplace never adjusts a task has not received an equal opportunity.\n\nE. Recognition at the end is another safeguard. A qualification that is understood beyond one company gives the apprentice evidence of achievement. If an employer can call any period of low-paid work an apprenticeship without assessment, the label loses meaning. Standards and independent checks help keep training promises credible.\n\nF. A well-governed apprenticeship balances learning, pay and work. Employers, educators and worker representatives can disagree about details while sharing an interest in competent workers. The important test is whether the apprentice gains protected time to learn, a voice when something goes wrong and a qualification that supports future choices.",
+  "source": {
+    "sourceId": "original-2026",
+    "sourceUrl": "https://www.ilo.org/publications/what-can-workers%E2%80%99-organizations-do-support-quality-apprenticeships",
+    "attribution": "Original project passage informed by the linked source. No source text reproduced."
+  },
+  "questions": [
+    {
+      "id": "r21",
+      "number": 21,
+      "type": "choice",
+      "prompt": "Why might an apprentice hesitate to complain?",
+      "answers": [
+        "They depend on their wage"
+      ],
+      "explanation": "The passage says: \"depend on the wage and hesitate to challenge\".",
+      "evidence": "depend on the wage and hesitate to challenge",
+      "category": "detail",
+      "options": [
+        "They depend on their wage",
+        "They have no supervisor",
+        "They never work"
+      ]
+    },
+    {
+      "id": "r22",
+      "number": 22,
+      "type": "choice",
+      "prompt": "What can worker organizations monitor?",
+      "answers": [
+        "Rights and programme misuse"
+      ],
+      "explanation": "The passage says: \"defend apprentices' rights and watch for misuse\".",
+      "evidence": "defend apprentices' rights and watch for misuse",
+      "category": "detail",
+      "options": [
+        "Rights and programme misuse",
+        "Only product prices",
+        "Only holidays"
+      ]
+    },
+    {
+      "id": "r23",
+      "number": 23,
+      "type": "choice",
+      "prompt": "What knowledge do employers contribute?",
+      "answers": [
+        "Skills needed in the trade"
+      ],
+      "explanation": "The passage says: \"which skills are needed\".",
+      "evidence": "which skills are needed",
+      "category": "detail",
+      "options": [
+        "Skills needed in the trade",
+        "Only classroom rules",
+        "Only legal appeals"
+      ]
+    },
+    {
+      "id": "r24",
+      "number": 24,
+      "type": "choice",
+      "prompt": "What should an agreement state?",
+      "answers": [
+        "Pay, hours and learning goals"
+      ],
+      "explanation": "The passage says: \"pay, hours, supervision, learning goals\".",
+      "evidence": "pay, hours, supervision, learning goals",
+      "category": "detail",
+      "options": [
+        "Pay, hours and learning goals",
+        "Only the company's logo",
+        "Only annual sales"
+      ]
+    },
+    {
+      "id": "r25",
+      "number": 25,
+      "type": "choice",
+      "prompt": "Why name a contact outside the supervisor?",
+      "answers": [
+        "To make concerns easier to raise"
+      ],
+      "explanation": "The passage says: \"easier to speak honestly\".",
+      "evidence": "easier to speak honestly",
+      "category": "detail",
+      "options": [
+        "To make concerns easier to raise",
+        "To remove all supervision",
+        "To shorten the programme"
+      ]
+    },
+    {
+      "id": "r26",
+      "number": 26,
+      "type": "choice",
+      "prompt": "Why can broad advertising still fail inclusion?",
+      "answers": [
+        "Informal networks may dominate entry"
+      ],
+      "explanation": "The passage says: \"everyone already knows someone in the trade\".",
+      "evidence": "everyone already knows someone in the trade",
+      "category": "detail",
+      "options": [
+        "Informal networks may dominate entry",
+        "Everyone already knows the trade",
+        "It guarantees access"
+      ]
+    },
+    {
+      "id": "r27",
+      "number": 27,
+      "type": "choice",
+      "prompt": "What should selection criteria be?",
+      "answers": [
+        "Clear"
+      ],
+      "explanation": "The passage says: \"Selection criteria should be clear\".",
+      "evidence": "Selection criteria should be clear",
+      "category": "detail",
+      "options": [
+        "Clear",
+        "Secret",
+        "Changed daily"
+      ]
+    },
+    {
+      "id": "r28",
+      "number": 28,
+      "type": "choice",
+      "prompt": "What may need adjustment for disability?",
+      "answers": [
+        "Equipment and instruction"
+      ],
+      "explanation": "The passage says: \"Equipment and instruction may need to accommodate disability\".",
+      "evidence": "Equipment and instruction may need to accommodate disability",
+      "category": "detail",
+      "options": [
+        "Equipment and instruction",
+        "Only certificates",
+        "Only pay dates"
+      ]
+    },
+    {
+      "id": "r29",
+      "number": 29,
+      "type": "choice",
+      "prompt": "Why is an external qualification useful?",
+      "answers": [
+        "It proves achievement beyond one company"
+      ],
+      "explanation": "The passage says: \"understood beyond one company\".",
+      "evidence": "understood beyond one company",
+      "category": "detail",
+      "options": [
+        "It proves achievement beyond one company",
+        "It guarantees one job forever",
+        "It replaces training"
+      ]
+    },
+    {
+      "id": "r30",
+      "number": 30,
+      "type": "choice",
+      "prompt": "What is the final test of a good programme?",
+      "answers": [
+        "Learning time, voice and recognized skills"
+      ],
+      "explanation": "The passage says: \"protected time to learn, a voice\".",
+      "evidence": "protected time to learn, a voice",
+      "category": "detail",
+      "options": [
+        "Learning time, voice and recognized skills",
+        "Only low wages",
+        "Only brochure quality"
+      ]
+    }
+  ]
+}
