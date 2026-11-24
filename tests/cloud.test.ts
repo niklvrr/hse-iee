@@ -12,6 +12,7 @@ import {CloudStore} from '../apps/cloud/store';
 import {digest,hash} from '../apps/cloud/utils';
 import type {Objects} from '../apps/cloud/storage';
 import type {AssessmentResult} from '../packages/shared/schema';
+import {contentStatus} from '../packages/shared/content';
 
 function assessment(job:any):AssessmentResult{
   const speaking=job.context.section==='speaking';
@@ -71,7 +72,7 @@ describe.skipIf(!process.env.DATABASE_TEST_URL)('Cloud with REAL PostgreSQL, moc
     expect((await request('/api/auth/logout',a,'POST',{})).status).toBe(200);expect((await request('/api/state',a)).status).toBe(401);
   });
   it('persists profile and task state for a single account across clients',async()=>{
-    const u=await user();await u.store.task('day-1-reading',1,true);const s=await request('/api/state',u).then(r=>r.json());expect(s.tasks[0].done).toBe(true);expect(s.mode).toBe('cloud');expect(s.content.completeExams).toBe(0);
+    const u=await user();await u.store.task('day-1-reading',1,true);const s=await request('/api/state',u).then(r=>r.json());expect(s.tasks[0].done).toBe(true);expect(s.mode).toBe('cloud');expect(s.content.completeExams).toBe(contentStatus.completeExams);
   });
   it('deduplicates create/save and preserves conflicting device text in committed history',async()=>{
     const u=await user(),op=randomUUID();const a=await u.store.create('writing-ai',false,op);expect((await u.store.create('writing-ai',false,op)).id).toBe(a.id);

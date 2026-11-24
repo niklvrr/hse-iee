@@ -4,7 +4,7 @@ import {BrowserRouter,Link,NavLink,Route,Routes,useNavigate,useParams} from 'rea
 import {ArrowRight,BookOpen,CalendarDays,Check,CheckCircle2,ChevronRight,ClipboardList,Download,FileText,GraduationCap,Headphones,LayoutDashboard,Library,Menu,Mic,Moon,Play,RefreshCw,Settings as SettingsIcon,ShieldCheck,Star,Sun,Timer,TrendingUp,Upload} from 'lucide-react';
 import {Bar,BarChart,CartesianGrid,Legend,ResponsiveContainer,Tooltip,XAxis,YAxis} from 'recharts';
 import {get,set,del} from 'idb-keyval';
-import {api,download,cacheKey,clientMode} from './api';
+import {api,ApiError,download,cacheKey,clientMode} from './api';
 import {CloudGate,CloudAccount,CloudPreferences,MobileNav,ReadingTools} from './cloud-ui';
 import {bundledMaterials} from './materials-catalog';
 import {SectionCards,SectionPractice,writingSpeakingSections} from './full-sections';
@@ -128,6 +128,7 @@ function Practice(){
   const {id}=useParams(),{data,notify,refresh}=useApp();
   const [attempt,setAttempt]=useState<Data|null>(null),[answers,setAnswers]=useState<Record<string,string>>({}),[transcript,setTranscript]=useState(''),[source,setSource]=useState('none');
   const [error,setError]=useState(''),[saveStatus,setSaveStatus]=useState(''),[draft,setDraft]=useState<Data|null>(null),[seconds,setSeconds]=useState(0),[prep,setPrep]=useState<number|null>(null);
+  const browserCheckRequired=useRef(false);
   const meta=useRef<Data|null>(null),local=useRef({answers:{} as Record<string,string>,transcript:'',transcriptSource:'none'}),persisted=useRef(''),flight=useRef<Promise<void>|null>(null),uploading=useRef(false),finishing=useRef(false);
   const updateMeta=(a:Data)=>{meta.current=a;setAttempt(a);};
   useEffect(()=>{
@@ -140,11 +141,24 @@ function Practice(){
     if(flight.current){await flight.current;return save();}
     if(!meta.current||meta.current.status!=='active'||uploading.current)return;
     const payload=JSON.stringify(local.current);if(payload===persisted.current)return;
-    const work=(async()=>{setSaveStatus('Сохраняем…');try{const a=await api(`/api/attempts/${id}`,'PUT',{revision:meta.current!.revision,...JSON.parse(payload)});updateMeta(a);persisted.current=payload;setSaveStatus(payload===JSON.stringify(local.current)?clientMode()==='cloud'?'Синхронизировано с облаком':'Сохранено на компьютере':'Есть новые изменения');if(payload===JSON.stringify(local.current)){await del(cacheKey(`draft-${id}`)).catch(()=>{});if(clientMode()==='local')await del(`draft-${id}`).catch(()=>{});}}catch(e){setSaveStatus('Не сохранено на сервере');throw e;}})();
+    const work=(async()=>{
+      setSaveStatus('Сохраняем…');
+      try{
+        const a=await api(`/api/attempts/${id}`,'PUT',{revision:meta.current!.revision,...JSON.parse(payload)});
+        browserCheckRequired.current=false;
+        updateMeta(a);persisted.current=payload;
+        setSaveStatus(payload===JSON.stringify(local.current)?clientMode()==='cloud'?'Синхронизировано с облаком':'Сохранено на компьютере':'Есть новые изменения');
+        if(payload===JSON.stringify(local.current)){await del(cacheKey(`draft-${id}`)).catch(()=>{});if(clientMode()==='local')await del(`draft-${id}`).catch(()=>{});}
+      }catch(e){
+        browserCheckRequired.current=e instanceof ApiError&&e.code==='browser_check_required';
+        setSaveStatus('Не сохранено на сервере');
+        throw e;
+      }
+    })();
     flight.current=work;try{await work;}finally{flight.current=null;}
   };
   const saveRef=useRef(save);saveRef.current=save;
-  useEffect(()=>{const t=setInterval(()=>{if(!finishing.current)saveRef.current().catch(e=>setError(e.message));},2000);const before=(e:BeforeUnloadEvent)=>{if(persisted.current!==JSON.stringify(local.current)){e.preventDefault();}};window.addEventListener('beforeunload',before);return()=>{clearInterval(t);window.removeEventListener('beforeunload',before);};},[id]);
+  useEffect(()=>{const t=setInterval(()=>{if(!finishing.current&&!browserCheckRequired.current)saveRef.current().catch(e=>setError(e.message));},2000);const before=(e:BeforeUnloadEvent)=>{if(persisted.current!==JSON.stringify(local.current)){e.preventDefault();}};window.addEventListener('beforeunload',before);return()=>{clearInterval(t);window.removeEventListener('beforeunload',before);};},[id]);
   const finish=async(expired=false)=>{
     if(finishing.current||!meta.current||meta.current.status!=='active')return;finishing.current=true;
     try{if(!expired)await save();else if(flight.current)await flight.current.catch(()=>{});const a=await api(`/api/attempts/${id}/finish`,'POST',{});updateMeta(a);await refresh();notify(expired?'Время истекло. Завершено с последними сохранёнными ответами.':'Попытка сохранена и завершена.');setError('');}catch(e){setError(String(e));}finally{finishing.current=false;}
@@ -156,7 +170,7 @@ function Practice(){
   const e=attempt.snapshot,active=attempt.status==='active';
   const queue=async()=>{try{const job=await api(`/api/attempts/${id}/queue`,'POST',{});const out=await api(`/api/jobs/${job.jobId}/export`);download(`${job.jobId}.md`,out.prompt,'text/markdown');notify('Задание создано. Промпт скачан; аудио при необходимости приложите отдельно.');await refresh();}catch(e){notify(String(e));}};
   return <><Heading eyebrow={`${skillNames[e.skill]} · ${active?'ПРАКТИКА':'РЕЗУЛЬТАТЫ'} · v${e.version}`} title={e.title} description="Каждая новая попытка сохраняется отдельно." action={<span className="timer"><Timer size={18}/>{active?`${attempt.deadline?'Осталось':'Прошло'} ${Math.floor(seconds/60)}:${String(seconds%60).padStart(2,'0')}`:statusName(attempt)}</span>}/>
-    {error&&<div className="error" role="alert">{error}<button onClick={()=>{save().then(()=>setError('')).catch(e=>setError(e.message));}}>Повторить сохранение</button></div>}
+    {error&&<div className="error" role="alert">{error}{browserCheckRequired.current&&<a className="button" href="/" target="_blank" rel="noopener">Открыть сайт в новой вкладке</a>}<button onClick={()=>{save().then(()=>setError('')).catch(e=>setError(e.message));}}>Повторить сохранение</button></div>}
     {draft&&active&&<div className="info">Найден локальный черновик, отличающийся от серверного. <button onClick={()=>{change(draft as any);setDraft(null);}}>Восстановить черновик</button><button onClick={()=>{setDraft(null);del(`draft-${id}`);}}>Оставить серверный</button></div>}
     <section className="panel instructions"><span className="eyebrow">TASK INSTRUCTIONS</span><p lang="en">{e.instructions}</p>{e.skill==='speaking'&&active&&e.preparationSeconds>0&&<button onClick={()=>setPrep(e.preparationSeconds)}><Timer size={16}/> Подготовка: {prep===null?'60 секунд':`${prep} секунд`}</button>}</section>
     {e.passage&&<ReadingTools attemptId={id!}/>}
@@ -171,7 +185,7 @@ function Practice(){
       }}/><label className="field">Транскрипт · {source==='none'?'ещё нет':source==='manual'?'вручную':source==='agent'?'внешний агент':'браузер'}<textarea aria-label="Транскрипт" lang="en" value={transcript} disabled={!active} onChange={ev=>change({...local.current,transcript:ev.target.value,transcriptSource:'manual'})}/></label>{active&&<label className="button file-button"><Upload size={16}/> Импорт транскрипта<input type="file" accept=".txt,.md" onChange={async ev=>{const f=ev.target.files?.[0];if(!f)return;if(f.size>100000){notify('Транскрипт должен быть меньше 100 KB');return;}change({...local.current,transcript:await f.text(),transcriptSource:'agent'});}}/></label>}<p className="muted">Автоматическая транскрипция не настроена. Запись работает независимо. Текст можно ввести или импортировать; произношение по тексту не оценивается.</p></section>}
       </div></div>
     {attempt.audio_id&&clientMode()==='cloud'&&<button onClick={async()=>{if(!confirm('Удалить эту аудиозапись из облака? Отчёты проверки сохранятся, но прослушать запись будет нельзя.'))return;try{await api(`/api/assets/${attempt.audio_id}`,'DELETE');updateMeta(await api(`/api/attempts/${id}`));await refresh();}catch(e){notify(String(e));}}}>Удалить аудиозапись</button>}
-    {active?<div className="savebar"><span><span className="local-dot"/><span>{saveStatus||'Изменений нет'}</span><small>Автосохранение каждые 2 секунды. Облачная запись подтверждается сервером.</small></span><button onClick={()=>save().then(()=>{setError('');notify('Ответ сохранён.');}).catch(e=>setError(e.message))}>Сохранить</button><button className="primary" onClick={()=>finish()}>Завершить попытку <Check size={16}/></button></div>:<>
+    {active?<div className="savebar"><span><span className="local-dot"/><span>{saveStatus||'Изменений нет'}</span><small>{browserCheckRequired.current?'Автосохранение приостановлено до проверки браузера.':'Автосохранение каждые 2 секунды. Облачная запись подтверждается сервером.'}</small></span><button onClick={()=>save().then(()=>{setError('');notify('Ответ сохранён.');}).catch(e=>setError(e.message))}>Сохранить</button><button className="primary" onClick={()=>finish()}>Завершить попытку <Check size={16}/></button></div>:<>
       {attempt.result&&<section className="panel"><Heading title={`${attempt.result.correct} / ${attempt.result.total} · ${attempt.result.percent}%`} description="Фактическая точность этого упражнения. Не оценка НЭ ВШЭ."/>{attempt.result.details.map((d:Data)=><div className={`explanation ${d.correct?'correct':'incorrect'}`} key={d.questionId}><strong>{d.correct?'Верно':'Нужно повторить'} · {d.questionId}</strong><p>Ваш ответ: {answers[d.questionId]||'нет ответа'} · Ключ: {d.expected.join(' / ')}</p><blockquote lang="en">{d.evidence}</blockquote><p>{d.explanation}</p></div>)}</section>}
       {e.modelAnswer&&<details className="panel"><summary>Образец и самопроверка</summary><p className="muted">Авторский учебный пример, не официальный эталон. Для Speaking это короткая модель структуры.</p><article className="model" lang="en">{e.modelAnswer}</article><Link to={`/theory?skill=${e.skill}`}>Стратегия, типичные ошибки и чек-лист</Link></details>}
       {['writing','speaking'].includes(e.skill)&&<section className="panel"><h2>{attempt.assessments.length?'Разбор проверяющего':'Ожидает проверки'}</h2><p>Никаких автоматических экспертных баллов. Сначала — отдельная проверка.</p><div className="actions"><button className="primary" onClick={queue}>Подготовить для проверки в ChatGPT <Download size={16}/></button><Link className="button" to="/checks">Очередь и импорт JSON</Link>{attempt.audioUrl&&<a className="button" href={attempt.audioUrl} download>Скачать аудио</a>}</div>{attempt.assessments.map((r:Data)=><Assessment key={r.version} result={r}/>)}</section>}
