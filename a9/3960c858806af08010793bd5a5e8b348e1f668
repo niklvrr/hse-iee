@@ -1,0 +1,27 @@
+apps/web/api.ts
+  s_10d88c2e34e9b0::t_fcbd3968502221 27-29
+tests/cloud-e2e/cloud.spec.ts
+  s_10d88c2e34e9b0::t_b535e5cea66307 3
+  s_10d88c2e34e9b0::t_13e0cfbb36edb2 2,4-29
+apps/web/main.tsx
+  s_10d88c2e34e9b0::t_fcbd3968502221 7,131,144-157,161,173
+  s_10d88c2e34e9b0::t_52bdf62434a907 188
+tests/cloud.test.ts
+  s_10d88c2e34e9b0::t_da41509a405396 15,75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a93960c858806af08010793bd5a5e8b348e1f668",
+  "prompts": {},
+  "sessions": {
+    "s_10d88c2e34e9b0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20c12-5e9b-7e90-911b-6b0296fcc6a4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}
