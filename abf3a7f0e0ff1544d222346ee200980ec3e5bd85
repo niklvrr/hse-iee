@@ -1,0 +1,21 @@
+tests/cloud.test.ts
+  s_64411b05878064::t_d81789e8196999 116-126
+apps/cloud/auth.ts
+  s_64411b05878064::t_40688f127186b9 42-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "abf3a7f0e0ff1544d222346ee200980ec3e5bd85",
+  "prompts": {},
+  "sessions": {
+    "s_64411b05878064": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a183f5-8e6b-7b32-96b5-267f6e02f851",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}

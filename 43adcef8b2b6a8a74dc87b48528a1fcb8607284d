@@ -1,0 +1,29 @@
+vercel.json
+  s_fe0fd92ea6db40::t_0b175b660197c9 4
+scripts/probe-exam-13-audio.mjs
+  s_fe0fd92ea6db40::t_77bb3d900c3b5d 1-52
+content/exam-drafts/listening/transcripts/exam-13-listening-1.txt
+  s_fe0fd92ea6db40::t_632dda8473d6e0 1-29
+content/exam-drafts/listening/transcripts/exam-13-listening-3.txt
+  s_fe0fd92ea6db40::t_4b3fafe1e540f7 1-17
+content/exam-drafts/listening/transcripts/exam-13-listening-2.txt
+  s_fe0fd92ea6db40::t_79c9e7e263af19 1-29
+.vercelignore
+  s_fe0fd92ea6db40::t_0b175b660197c9 15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "43adcef8b2b6a8a74dc87b48528a1fcb8607284d",
+  "prompts": {},
+  "sessions": {
+    "s_fe0fd92ea6db40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e7cb-3147-7e30-9a3f-1ccd2f4d1272",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}

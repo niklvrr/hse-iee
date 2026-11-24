@@ -1,0 +1,73 @@
+packages/shared/content.ts
+  s_fe0fd92ea6db40::t_d86f8ff69c5d5e 6
+tests/api.test.ts
+  s_fe0fd92ea6db40::t_d86f8ff69c5d5e 14
+content/exam-drafts/listening/transcripts/exam-09-listening-1.txt
+  s_fe0fd92ea6db40::t_68e420b297e214 1-63
+apps/web/exam-mode.tsx
+  s_fe0fd92ea6db40::t_0bb22d26af47ba 9,14-15
+content/exam-drafts/README.md
+  s_fe0fd92ea6db40::t_0e4e50cc7731f3 7,9,11
+tests/e2e/app.spec.ts
+  s_fe0fd92ea6db40::t_461009566f73f2 53,55,58,64,66
+README.md
+  s_fe0fd92ea6db40::t_0e4e50cc7731f3 70
+apps/web/listening-sections.tsx
+  s_fe0fd92ea6db40::t_0bb22d26af47ba 7,22-23,36,42
+content/exam-drafts/listening/exam-09-listening-2.json
+  s_fe0fd92ea6db40::t_fd8500ab9c1958 1-173
+apps/server/store.ts
+  s_fe0fd92ea6db40::t_d86f8ff69c5d5e 180
+content/exam-drafts/reading/exam-09-reading-2.json
+  s_fe0fd92ea6db40::t_3a4fe89486004b 1-178
+tests/e2e/voa-live.spec.ts
+  s_fe0fd92ea6db40::t_d86f8ff69c5d5e 5
+docs/content-provenance.md
+  s_fe0fd92ea6db40::t_b98d7dd297f192 20,27
+scripts/validate-content.ts
+  s_fe0fd92ea6db40::t_a57ee4fab048c3 9,40
+content/exam-drafts/listening/exam-09-listening-3.json
+  s_fe0fd92ea6db40::t_91a2aecbc56229 1-177
+content/exam-drafts/reading/exam-09-reading-3.json
+  s_fe0fd92ea6db40::t_16f83a7037c2f4 1-174
+scripts/validate-full-exams.ts
+  s_fe0fd92ea6db40::t_a57ee4fab048c3 3,9,19-22,32-33
+packages/shared/listening-reuse.ts
+  s_fe0fd92ea6db40::t_0bb22d26af47ba 1-9
+content/exam-drafts/listening/exam-09-listening-1.json
+  s_fe0fd92ea6db40::t_41391c1b0148be 1-44,46-181
+  s_fe0fd92ea6db40::t_ba246e86cac55a 45
+scripts/assemble-exams.ts
+  s_fe0fd92ea6db40::t_0bb22d26af47ba 4,14-15,22
+apps/web/main.tsx
+  s_fe0fd92ea6db40::t_b3207e4a3990d7 100,209
+content/exam-drafts/listening/transcripts/exam-09-listening-2.txt
+  s_fe0fd92ea6db40::t_68e420b297e214 1-71
+content/exam-drafts/reading/exam-09-reading-1.json
+  s_fe0fd92ea6db40::t_fa71c3e69795bf 1-178
+AGENTS.md
+  s_fe0fd92ea6db40::t_0e4e50cc7731f3 22
+IMPLEMENTATION_STATUS.md
+  s_fe0fd92ea6db40::t_b98d7dd297f192 7-9,15-16,29-31,59-60
+  s_fe0fd92ea6db40::t_e9ea8031ccaa3c 37-38,51
+CLOUD_IMPLEMENTATION_STATUS.md
+  s_fe0fd92ea6db40::t_b98d7dd297f192 3,37,68
+content/exam-drafts/listening/transcripts/exam-09-listening-3.txt
+  s_fe0fd92ea6db40::t_68e420b297e214 1-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "60e682524dbbf0ebc2bcde90ce484ba019da74e2",
+  "prompts": {},
+  "sessions": {
+    "s_fe0fd92ea6db40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e7cb-3147-7e30-9a3f-1ccd2f4d1272",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}

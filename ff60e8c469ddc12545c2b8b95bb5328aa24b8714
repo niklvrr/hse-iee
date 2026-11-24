@@ -1,0 +1,23 @@
+.vercelignore
+  s_64411b05878064::t_9f06d80f602246 14
+vercel.json
+  s_64411b05878064::t_9f06d80f602246 4
+docs/deployment-vercel.md
+  s_64411b05878064::t_9f06d80f602246 33,41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ff60e8c469ddc12545c2b8b95bb5328aa24b8714",
+  "prompts": {},
+  "sessions": {
+    "s_64411b05878064": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a183f5-8e6b-7b32-96b5-267f6e02f851",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}

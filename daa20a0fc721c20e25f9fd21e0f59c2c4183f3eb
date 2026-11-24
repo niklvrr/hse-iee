@@ -1,0 +1,180 @@
+.env.example
+  h_1057f54fc71554 1-27
+.github/workflows/ci.yml
+  h_1057f54fc71554 1-55
+.gitignore
+  h_1057f54fc71554 1-10
+.vercelignore
+  h_1057f54fc71554 1-10
+AGENTS.md
+  h_1057f54fc71554 1-24
+CLOUD_IMPLEMENTATION_STATUS.md
+  h_1057f54fc71554 1-82
+IMPLEMENTATION_STATUS.md
+  h_1057f54fc71554 1-68
+README.md
+  h_1057f54fc71554 1-112
+agents/AGENTS.md
+  h_1057f54fc71554 1-21
+agents/prompts/progress-coach.md
+  h_1057f54fc71554 1-3
+agents/prompts/speaking-review.md
+  h_1057f54fc71554 1-9
+agents/prompts/writing-review.md
+  h_1057f54fc71554 1-7
+agents/schemas/assessment-result.json
+  h_1057f54fc71554 1-213
+agents/schemas/exercise.json
+  h_1057f54fc71554 1-177
+agents/schemas/save-attempt.json
+  h_1057f54fc71554 1-43
+agents/schemas/settings.json
+  h_1057f54fc71554 1-50
+api/index.ts
+  h_1057f54fc71554 1-15
+apps/cloud/ai.ts
+  h_1057f54fc71554 1-94
+apps/cloud/app.ts
+  h_1057f54fc71554 1-97
+apps/cloud/auth.ts
+  h_1057f54fc71554 1-70
+apps/cloud/config.ts
+  h_1057f54fc71554 1-20
+apps/cloud/db.ts
+  h_1057f54fc71554 1-16
+apps/cloud/dev.ts
+  h_1057f54fc71554 1-11
+apps/cloud/migration.ts
+  h_1057f54fc71554 1-47
+apps/cloud/migrations/001.sql
+  h_1057f54fc71554 1-28
+apps/cloud/storage.ts
+  h_1057f54fc71554 1-26
+apps/cloud/store.ts
+  h_1057f54fc71554 1-164
+apps/cloud/utils.ts
+  h_1057f54fc71554 1-8
+apps/server/index.ts
+  h_1057f54fc71554 1-134
+apps/server/migrations/001.sql
+  h_1057f54fc71554 1-35
+apps/server/store.ts
+  h_1057f54fc71554 1-260
+apps/web/api.ts
+  h_1057f54fc71554 1-58
+apps/web/cloud-ui.tsx
+  h_1057f54fc71554 1-65
+apps/web/main.tsx
+  h_1057f54fc71554 1-233
+apps/web/styles.css
+  h_1057f54fc71554 1-16
+content/practice.json
+  h_1057f54fc71554 1-59
+content/sources/catalog.json
+  h_1057f54fc71554 1-5
+content/study.ts
+  h_1057f54fc71554 1-64
+docs/agent-workflow.md
+  h_1057f54fc71554 1-37
+docs/architecture.md
+  h_1057f54fc71554 1-11
+docs/assessment.md
+  h_1057f54fc71554 1-17
+docs/cloud-migration-audit.md
+  h_1057f54fc71554 1-55
+docs/cloud-sync.md
+  h_1057f54fc71554 1-23
+docs/content-provenance.md
+  h_1057f54fc71554 1-27
+docs/cost-estimate.md
+  h_1057f54fc71554 1-35
+docs/deployment-vercel.md
+  h_1057f54fc71554 1-92
+docs/hse-exam-research.md
+  h_1057f54fc71554 1-40
+docs/storage.md
+  h_1057f54fc71554 1-39
+docs/testing.md
+  h_1057f54fc71554 1-52
+docs/user-guide.md
+  h_1057f54fc71554 1-24
+eslint.config.js
+  h_1057f54fc71554 1-2
+index.html
+  h_1057f54fc71554 1
+package-lock.json
+  h_1057f54fc71554 1-5639
+package.json
+  h_1057f54fc71554 1-66
+packages/exam-engine/index.ts
+  h_1057f54fc71554 1-31
+packages/shared/content.ts
+  h_1057f54fc71554 1-6
+packages/shared/review.ts
+  h_1057f54fc71554 1-13
+packages/shared/schema.ts
+  h_1057f54fc71554 1-67
+playwright.cloud.config.ts
+  h_1057f54fc71554 1-7
+playwright.config.ts
+  h_1057f54fc71554 1-7
+public/icon.svg
+  h_1057f54fc71554 1
+public/manifest.webmanifest
+  h_1057f54fc71554 1
+public/offline.html
+  h_1057f54fc71554 1
+public/sw.js
+  h_1057f54fc71554 1-19
+scripts/agent.ts
+  h_1057f54fc71554 1-25
+scripts/build-cloud.ts
+  h_1057f54fc71554 1-13
+scripts/cloud-agent.ts
+  h_1057f54fc71554 1-32
+scripts/cloud-cleanup.ts
+  h_1057f54fc71554 1-12
+scripts/cloud-migrate.ts
+  h_1057f54fc71554 1-14
+scripts/export-schemas.ts
+  h_1057f54fc71554 1-8
+scripts/generate-icons.ts
+  h_1057f54fc71554 1-14
+scripts/migrate-local-to-cloud.ts
+  h_1057f54fc71554 1-31
+scripts/validate-content.ts
+  h_1057f54fc71554 1-35
+tests/api.test.ts
+  h_1057f54fc71554 1-29
+tests/cloud-e2e/cloud.spec.ts
+  h_1057f54fc71554 1-36
+tests/cloud.test.ts
+  h_1057f54fc71554 1-153
+tests/e2e/app.spec.ts
+  h_1057f54fc71554 1-67
+tests/engine.test.ts
+  h_1057f54fc71554 1-42
+tests/helpers/cloud-server.ts
+  h_1057f54fc71554 1-43
+tests/storage.test.ts
+  h_1057f54fc71554 1-88
+tsconfig.json
+  h_1057f54fc71554 1-9
+vercel.json
+  h_1057f54fc71554 1-23
+vite.config.ts
+  h_1057f54fc71554 1-11
+vitest.config.ts
+  h_1057f54fc71554 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "daa20a0fc721c20e25f9fd21e0f59c2c4183f3eb",
+  "prompts": {},
+  "humans": {
+    "h_1057f54fc71554": {
+      "author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+apps/web/exam-mode.tsx
+  s_fe0fd92ea6db40::t_497d6b94ddfedb 5-6,11,25,27,33,36-37
+apps/web/reading-sections.tsx
+  s_fe0fd92ea6db40::t_b621597a52934d 9-11,15-21,26,30,32-34,36
+  s_fe0fd92ea6db40::t_18f656dc14f314 31
+IMPLEMENTATION_STATUS.md
+  s_fe0fd92ea6db40::t_da53cb34959fa6 74
+apps/web/listening-sections.tsx
+  s_fe0fd92ea6db40::t_b37c11d770a91d 10-13,16-29,34,38-42,44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ad032f2efc4d0c79c727011ec571ff7cea53568f",
+  "prompts": {},
+  "sessions": {
+    "s_fe0fd92ea6db40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e7cb-3147-7e30-9a3f-1ccd2f4d1272",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}

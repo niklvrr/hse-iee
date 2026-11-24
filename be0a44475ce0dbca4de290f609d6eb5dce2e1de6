@@ -1,0 +1,54 @@
+content/exam-drafts/listening/transcripts/exam-15-listening-1.txt
+  s_fe0fd92ea6db40::t_cff574d4ab39d3 1-22
+content/exam-drafts/reading/exam-15-reading-3.json
+  s_fe0fd92ea6db40::t_3aac48c3c73428 1-182
+content/exam-drafts/listening/transcripts/exam-15-listening-2.txt
+  s_fe0fd92ea6db40::t_863707d03614b2 1-19
+content/exam-drafts/listening/transcripts/exam-15-listening-3.txt
+  s_fe0fd92ea6db40::t_496cb8a6c313ff 1-16,18-19
+  s_fe0fd92ea6db40::t_f6ab78a12003bb 17
+content/exam-drafts/listening/exam-15-listening-2.json
+  s_fe0fd92ea6db40::t_8c09b84da7cd0c 1-4,7-185
+  s_fe0fd92ea6db40::t_e8ddd68634a71b 5-6
+CLOUD_IMPLEMENTATION_STATUS.md
+  s_fe0fd92ea6db40::t_cc0e879c8dfee2 3
+README.md
+  s_fe0fd92ea6db40::t_1721557d7d9434 70
+content/exam-drafts/reading/exam-15-reading-1.json
+  s_fe0fd92ea6db40::t_18dc7bda1c5f66 1-182
+tests/e2e/app.spec.ts
+  s_fe0fd92ea6db40::t_cc0e879c8dfee2 53,55,58,70,75
+content/exam-drafts/README.md
+  s_fe0fd92ea6db40::t_1721557d7d9434 11
+  s_fe0fd92ea6db40::t_cc0e879c8dfee2 7,9
+IMPLEMENTATION_STATUS.md
+  s_fe0fd92ea6db40::t_cc0e879c8dfee2 7-9,15-16,29-31
+  s_fe0fd92ea6db40::t_1721557d7d9434 37
+  s_fe0fd92ea6db40::t_d72c3cc72b825b 38
+content/exam-drafts/listening/exam-15-listening-1.json
+  s_fe0fd92ea6db40::t_a35dbc185b8e02 1-4,7-185
+  s_fe0fd92ea6db40::t_5c1d0f18a38c34 5-6
+content/exam-drafts/listening/exam-15-listening-3.json
+  s_fe0fd92ea6db40::t_8b031118f3539c 5-6
+  s_fe0fd92ea6db40::t_bd4afa026b8ce5 1-4,7-185
+content/exam-drafts/reading/exam-15-reading-2.json
+  s_fe0fd92ea6db40::t_5690f394b10514 1-182
+vercel.json
+  s_fe0fd92ea6db40::t_9756177866dcfc 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "be0a44475ce0dbca4de290f609d6eb5dce2e1de6",
+  "prompts": {},
+  "sessions": {
+    "s_fe0fd92ea6db40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e7cb-3147-7e30-9a3f-1ccd2f4d1272",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}

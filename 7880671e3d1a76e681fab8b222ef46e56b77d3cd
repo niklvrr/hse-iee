@@ -1,0 +1,53 @@
+content/exam-drafts/reading/exam-06-reading-1.json
+  s_fe0fd92ea6db40::t_56fb519507279b 1-174
+content/exam-drafts/listening/transcripts/exam-06-listening-2.txt
+  s_fe0fd92ea6db40::t_b11398a4a6e910 1-54
+IMPLEMENTATION_STATUS.md
+  s_fe0fd92ea6db40::t_a44e95772ea641 37,47
+  s_fe0fd92ea6db40::t_8f00654dfb9849 7-9,15-16,29-31,55-56
+content/exam-drafts/listening/transcripts/exam-06-listening-1.txt
+  s_fe0fd92ea6db40::t_f66fa23b444185 1-108
+content/exam-drafts/reading/exam-06-reading-2.json
+  s_fe0fd92ea6db40::t_bc680428a8717a 1-178
+CLOUD_IMPLEMENTATION_STATUS.md
+  s_fe0fd92ea6db40::t_e18fdd5cd7178a 3,37
+content/exam-drafts/listening/exam-06-listening-1.json
+  s_fe0fd92ea6db40::t_0978bb377bee32 1-185
+content/exam-drafts/listening/transcripts/exam-06-listening-3.txt
+  s_fe0fd92ea6db40::t_1d890c25d85f80 1-43
+tests/e2e/voa-live.spec.ts
+  s_fe0fd92ea6db40::t_c14f69b324654a 5
+content/exam-drafts/reading/exam-06-reading-3.json
+  s_fe0fd92ea6db40::t_cbf08cf9411eba 1-178
+content/exam-drafts/listening/exam-06-listening-2.json
+  s_fe0fd92ea6db40::t_fe1d4fbfc3e16a 1-91,93-181
+  s_fe0fd92ea6db40::t_db89b9d63202ee 92
+tests/api.test.ts
+  s_fe0fd92ea6db40::t_c14f69b324654a 14
+tests/e2e/app.spec.ts
+  s_fe0fd92ea6db40::t_c14f69b324654a 53,55,58,61
+packages/shared/content.ts
+  s_fe0fd92ea6db40::t_c14f69b324654a 6
+content/exam-drafts/README.md
+  s_fe0fd92ea6db40::t_e18fdd5cd7178a 7,9,11
+apps/server/store.ts
+  s_fe0fd92ea6db40::t_c14f69b324654a 180
+content/exam-drafts/listening/exam-06-listening-3.json
+  s_fe0fd92ea6db40::t_ecf98323bbda55 1-181
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7880671e3d1a76e681fab8b222ef46e56b77d3cd",
+  "prompts": {},
+  "sessions": {
+    "s_fe0fd92ea6db40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e7cb-3147-7e30-9a3f-1ccd2f4d1272",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}

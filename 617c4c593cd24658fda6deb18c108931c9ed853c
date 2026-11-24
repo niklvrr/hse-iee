@@ -1,0 +1,23 @@
+content/exam-drafts/reading/exam-12-reading-3.json
+  s_fe0fd92ea6db40::t_e576e89a0af840 1-174
+content/exam-drafts/reading/exam-12-reading-1.json
+  s_fe0fd92ea6db40::t_e576e89a0af840 1-174
+content/exam-drafts/reading/exam-12-reading-2.json
+  s_fe0fd92ea6db40::t_e576e89a0af840 1-174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "617c4c593cd24658fda6deb18c108931c9ed853c",
+  "prompts": {},
+  "sessions": {
+    "s_fe0fd92ea6db40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e7cb-3147-7e30-9a3f-1ccd2f4d1272",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}
