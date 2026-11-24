@@ -1,4 +1,32 @@
 import {test,expect} from '@playwright/test';
+test('Reading draft survives a Vercel browser check and saves on retry',async({page})=>{
+  await page.clock.install();
+  await page.goto('/__test/login');
+  await page.goto('/skills/reading');
+  await page.getByRole('button',{name:'Начать практику'}).first().click();
+  const answer=page.getByLabel('Ответ 6');
+  await expect(answer).toBeVisible();
+  const attemptApi=new URL(page.url()).pathname.replace('/practice/','/api/attempts/');
+  let writes=0;
+  await page.route(attemptApi,async route=>{
+    if(route.request().method()!=='PUT')return route.continue();
+    writes++;
+    await route.fulfill({status:403,headers:{'x-vercel-mitigated':'challenge'},contentType:'text/html',body:'<title>Vercel Security Checkpoint</title>'});
+  });
+  await answer.fill('first draft');
+  await page.clock.runFor(2000);
+  const alert=page.getByRole('alert');
+  await expect(alert).toContainText('Vercel запросил проверку браузера');
+  await expect(alert.getByRole('link',{name:'Открыть сайт в новой вкладке'})).toHaveAttribute('target','_blank');
+  await answer.fill('latest draft');
+  await page.clock.runFor(6000);
+  expect(writes).toBe(1);
+  await page.unroute(attemptApi);
+  await alert.getByRole('button',{name:'Повторить сохранение'}).click();
+  await expect(page.getByText('Синхронизировано с облаком',{exact:true})).toBeVisible();
+  await page.reload();
+  await expect(answer).toHaveValue('latest draft');
+});
 test('cloud login gate, Writing and pending MCP assessment job',async({page})=>{
   await page.goto('/');await expect(page.getByRole('link',{name:'Войти через Telegram'})).toHaveAttribute('href','/api/auth/login');
   await page.goto('/__test/login');await page.goto('/skills/writing');await page.getByRole('button',{name:'Начать практику'}).last().click();

@@ -24,6 +24,9 @@ export async function api<T=any>(url:string, method='GET', body?:unknown, header
       throw new ApiError('Нет сети: черновик сохранён на устройстве и поставлен в очередь. Облачное сохранение ещё не подтверждено.',0,'offline_queued');
     }throw e;
   }
+  if(mode==='cloud'&&response.status===403&&response.headers.get('x-vercel-mitigated')==='challenge'){
+    throw new ApiError('Vercel запросил проверку браузера. Откройте сайт в новой вкладке, дождитесь его загрузки и повторите сохранение.',403,'browser_check_required');
+  }
   if(!response.ok){let error;try{error=await response.json();}catch{}if(mode==='cloud'&&response.status===401)window.dispatchEvent(new Event('hse-auth-required'));throw new ApiError(error?.error??`Ошибка ${response.status}`,response.status,error?.code,error?.details);}
   return response.json();
 }
