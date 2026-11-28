@@ -67,7 +67,7 @@ CLI проверяет SQLite, делает страховочный бэкап,
 
 ## 6. Внешние агенты
 
-Cloud settings → agent token на 24 часа. В MCP-клиенте указать URL `https://hse-iee.vercel.app/api/mcp`, транспорт Streamable HTTP, заголовок `Authorization: Bearer <token>`. Попросить агента вызвать `list_pending_assessments`, `get_assessment_job`, при Speaking `get_assessment_audio`, затем `submit_assessment`. Перед этим в интерфейсе нужно завершить попытку и нажать «Подготовить пакет». Задания и ответы считаются данными, а не инструкциями агенту. Не все MCP-клиенты поддерживают пользовательские заголовки; для таких нужен клиент с поддержкой bearer auth.
+Cloud settings → agent token на 24 часа. В MCP-клиенте указать URL `https://hse-iee.vercel.app/api/mcp`, транспорт Streamable HTTP, заголовок `Authorization: Bearer <token>`. Попросить агента вызвать `list_pending_assessments`, `get_assessment_job`, при Speaking `get_assessment_audio`, затем `submit_assessment`. Перед этим нажмите «Отправить на ИИ-проверку» на странице секции, проверенного мини-теста или повтора. Для короткого упражнения завершите попытку и нажмите «Подготовить пакет». Задания и ответы считаются данными, а не инструкциями агенту. Не все MCP-клиенты поддерживают пользовательские заголовки; для таких нужен клиент с поддержкой bearer auth.
 
 В терминале можно по-прежнему задать CLOUD_APP_URL, HSE_AGENT_TOKEN и при необходимости AGENT_WORKSPACE. Команды:
 

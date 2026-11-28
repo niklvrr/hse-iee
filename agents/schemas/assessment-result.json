@@ -21,7 +21,9 @@
     "section": {
       "type": "string",
       "enum": [
+        "reading",
         "writing",
+        "listening",
         "speaking"
       ]
     },
@@ -62,7 +64,8 @@
                   "lexical_range",
                   "grammar",
                   "fluency",
-                  "pronunciation"
+                  "pronunciation",
+                  "accuracy"
                 ]
               },
               "status": {

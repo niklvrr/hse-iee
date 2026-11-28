@@ -33,6 +33,22 @@ app.post('/__test/upload',express.raw({type:'multipart/form-data',limit:'22mb'})
   objects.set(String(form.get('key')),{mime:String(form.get('mime')),bytes});res.status(204).end();
 });
 app.get('/__test/audio',(req,res)=>{const a=objects.get(String(req.query.key));if(!a){res.status(404).end();return;}res.type(a.mime).send(a.bytes);});
+function pwaRevision(cookie=''){return /(?:^|;\s*)__test_pwa=(\d+)(?:;|$)/.exec(cookie)?.[1];}
+app.get('/__test/pwa/:revision',(req,res)=>{
+  res.cookie('__test_pwa',req.params.revision,{sameSite:'lax'}).json({test:true});
+});
+app.get('/sw.js',(req,res,next)=>{
+  const revision=pwaRevision(req.headers.cookie);
+  if(!revision)return next();
+  const worker=fs.readFileSync('dist/web/sw.js','utf8').replace(/const CACHE='([^']+)'/,(_,name)=>`const CACHE='${name}-e2e-${revision}'`);
+  res.type('js').set('Cache-Control','no-cache').send(worker);
+});
+app.get('/theory',(req,res,next)=>{
+  const revision=pwaRevision(req.headers.cookie);
+  if(!revision)return next();
+  const html=fs.readFileSync('dist/web/index.html','utf8').replace('</head>',`<meta name="test-pwa-build" content="${revision}"></head>`);
+  res.set('Cache-Control','max-age=3600').send(html);
+});
 app.use(express.static(path.resolve('dist/web')));app.get('/{*path}',(_r,res)=>res.sendFile(path.resolve('dist/web/index.html')));
 const server=app.listen(port,'127.0.0.1',()=>console.log('Isolated cloud test server ready'));
 for(const signal of ['SIGINT','SIGTERM'])process.on(signal,()=>server.close(async()=>{await db.close();await admin.rows(sql`DROP SCHEMA ${sql.identifier(schema)} CASCADE`);await admin.close();process.exit(0);}));

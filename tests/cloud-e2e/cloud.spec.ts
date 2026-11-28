@@ -27,10 +27,64 @@ test('PWA manifest and public theory offline; no private API entries in cache',a
   const manifest=await page.request.get('/manifest.webmanifest').then(r=>r.json());expect(manifest.display).toBe('standalone');
   await context.setOffline(true);await page.reload();await expect(page.getByRole('heading',{name:'Загруженная теория · офлайн'})).toBeVisible({timeout:10000});
 });
+test('PWA update reloads the same page in either tab and regular reload fetches fresh HTML',async({page,context})=>{
+  await page.request.get('/__test/login?account=PWAUpdate');
+  await page.request.get('/__test/pwa/1');
+  await page.goto('/theory?skill=writing');
+  await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
+  const marker='meta[name="test-pwa-build"]';
+  await expect(page.locator(marker)).toHaveAttribute('content','1');
+  const second=await context.newPage();
+  await second.goto(page.url());
+  await expect(second.getByRole('heading',{name:'Теория, которая ведёт к практике'})).toBeVisible();
+
+  await page.request.get('/__test/pwa/2');
+  await page.evaluate(async()=>{const worker=await navigator.serviceWorker.ready;await worker.update();});
+  await expect(page.getByText('Доступна новая версия.',{exact:false})).toBeVisible();
+  await page.getByRole('button',{name:'Обновить',exact:true}).click();
+  await expect(page.locator(marker)).toHaveAttribute('content','2');
+  await expect(page.getByRole('button',{name:'Обновить',exact:true})).toHaveCount(0);
+  await expect(second.locator(marker)).toHaveAttribute('content','1');
+  await second.getByRole('button',{name:'Обновить',exact:true}).click();
+  await expect(second.locator(marker)).toHaveAttribute('content','2');
+  expect(second.url()).toBe(page.url());
+
+  await page.request.get('/__test/pwa/3');
+  await page.reload();
+  await expect(page.locator(marker)).toHaveAttribute('content','3');
+  expect(new URL(page.url()).search).toBe('?skill=writing');
+});
 for(const viewport of [{width:390,height:844},{width:412,height:915}])test(`mobile layout ${viewport.width}: editor, bottom navigation, rotation`,async({page})=>{
   await page.setViewportSize(viewport);await page.goto('/__test/login');await page.goto('/');await expect(page.getByRole('navigation',{name:'Мобильная навигация'})).toBeVisible();
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
   await page.goto('/skills/writing');await page.getByRole('button',{name:'Начать практику'}).last().click();await page.getByLabel('Ваш письменный ответ').fill('Mobile test: this draft should survive rotation.');await page.getByRole('button',{name:'Сохранить',exact:true}).click();
   await expect(page.getByText('Синхронизировано с облаком',{exact:true})).toBeVisible();await page.evaluate(()=>window.scrollTo(0,0));await page.screenshot({path:`test-results/cloud-mobile-writing-${viewport.width}.png`,fullPage:true});
   await page.setViewportSize({width:viewport.height,height:viewport.width});await expect(page.getByLabel('Ваш письменный ответ')).toHaveValue(/Mobile test/);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+});
+
+test('Urban mobility Task 1 and an individual Speaking answer enter the review queue',async({page})=>{
+  await page.goto('/__test/login?account=FullSectionReviewer');
+  await page.goto('/sections/writing/exam-01?scope=full');
+  const task1=page.locator('section').filter({has:page.getByRole('heading',{name:'Описание данных',exact:true})});
+  const answer='Public transport rose to 47% in 2025.';
+  await task1.getByLabel('Ваш ответ на Task 1').fill(answer);
+  await task1.getByRole('button',{name:'Отправить на ИИ-проверку'}).click();
+  await expect(task1.getByText('Ответ в очереди.',{exact:false})).toBeVisible();
+  const reportUrl=await task1.getByRole('link',{name:'Открыть проверку'}).getAttribute('href');
+  await task1.getByRole('button',{name:'Отправить на ИИ-проверку'}).click();
+  await expect(task1.getByRole('button',{name:'Отправить на ИИ-проверку'})).toBeEnabled();
+  await expect(task1.getByRole('link',{name:'Открыть проверку'})).toHaveAttribute('href',reportUrl!);
+  await task1.getByRole('link',{name:'Открыть проверку'}).click();
+  await expect(page.getByLabel('Ваш письменный ответ')).toHaveValue(answer);
+  await expect(page.getByRole('cell',{name:'47',exact:true})).toBeVisible();
+
+  await page.goto('/sections/speaking/exam-01');
+  const first=page.locator('section').filter({has:page.getByRole('heading',{name:'Разминка · вопрос 1',exact:true})});
+  await first.getByRole('button',{name:'Записать ответ'}).click();
+  await first.getByRole('button',{name:/Остановить · 0:0[1-9]/}).click();
+  await first.getByRole('button',{name:'Отправить на ИИ-проверку'}).click();
+  await first.getByRole('link',{name:'Открыть проверку'}).click();
+  await expect(page.locator('audio')).toHaveAttribute('src',/\/api\/attempts\/.+\/audio/);
+  await page.goto('/checks');
+  await expect(page.locator('.check-row').filter({hasText:'В очереди'})).toHaveCount(2);
 });

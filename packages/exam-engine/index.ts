@@ -1,11 +1,14 @@
 import type { Exercise, Skill } from '../shared/schema.js';
 export const skills: Skill[] = ['reading', 'writing', 'listening', 'speaking'];
 export const normalize = (s: string) => s.normalize('NFKC').trim().toLocaleLowerCase('en').replace(/\s+/g, ' ');
+export function isCorrectAnswer(question:Exercise['questions'][number],answer=''){
+  const normalized=normalize(answer);
+  return (!question.maxWords||normalized.split(' ').length<=question.maxWords)&&question.answers.some(key=>normalize(key)===normalized);
+}
 export function grade(exercise: Exercise, answers: Record<string, string>) {
   const details = exercise.questions.map(q => ({
     questionId: q.id, category: q.category,
-    correct: (!q.maxWords || normalize(answers[q.id] ?? '').split(' ').length <= q.maxWords)
-      && q.answers.some(a => normalize(a) === normalize(answers[q.id] ?? '')),
+    correct: isCorrectAnswer(q,answers[q.id]),
     expected: q.answers, explanation: q.explanation, evidence: q.evidence,
   }));
   const correct = details.filter(d => d.correct).length;

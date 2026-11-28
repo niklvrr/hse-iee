@@ -1,4 +1,6 @@
 import {test,expect} from '@playwright/test';
+import fs from 'node:fs/promises';
+import path from 'node:path';
 
 test('first run, settings, plan and real materials',async({page})=>{
   await page.goto('/');await expect(page.getByRole('heading',{name:/Всё начинается с практики/})).toBeVisible();
@@ -155,7 +157,8 @@ test('full Writing and Speaking sections work inside the platform',async({page})
   await page.getByRole('link',{name:/Открыть секцию/}).first().click();
   await expect(page.locator('main .section-practice .panel').filter({has:page.getByText('SPEAKING · 1 / 8')})).toBeVisible();
   await page.getByRole('button',{name:'Записать ответ'}).first().click();
-  await page.getByRole('button',{name:/Остановить/}).click();
+  const stop=page.getByRole('button',{name:/Остановить · 0:0[1-9]/}).first();
+  await stop.click();
   await expect(page.getByLabel('Прослушать ответ 1')).toBeVisible();
   await page.reload();await expect(page.getByLabel('Прослушать ответ 1')).toBeVisible();
 });
@@ -189,7 +192,14 @@ test('all navigation pages render without runtime errors and private development
     await page.goto(url);await expect(page.locator('main h1')).toBeVisible();
   }
   expect(errors).toEqual([]);
-  for(const file of ['/data/database.sqlite','/content/practice.json','/apps/server/store.ts','/@fs'+process.cwd()+'/data/database.sqlite']){
-    const response=await page.request.get(file);expect(response.status()).toBe(403);
-  }
+  const probe=await fs.mkdtemp(path.resolve('data/deny-probe-'));
+  try{
+    const privateFile=path.join(probe,'database.sqlite');
+    await fs.writeFile(privateFile,'Test file. This is not a database.');
+    const relativeUrl='/data/'+path.basename(probe)+'/database.sqlite';
+    for(const file of [relativeUrl,'/content/practice.json','/apps/server/store.ts','/@fs'+privateFile]){
+      const response=await page.request.get(file);
+      expect(response.status(),file).toBe(403);
+    }
+  }finally{await fs.rm(probe,{recursive:true,force:true});}
 });

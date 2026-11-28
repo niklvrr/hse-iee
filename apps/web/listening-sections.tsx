@@ -2,8 +2,10 @@ import {useEffect,useRef,useState} from 'react';
 import {Link,useParams} from 'react-router-dom';
 import {get,set} from 'idb-keyval';
 import {ArrowRight,Headphones,Timer} from 'lucide-react';
+import {isCorrectAnswer} from '../../packages/exam-engine';
 import type {FullExam} from '../../packages/shared/full-exam';
 import {cacheKey} from './api';
+import {SectionReview} from './section-review';
 import {listeningSourceExamId,uniqueListeningSections} from '../../packages/shared/listening-reuse';
 
 type Part=FullExam['listening']['parts'][number];
@@ -30,7 +32,6 @@ export async function loadListeningSection(id:string){
     return {...part,transcript:await transcripts[path]()} as Part;
   }));
 }
-const normal=(value:string)=>value.normalize('NFKC').trim().toLowerCase().replace(/\s+/g,' ');
 
 export function ListeningCards(){
   return <section className="section-library"><div className="section-head"><div><h2>Listening · записи в приложении</h2><p>Три записи и 30 вопросов в каждом готовом комплекте. Сейчас готово {listeningSections.length} из {uniqueListeningSections} разных секций; в 30 полных вариантах Listening повторяется по два раза.</p></div></div><div className="exercise-grid">{listeningSections.map(section=><article className="panel" key={section.id}><span className="pill">{section.id.replace('exam-','Вариант ')} · 25 мин</span><h3>Три записи VOA Learning English</h3><p>Каждая запись запускается один раз в рамках попытки. После завершения откроются текст и разбор.</p><Link className="button primary" to={`/sections/listening/${section.id}`}>Слушать на сайте <ArrowRight size={15}/></Link></article>)}</div></section>;
@@ -53,7 +54,7 @@ export function ListeningSession({id,parts,scope='standalone',onCompleted}:{id:s
   useEffect(()=>{let live=true;get(key).then(value=>{if(live&&value){setAnswers(value.answers??{});setStarted(value.started??null);setSubmitted(!!value.submitted);setStartedParts(value.startedParts??[]);setCompletedParts(value.completedParts??[]);}}).catch(()=>setError('Не удалось загрузить сохранённую попытку.')).finally(()=>{if(live)setLoaded(true);});return()=>{live=false;};},[key]);
   useEffect(()=>{if(!loaded)return;const handle=setTimeout(()=>set(key,{answers,started,submitted,startedParts,completedParts}).then(()=>setError('')).catch(()=>setError('Не удалось сохранить попытку на устройстве.')),250);return()=>clearTimeout(handle);},[key,answers,started,submitted,startedParts,completedParts,loaded]);
   useEffect(()=>{if(!started||submitted)return;const handle=setInterval(()=>setNow(Date.now()),1000);return()=>clearInterval(handle);},[started,submitted]);
-  const questions=parts.flatMap(part=>part.questions),score=questions.filter(q=>q.answers.some(answer=>normal(answer)===normal(answers[q.id]??''))).length;
+  const questions=parts.flatMap(part=>part.questions),score=questions.filter(q=>isCorrectAnswer(q,answers[q.id])).length;
   const remaining=started?Math.max(0,1500-Math.floor((now-started)/1000)):1500;
   const play=async(index:number)=>{
     const element=audio.current[index];
@@ -71,10 +72,10 @@ export function ListeningSession({id,parts,scope='standalone',onCompleted}:{id:s
       {!submitted&&<button className="primary" disabled={!started||startedParts.includes(index)||(index>0&&!completedParts.includes(index-1))} onClick={()=>play(index)}><Headphones size={16}/>{completedParts.includes(index)?'Прослушано':startedParts.includes(index)?'Идёт воспроизведение':'Слушать запись один раз'}</button>}
       {startedParts.includes(index)&&!submitted&&<p role="status">{completedParts.includes(index)?'Запись завершена':`Прослушано ${Math.floor((progress[index]??0)/60)}:${String(Math.floor((progress[index]??0)%60)).padStart(2,'0')}`}</p>}
       {part.questions.map(q=><fieldset key={q.id}><legend><b>{q.number}.</b> <span lang="en">{q.prompt}</span></legend>{q.options?<div className="options">{q.options.map(option=><label key={option}><input type="radio" name={q.id} value={option} checked={answers[q.id]===option} disabled={submitted} onChange={()=>setAnswers(old=>({...old,[q.id]:option}))}/>{option}</label>)}</div>:<input aria-label={`Ответ на вопрос ${q.number}`} value={answers[q.id]??''} disabled={submitted} onChange={event=>setAnswers(old=>({...old,[q.id]:event.target.value}))}/>}
-        {submitted&&<div className="info"><strong>{q.answers.some(answer=>normal(answer)===normal(answers[q.id]??''))?'Верно':'Ответ: '+q.answers[0]}</strong><p>{q.explanation}</p><blockquote lang="en">{q.evidence}</blockquote></div>}</fieldset>)}
+        {submitted&&<div className="info"><strong>{isCorrectAnswer(q,answers[q.id])?'Верно':'Ответ: '+q.answers[0]}</strong><p>{q.explanation}</p><blockquote lang="en">{q.evidence}</blockquote></div>}</fieldset>)}
       {submitted&&<details><summary>Транскрипт записи · VOA Learning English</summary><article className="passage" lang="en">{part.transcript.split('\n\n').map((paragraph,j)=><p key={j}>{paragraph}</p>)}</article><a href={part.source.sourceUrl} target="_blank" rel="noreferrer">Страница оригинала VOA</a></details>}
     </section>)}
-    {submitted?<section className="panel"><h2>Результат: {score} / 30</h2><p>Тренировочная самопроверка на текущем устройстве, не официальный балл.</p><button onClick={reset}>Начать заново</button></section>:<button className="primary" disabled={completedParts.length!==3} onClick={finish}>{onCompleted?'Завершить Listening и продолжить':'Завершить и проверить ответы'}</button>}
+    {submitted?<section className="panel"><h2>Результат: {score} / 30</h2><p>Тренировочная самопроверка на текущем устройстве, не официальный балл.</p><SectionReview key={started} exerciseId={id+'-listening'} scope={scope} read={()=>({answers})}/><button onClick={reset}>Начать заново</button></section>:<button className="primary" disabled={completedParts.length!==3} onClick={finish}>{onCompleted?'Завершить Listening и продолжить':'Завершить и проверить ответы'}</button>}
     {error&&<p className="error" role="alert">{error}</p>}
   </div>;
 }

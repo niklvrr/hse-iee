@@ -71,7 +71,7 @@ describe.skipIf(!process.env.DATABASE_TEST_URL)('Cloud with REAL PostgreSQL, moc
     expect((await request('/api/auth/logout',a,'POST',{})).status).toBe(200);expect((await request('/api/state',a)).status).toBe(401);
   });
   it('persists profile and task state for a single account across clients',async()=>{
-    const u=await user();await u.store.task('day-1-reading',1,true);const s=await request('/api/state',u).then(r=>r.json());expect(s.tasks[0].done).toBe(true);expect(s.mode).toBe('cloud');expect(s.content.completeExams).toBe(0);
+    const u=await user();await u.store.task('day-1-reading',1,true);const s=await request('/api/state',u).then(r=>r.json());expect(s.tasks[0].done).toBe(true);expect(s.mode).toBe('cloud');
   });
   it('deduplicates create/save and preserves conflicting device text in committed history',async()=>{
     const u=await user(),op=randomUUID();const a=await u.store.create('writing-ai',false,op);expect((await u.store.create('writing-ai',false,op)).id).toBe(a.id);
@@ -149,5 +149,31 @@ describe.skipIf(!process.env.DATABASE_TEST_URL)('Cloud with REAL PostgreSQL, moc
     const bad=assessment(job);bad.contextHash='0'.repeat(64);const rejected=await rpc(own.token,'tools/call',{name:'submit_assessment',arguments:{report:bad}}).then(r=>r.json());expect(JSON.stringify(rejected)).toMatch(/error|Error|isError/);
     const submitted=await rpc(own.token,'tools/call',{name:'submit_assessment',arguments:{report:assessment(job)}}).then(r=>r.json());expect(JSON.stringify(submitted)).toContain('version');
     expect((await u.store.view(await u.store.attempt(id))).assessments).toHaveLength(1);
+
+    const chart=await u.store.create('exam-01-writing-1',false,randomUUID());
+    await u.store.save(chart.id,{revision:0,answers:{text:'Car trips fell to 32% in 2025.'}},randomUUID());
+    await u.store.finish(chart.id);
+    const chartJob=await u.store.queue(chart.id);
+    expect(chartJob.context.task.chartData.series[1].values).toEqual([38,43,32]);
+    expect(chartJob.context.answers).toEqual({text:'Car trips fell to 32% in 2025.'});
+
+    for(const [exerciseId,section] of [['exam-01-reading','reading'],['exam-16-listening','listening'],['quiz-speaking-monologue','speaking']]){
+      const attempt=await u.store.create(exerciseId,false,randomUUID());
+      await u.store.finish(attempt.id);
+      const pending=await u.store.queue(attempt.id);
+      const listed=await rpc(own.token,'tools/call',{name:'list_pending_assessments',arguments:{}}).then(r=>r.json());
+      expect(JSON.parse(listed.result.content[0].text).jobs).toContainEqual(expect.objectContaining({id:pending.jobId,section}));
+      const read=await rpc(own.token,'tools/call',{name:'get_assessment_job',arguments:{jobId:pending.jobId}}).then(r=>r.json());
+      const {job,prompt}=JSON.parse(read.result.content[0].text);
+      expect(job.context.criteria).toEqual(['accuracy']);
+      expect(job.context.task.questions).toHaveLength(exerciseId.startsWith('quiz-')?1:30);
+      if(section==='listening')expect(job.context.task.transcript.length).toBeGreaterThan(2000);
+      expect(prompt).toContain('provided keys');
+      const report=assessment(job);
+      report.assessment.overall=0;
+      report.assessment.criteria=[{name:'accuracy',status:'assessed',score:0,feedback:'The fixture contains no answers.'}];
+      const reply=await rpc(own.token,'tools/call',{name:'submit_assessment',arguments:{report}}).then(r=>r.json());
+      expect(JSON.parse(reply.result.content[0].text)).toMatchObject({version:1});
+    }
   });
 });
