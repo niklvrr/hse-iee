@@ -28,7 +28,7 @@ export async function createApp(store = new Store(), production = process.env.NO
   const param=(r:express.Request)=>Id.parse(r.params.id);
   app.get('/api/state',route((_r,s)=>s.json(store.state())));
   app.put('/api/settings',route((r,s)=>s.json(store.setSettings(r.body))));
-  app.post('/api/attempts',route((r,s)=>{const b=z.object({exerciseId:Id,timed:z.boolean().default(false)}).parse(r.body);s.status(201).json(store.create(b.exerciseId,b.timed));}));
+  app.post('/api/attempts',route((r,s)=>{const b=z.object({exerciseId:Id,timed:z.boolean().default(false)}).parse(r.body);s.status(201).json(store.create(b.exerciseId,b.timed,z.uuid().safeParse(r.headers['x-operation-id']).data));}));
   app.get('/api/attempts/:id',route((r,s)=>s.json(store.view(store.attempt(param(r))))));
   app.put('/api/attempts/:id',route((r,s)=>s.json(store.save(param(r),r.body))));
   app.post('/api/attempts/:id/finish',route((r,s)=>s.json(store.finish(param(r)))));

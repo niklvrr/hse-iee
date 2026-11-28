@@ -1,5 +1,7 @@
 # Cloud Edition — PARTIALLY COMPLETE
 
+В коде добавлена отправка в очередь MCP для всех встроенных заданий. Writing отправляется по заданию, Speaking по отдельной записи, Reading и Listening с результатом всей секции. Сохранённые в браузере ответы копируются в историю после отправки. Публикация этой версии на Vercel не проверена.
+
 Обновление 21 ноября 2026: в общий интерфейс добавлены 30 Reading, 15 разных Listening, 30 Writing и 30 Speaking секций и тридцать учебных полных вариантов. Сорок пять записей VOA воспроизводятся по сети с сайта источника. В 30 полных вариантах Reading/Writing/Speaking различаются, а 15 разных Listening используются по два раза. Ответы и записи сохраняются только в браузере на текущем устройстве; серверная облачная синхронизация и оценка этого нового контента не реализованы. Проверки ниже описывают исходную облачную миграцию 28 октября и не означают повторную проверку живых внешних интеграций после этого изменения.
 
 28 октября 2026. Это миграция существующего проекта, не второй сайт. Локальные файлы/SQLite/7 упражнений/8 уроков/14-дневный план сохранены. **30 экзаменов не существовали и не созданы этой миграцией.**
@@ -13,7 +15,7 @@
 | PostgreSQL | SQL migration под advisory lock, Drizzle SQL + pg pool, owner FK/индексы, ревизии/история/конфликты/idempotency |
 | Telegram | Официальный OIDC code + S256/state/browser binder/nonce/JWKS RS256, HttpOnly/Secure cookies, CSRF, expiry/rolling refresh, logout |
 | Storage | S3 private prefixes, exact size/MIME/SHA256 POST policy, owner-scoped signed reads, квоты, delete и cleanup CLI |
-| MCP | Stateless Streamable HTTP `/api/mcp` с owner-scoped bearer token; выдача pending Writing/Speaking, промпта и временной ссылки на аудио, приём валидированного отчёта |
+| MCP | Stateless Streamable HTTP `/api/mcp` с owner-scoped bearer token; выдача ожидающих заданий всех навыков, промпта и временной ссылки на аудио, приём валидированного отчёта |
 | Speaking | MediaRecorder, до 180 сек, IndexedDB backup остановленной записи, direct upload/retry. Только текстовая оценка транскрипта, fluency/pronunciation не выдумываются |
 | Проверка | Внешний агент пользователя оценивает работу; сервер не вызывает OpenAI API и не расходует подписку пользователя |
 | Агенты | Scoped/revocable 24h tokens, authenticated pending export/status/import, CLI JSON/Markdown/audio SHA256; local CLI сохранён |

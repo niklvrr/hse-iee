@@ -1,4 +1,4 @@
-import React,{useEffect,useState} from 'react';
+import React,{useEffect,useRef,useState} from 'react';
 import {NavLink} from 'react-router-dom';
 import {get,set} from 'idb-keyval';
 import {api,configureClient,clientMode,clearPrivateCache,cacheKey,syncPending,download} from './api';
@@ -36,10 +36,66 @@ function SyncStatus(){
   if(!count&&!status)return null;
   return <div className="sync-status" role="status">{status||`${count} изменений ожидают синхронизации`} <button disabled={busy} onClick={async()=>{setBusy(true);try{await syncPending();await check();setStatus('Очередь синхронизирована. Перезагрузите открытую попытку перед редактированием.');}catch(e){setStatus(String(e));}finally{setBusy(false);}}}>Синхронизировать</button></div>;
 }
-function PWAUpdates(){const [worker,setWorker]=useState<ServiceWorker|null>(null);useEffect(()=>{
-  if(!('serviceWorker'in navigator)||!import.meta.env.PROD)return;
-  navigator.serviceWorker.register('/sw.js').then(r=>{if(r.waiting)setWorker(r.waiting);r.addEventListener('updatefound',()=>{const w=r.installing;w?.addEventListener('statechange',()=>{if(w.state==='installed'&&navigator.serviceWorker.controller)setWorker(w);});});}).catch(()=>{});
-},[]);return worker?<div className="pwa-update">Доступна новая версия. Сначала сохраните ответы. <button onClick={()=>{worker.postMessage({type:'SKIP_WAITING'});navigator.serviceWorker.addEventListener('controllerchange',()=>location.reload(),{once:true});}}>Обновить</button></div>:null;}
+function activateUpdate(worker:ServiceWorker,container:ServiceWorkerContainer){
+  return new Promise<void>((resolve,reject)=>{
+    function finish(error?:Error){
+      clearTimeout(timer);
+      container.removeEventListener('controllerchange',check);
+      worker.removeEventListener('statechange',check);
+      if(error)reject(error);else resolve();
+    }
+    function check(){
+      if(container.controller===worker||worker.state==='activated')finish();
+      else if(worker.state==='redundant')finish(new Error('Обновление прервалось. Нажмите «Обновить» ещё раз.'));
+    }
+    const timer=window.setTimeout(()=>finish(new Error('Обновление не завершилось. Проверьте соединение и повторите попытку.')),10000);
+    container.addEventListener('controllerchange',check);
+    worker.addEventListener('statechange',check);
+    try{worker.postMessage({type:'SKIP_WAITING'});check();}
+    catch{finish(new Error('Не удалось запустить обновление. Нажмите «Обновить» ещё раз.'));}
+  });
+}
+
+function PWAUpdates(){
+  const registration=useRef<ServiceWorkerRegistration|null>(null);
+  const [available,setAvailable]=useState(false),[busy,setBusy]=useState(false),[error,setError]=useState('');
+  useEffect(()=>{
+    if(!('serviceWorker'in navigator)||!import.meta.env.PROD)return;
+    const container=navigator.serviceWorker,events=new AbortController();
+    let controller=container.controller;
+    function controllerChanged(){
+      if(controller&&container.controller&&container.controller!==controller)setAvailable(true);
+      controller=container.controller;
+    }
+    container.addEventListener('controllerchange',controllerChanged,{signal:events.signal});
+    container.register('/sw.js',{updateViaCache:'none'}).then(current=>{
+      if(events.signal.aborted)return;
+      registration.current=current;
+      function watchInstallation(){
+        const worker=current.installing;
+        function check(){
+          if(current.waiting&&(current.active||container.controller))setAvailable(true);
+        }
+        worker?.addEventListener('statechange',check,{signal:events.signal});
+        check();
+      }
+      current.addEventListener('updatefound',watchInstallation,{signal:events.signal});
+      watchInstallation();
+    }).catch(()=>{});
+    return()=>events.abort();
+  },[]);
+  async function update(){
+    if(busy)return;
+    if(!navigator.onLine){setError('Для обновления подключитесь к интернету.');return;}
+    setBusy(true);setError('');
+    try{
+      const waiting=registration.current?.waiting;
+      if(waiting)await activateUpdate(waiting,navigator.serviceWorker);
+      window.location.reload();
+    }catch(cause){setError(cause instanceof Error?cause.message:String(cause));setBusy(false);}
+  }
+  return available?<div className="pwa-update"><span role={error?'alert':'status'}>{error||'Доступна новая версия. Сначала сохраните ответы.'}</span> <button onClick={update} disabled={busy}>{busy?'Обновляем…':'Обновить'}</button></div>:null;
+}
 export function CloudAccount(){
   const [message,setMessage]=useState(''),[token,setToken]=useState(''),[tokens,setTokens]=useState<Data[]>([]);
   const [assets,setAssets]=useState<Data[]>([]);

@@ -147,6 +147,56 @@
     "modelAnswer": {
       "type": "string"
     },
+    "chartData": {
+      "type": "object",
+      "properties": {
+        "chartType": {
+          "type": "string"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "categories": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "series": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "values": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              }
+            },
+            "required": [
+              "name",
+              "values"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "chartType",
+        "unit",
+        "categories",
+        "series"
+      ],
+      "additionalProperties": false
+    },
+    "reviewOnly": {
+      "type": "boolean",
+      "const": true
+    },
     "audioPath": {
       "type": "string"
     },

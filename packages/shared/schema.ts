@@ -16,6 +16,8 @@ export const Exercise = z.object({
   passage: z.string().optional(), questions: z.array(Question).default([]),
   chart: z.array(z.object({ name: z.string(), earlier: z.number(), later: z.number() })).optional(),
   chartLabel: z.string().optional(), modelAnswer: z.string().optional(),
+  chartData: z.object({chartType:z.string(),unit:z.string(),categories:z.array(z.string()),series:z.array(z.object({name:z.string(),values:z.array(z.number())}))}).optional(),
+  reviewOnly: z.literal(true).optional(),
   audioPath: z.string().optional(), transcript: z.string().optional(),
   preparationSeconds: z.number().int().nonnegative().default(0),
 });
@@ -27,13 +29,13 @@ export const SaveAttempt = z.object({
   transcriptSource: z.enum(['manual', 'agent', 'browser', 'none']).default('none'),
 });
 export const Criterion = z.object({
-  name: z.enum(['content', 'coherence', 'lexical_range', 'grammar', 'fluency', 'pronunciation']),
+  name: z.enum(['content', 'coherence', 'lexical_range', 'grammar', 'fluency', 'pronunciation', 'accuracy']),
   status: z.enum(['assessed', 'not_assessed']), score: z.number().min(0).max(10).nullable(),
   feedback: z.string().min(1).max(10000),
 }).strict().refine(c => c.status === 'assessed' ? c.score !== null : c.score === null, 'Score/status mismatch');
 export const AssessmentResult = z.object({
   schemaVersion: z.literal('1.0'), jobId: Id, submissionId: Id,
-  contextHash: z.string().regex(/^[a-f0-9]{64}$/), section: z.enum(['writing', 'speaking']),
+  contextHash: z.string().regex(/^[a-f0-9]{64}$/), section: Skill,
   status: z.literal('completed'), audioAnalyzed: z.boolean(),
   assessment: z.object({
     overall: z.number().min(0).max(10).nullable(),
@@ -48,13 +50,13 @@ export const AssessmentResult = z.object({
 }).strict().superRefine((r, ctx) => {
   const names = r.assessment.criteria.map(c => c.name);
   if (new Set(names).size !== names.length) ctx.addIssue({ code: 'custom', message: 'Duplicate criteria' });
-  if (r.section === 'speaking') {
+  if (r.section === 'speaking' && !names.includes('accuracy')) {
     for (const name of ['fluency', 'pronunciation']) {
       const c = r.assessment.criteria.find(c => c.name === name);
       if (!c || (!r.audioAnalyzed && c.status !== 'not_assessed')) ctx.addIssue({ code: 'custom', message: `${name}: audio required or not_assessed` });
     }
     if (!r.audioAnalyzed && r.assessment.overall !== null) ctx.addIssue({ code: 'custom', message: 'No speaking overall without audio analysis' });
-  } else if (r.audioAnalyzed) ctx.addIssue({ code: 'custom', message: 'Writing has no audio analysis' });
+  } else if (r.audioAnalyzed) ctx.addIssue({ code: 'custom', message: 'This report does not assess a spoken response' });
 });
 export type AssessmentResult = z.infer<typeof AssessmentResult>;
 export const Settings = z.object({

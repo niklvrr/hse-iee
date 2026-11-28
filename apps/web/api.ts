@@ -45,7 +45,7 @@ export async function syncPending(){
 }
 export async function uploadPrivate(blob:Blob,metadata:Record<string,unknown>){
   const bytes=await blob.arrayBuffer(),digest=await crypto.subtle.digest('SHA-256',bytes),sha256=Array.from(new Uint8Array(digest)).map(b=>b.toString(16).padStart(2,'0')).join('');
-  const mime=blob.type.split(';')[0];const key=cacheKey(`upload:${sha256}`);let upload=await get(key);
+  const mime=blob.type.split(';')[0];const key=cacheKey(`upload:${metadata.kind}:${metadata.attemptId??metadata.name??''}:${sha256}`);let upload=await get(key);
   if(!upload){upload=await api('/api/assets/upload','POST',{...metadata,mime,bytes:blob.size,sha256});await set(key,{...upload,blob,metadata});}
   const form=new FormData();for(const [k,v] of Object.entries(upload.fields))form.append(k,String(v));form.append('file',blob);
   let response:Response;try{response=await fetch(upload.url,{method:'POST',body:form});}catch(e){await del(key);throw e;}

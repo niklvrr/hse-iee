@@ -5,8 +5,22 @@ import {Bar,BarChart,CartesianGrid,Legend,Line,LineChart,ResponsiveContainer,Too
 import {ArrowRight,Mic,Timer} from 'lucide-react';
 import sections from '../../content/exam-drafts/writing-speaking.json';
 import {cacheKey} from './api';
+import {SectionReview} from './section-review';
 
 type Section=(typeof sections)[number];
+type SavedRecording=Blob|{blob:Blob;duration:number};
+
+async function readRecording(key:string){
+  const saved=await get<SavedRecording>(key);
+  if(!saved)throw new Error('Запись ещё не сохранена. Повторите отправку.');
+  if(!(saved instanceof Blob))return saved;
+  const context=new AudioContext();
+  try{
+    const audio=await context.decodeAudioData(await saved.arrayBuffer());
+    return {blob:saved,duration:audio.duration};
+  }catch{throw new Error('Браузер не определил длительность старой записи. Запишите ответ заново для отправки.');}
+  finally{await context.close();}
+}
 export const writingSpeakingSections=sections;
 const words=(value:string)=>value.trim().split(/\s+/).filter(Boolean).length;
 const sectionKey=(id:string,skill:string,scope:string)=>cacheKey(scope==='standalone'?`full-section:${id}:${skill}`:`full-exam:${id}:${skill}`);
@@ -48,9 +62,10 @@ export function WritingSection({section,scope='standalone',onCompleted}:{section
       {section.task1.chartType!=='table'&&<div className="chart"><ResponsiveContainer width="100%" height={280}>{section.task1.chartType==='line'?<LineChart data={chart}><CartesianGrid vertical={false} stroke="var(--border)"/><XAxis dataKey="name"/><YAxis/><Tooltip/><Legend/>{section.task1.series.map((s,index)=><Line key={s.name} dataKey={s.name} stroke={colors[index%colors.length]} strokeWidth={3}/>)}</LineChart>:<BarChart data={chart}><CartesianGrid vertical={false} stroke="var(--border)"/><XAxis dataKey="name"/><YAxis/><Tooltip/><Legend/>{section.task1.series.map((s,index)=><Bar key={s.name} dataKey={s.name} fill={colors[index%colors.length]} radius={[4,4,0,0]}/>)}</BarChart>}</ResponsiveContainer></div>}
       <details open={section.task1.chartType==='table'}><summary>Таблица значений</summary><table><thead><tr><th>Категория</th>{section.task1.series.map(s=><th key={s.name}>{s.name}</th>)}</tr></thead><tbody>{chart.map(row=><tr key={row.name}><td>{row.name}</td>{section.task1.series.map(s=><td key={s.name}>{row[s.name as keyof typeof row]}</td>)}</tr>)}</tbody></table></details>
       <label className="field">Ваш ответ на Task 1<textarea className="essay" lang="en" value={first} onChange={event=>setFirst(event.target.value)} placeholder="Write at least 150 words…"/></label>
+      <SectionReview exerciseId={section.id+'-writing-1'} scope={scope} disabled={!loaded||!first.trim()} version={first} read={()=>({answers:{text:first}})}/>
     </section>
-    <section className="panel"><div className="section-head"><div><span className="eyebrow">WRITING · TASK 2</span><h2>Эссе</h2></div><span className="pill">{words(second)} слов · минимум 250</span></div><p lang="en">{section.task2}</p><label className="field">Ваш ответ на Task 2<textarea className="essay" lang="en" value={second} onChange={event=>setSecond(event.target.value)} placeholder="Write at least 250 words…"/></label></section>
-    <p className="muted" role={saveError?'alert':'status'}>{saveError||'Ответы сохраняются автоматически на этом устройстве. Это тренировочная секция; экспертная оценка пока не подключена.'}</p>
+    <section className="panel"><div className="section-head"><div><span className="eyebrow">WRITING · TASK 2</span><h2>Эссе</h2></div><span className="pill">{words(second)} слов · минимум 250</span></div><p lang="en">{section.task2}</p><label className="field">Ваш ответ на Task 2<textarea className="essay" lang="en" value={second} onChange={event=>setSecond(event.target.value)} placeholder="Write at least 250 words…"/></label><SectionReview exerciseId={section.id+'-writing-2'} scope={scope} disabled={!loaded||!second.trim()} version={second} read={()=>({answers:{text:second}})}/></section>
+    <p className="muted" role={saveError?'alert':'status'}>{saveError||'Ответы сохраняются автоматически на этом устройстве.'}</p>
     {onCompleted&&<button className="primary" onClick={finish}>Завершить Writing и продолжить</button>}
   </>;
 }
@@ -58,8 +73,8 @@ export function WritingSection({section,scope='standalone',onCompleted}:{section
 export function SpeakingSection({section,scope='standalone',onCompleted}:{section:Section;scope?:string;onCompleted?:()=>void}){
   const prompts=speakingPrompts(section);
   const [urls,setUrls]=useState<Record<number,string>>({}),[active,setActive]=useState<number|null>(null),[seconds,setSeconds]=useState(0),[error,setError]=useState(''),[prepEnd,setPrepEnd]=useState<number|null>(null),[prepSeconds,setPrepSeconds]=useState(60);
-  const recorder=useRef<MediaRecorder|null>(null),stream=useRef<MediaStream|null>(null),started=useRef(0),current=useRef<number|null>(null);
-  useEffect(()=>{let live=true;const created:string[]=[];Promise.all(prompts.map((_,index)=>get(audioKey(section.id,index,scope)).then((blob:Blob|undefined)=>{if(blob&&live){const url=URL.createObjectURL(blob);created.push(url);setUrls(old=>({...old,[index]:url}));}}))).catch(()=>setError('Не удалось загрузить сохранённые записи.'));return()=>{live=false;created.forEach(URL.revokeObjectURL);if(recorder.current?.state==='recording')recorder.current.stop();stream.current?.getTracks().forEach(track=>track.stop());};},[section.id,scope]);
+  const recorder=useRef<MediaRecorder|null>(null),stream=useRef<MediaStream|null>(null),started=useRef(0),recordingUrls=useRef(new Map<number,string>());
+  useEffect(()=>{let live=true;const savedUrls=recordingUrls.current;Promise.all(prompts.map((_,index)=>get<SavedRecording>(audioKey(section.id,index,scope)).then(saved=>{if(saved&&live&&!savedUrls.has(index)){const url=URL.createObjectURL(saved instanceof Blob?saved:saved.blob);savedUrls.set(index,url);setUrls(old=>({...old,[index]:url}));}}))).catch(()=>{if(live)setError('Не удалось загрузить сохранённые записи.');});return()=>{live=false;savedUrls.forEach(URL.revokeObjectURL);savedUrls.clear();if(recorder.current?.state==='recording')recorder.current.stop();stream.current?.getTracks().forEach(track=>track.stop());};},[section.id,scope]);
   useEffect(()=>{if(active===null)return;const handle=setInterval(()=>{const elapsed=Math.floor((Date.now()-started.current)/1000);setSeconds(elapsed);if(elapsed>=prompts[active].seconds&&recorder.current?.state==='recording')recorder.current.stop();},500);return()=>clearInterval(handle);},[active,section.id]);
   useEffect(()=>{if(prepEnd===null)return;const handle=setInterval(()=>{const left=Math.max(0,Math.ceil((prepEnd-Date.now())/1000));setPrepSeconds(left);if(left===0)setPrepEnd(null);},250);return()=>clearInterval(handle);},[prepEnd]);
   const start=async(index:number)=>{
@@ -67,15 +82,15 @@ export function SpeakingSection({section,scope='standalone',onCompleted}:{sectio
       if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder)throw new Error('Этот браузер не поддерживает запись голоса.');
       const media=await navigator.mediaDevices.getUserMedia({audio:true});stream.current=media;
       const mime=['audio/webm;codecs=opus','audio/mp4','audio/ogg;codecs=opus'].find(type=>MediaRecorder.isTypeSupported(type));
-      const instance=new MediaRecorder(media,mime?{mimeType:mime}:undefined),chunks:BlobPart[]=[];recorder.current=instance;current.current=index;
+      const instance=new MediaRecorder(media,mime?{mimeType:mime}:undefined),chunks:BlobPart[]=[];recorder.current=instance;
       instance.ondataavailable=event=>{if(event.data.size)chunks.push(event.data);};
-      instance.onstop=()=>{media.getTracks().forEach(track=>track.stop());setActive(null);const blob=new Blob(chunks,{type:instance.mimeType});if(!blob.size)return;set(audioKey(section.id,index,scope),blob).then(()=>{setUrls(old=>{if(old[index])URL.revokeObjectURL(old[index]);return {...old,[index]:URL.createObjectURL(blob)};});}).catch(()=>setError('Запись не удалось сохранить на устройстве.'));};
+      instance.onstop=()=>{media.getTracks().forEach(track=>track.stop());const blob=new Blob(chunks,{type:instance.mimeType});const duration=Math.min(prompts[index].seconds,Math.max(0.001,(Date.now()-started.current)/1000));if(!blob.size){setActive(null);return;}set(audioKey(section.id,index,scope),{blob,duration}).then(()=>{const old=recordingUrls.current.get(index);if(old)URL.revokeObjectURL(old);const url=URL.createObjectURL(blob);recordingUrls.current.set(index,url);setUrls(old=>({...old,[index]:url}));}).catch(()=>setError('Запись не удалось сохранить на устройстве.')).finally(()=>setActive(null));};
       instance.onerror=()=>{media.getTracks().forEach(track=>track.stop());setActive(null);setError('Ошибка записи. Проверьте разрешение на микрофон.');};
       started.current=Date.now();setSeconds(0);setActive(index);instance.start(1000);
     }catch(cause){stream.current?.getTracks().forEach(track=>track.stop());setError(String(cause));}
   };
-  return <><section className="panel"><h2>Порядок ответа</h2><p>Ответьте на 3 коротких вопроса, затем подготовьте монолог за 1 минуту и говорите до 3 минут. После этого ответьте на 4 вопроса для аргументации, до 2 минут каждый. Записи хранятся только на этом устройстве.</p></section>
-    {prompts.map((prompt,index)=><section className="panel" key={index}><span className="eyebrow">SPEAKING · {index+1} / 8</span><h2>{prompt.label}</h2><p lang="en">{prompt.text}</p>{index===3&&<button onClick={()=>{setPrepSeconds(60);setPrepEnd(Date.now()+60000);}} disabled={prepEnd!==null}><Timer size={16}/>{prepEnd===null?'Начать минуту подготовки':`Подготовка · ${prepSeconds} сек`}</button>}<div className="actions">{active===index?<button onClick={()=>recorder.current?.stop()}><Mic size={16}/> Остановить · {Math.floor(seconds/60)}:{String(seconds%60).padStart(2,'0')}</button>:<button className="primary" disabled={active!==null} onClick={()=>start(index)}><Mic size={16}/>{urls[index]?'Перезаписать ответ':'Записать ответ'}</button>}</div>{urls[index]&&<audio controls aria-label={`Прослушать ответ ${index+1}`} src={urls[index]}/>}</section>)}
+  return <><section className="panel"><h2>Порядок ответа</h2><p>Ответьте на 3 коротких вопроса, затем подготовьте монолог за 1 минуту и говорите до 3 минут. После этого ответьте на 4 вопроса для аргументации, до 2 минут каждый. Записи сохраняются на этом устройстве. Вы можете отправить каждый ответ на проверку отдельно.</p></section>
+    {prompts.map((prompt,index)=><section className="panel" key={index}><span className="eyebrow">SPEAKING · {index+1} / 8</span><h2>{prompt.label}</h2><p lang="en">{prompt.text}</p>{index===3&&<button onClick={()=>{setPrepSeconds(60);setPrepEnd(Date.now()+60000);}} disabled={prepEnd!==null}><Timer size={16}/>{prepEnd===null?'Начать минуту подготовки':`Подготовка · ${prepSeconds} сек`}</button>}<div className="actions">{active===index?<button onClick={()=>recorder.current?.stop()}><Mic size={16}/> Остановить · {Math.floor(seconds/60)}:{String(seconds%60).padStart(2,'0')}</button>:<button className="primary" disabled={active!==null} onClick={()=>start(index)}><Mic size={16}/>{urls[index]?'Перезаписать ответ':'Записать ответ'}</button>}</div>{urls[index]&&<audio controls aria-label={`Прослушать ответ ${index+1}`} src={urls[index]}/>}{urls[index]&&<SectionReview key={urls[index]} exerciseId={section.id+'-speaking-'+(index+1)} scope={scope} disabled={active!==null} read={async()=>({answers:{},recording:await readRecording(audioKey(section.id,index,scope))})}/>}</section>)}
     {error&&<p className="error" role="alert">{error}</p>}
     {onCompleted&&<button className="primary" disabled={Object.keys(urls).length!==8||active!==null} onClick={onCompleted}>Завершить Speaking и экзамен</button>}
   </>;
