@@ -1,0 +1,21 @@
+tests/cloud-e2e/cloud.spec.ts
+  s_926824c88b0711::t_a061c00725987a 84
+tests/e2e/app.spec.ts
+  s_926824c88b0711::t_0bea4f4ab78711 2-3,160-161,195-204
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e866e4c656b6dce1e06567a70b2588fd5f83b0bc",
+  "prompts": {},
+  "sessions": {
+    "s_926824c88b0711": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21162-831c-7e21-9c93-01292d0fbdc2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}
