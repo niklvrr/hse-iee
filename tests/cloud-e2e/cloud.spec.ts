@@ -81,7 +81,7 @@ test('Urban mobility Task 1 and an individual Speaking answer enter the review q
   await page.goto('/sections/speaking/exam-01');
   const first=page.locator('section').filter({has:page.getByRole('heading',{name:'Разминка · вопрос 1',exact:true})});
   await first.getByRole('button',{name:'Записать ответ'}).click();
-  await first.getByRole('button',{name:/Остановить/}).click();
+  await first.getByRole('button',{name:/Остановить · 0:0[1-9]/}).click();
   await first.getByRole('button',{name:'Отправить на ИИ-проверку'}).click();
   await first.getByRole('link',{name:'Открыть проверку'}).click();
   await expect(page.locator('audio')).toHaveAttribute('src',/\/api\/attempts\/.+\/audio/);
