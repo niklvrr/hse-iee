@@ -174,6 +174,34 @@ test('a complete Reading section saves answers and reveals evidence after submis
   await expect(page.getByRole('heading',{name:'Результат: 1 / 30'})).toBeVisible();
   await expect(page.locator('fieldset').first().locator('blockquote')).toHaveText('Infiltrated water does not necessarily arrive at a deep groundwater store immediately.');
 });
+for(const route of ['/sections/reading/exam-01','/exams/exam-01']){
+  for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
+    test(`Reading layout at ${viewport.width}px on ${route}`,async({page})=>{
+      await page.setViewportSize(viewport);
+      await page.goto(route);
+      const passages=page.locator('.section-practice .passage');
+      await expect(passages).toHaveCount(3);
+      for(const passage of await passages.all()){
+        const questions=passage.locator('..').locator('fieldset');
+        await questions.nth(4).locator('legend').evaluate(legend=>legend.scrollIntoView({block:'center',behavior:'instant'}));
+        const passageBox=(await passage.boundingBox())!;
+        const firstQuestionBox=(await questions.first().boundingBox())!;
+        expect(passageBox.y+passageBox.height).toBeLessThanOrEqual(firstQuestionBox.y);
+      }
+
+      const question=page.locator('.section-practice fieldset').nth(5);
+      const options=question.locator('label');
+      const firstOption=(await options.nth(0).boundingBox())!;
+      const secondOption=(await options.nth(1).boundingBox())!;
+      expect(firstOption.y+firstOption.height).toBeLessThanOrEqual(secondOption.y);
+      await options.first().getByRole('radio').check();
+      const answer=page.getByRole('textbox',{name:'Ответ на вопрос 8',exact:true});
+      await answer.fill('impermeable surfaces');
+      await expect(answer).toHaveValue('impermeable surfaces');
+      expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+    });
+  }
+}
 test('backup download, verification and restore with confirmation',async({page})=>{
   await page.goto('/settings');const event=page.waitForEvent('download');await page.getByRole('link',{name:'Весь прогресс с аудио'}).click();const backup=await event;const file=await backup.path();
   await page.locator('input[type=file]').setInputFiles(file!);page.once('dialog',dialog=>dialog.accept());
