@@ -1,0 +1,23 @@
+apps/web/reading-sections.tsx
+  s_814dca9f14865b::t_79af7390bfe016 52-57
+apps/web/styles.css
+  s_814dca9f14865b::t_2cef650f922036 3-6,8
+tests/e2e/app.spec.ts
+  s_814dca9f14865b::t_c41699f420a5a2 177-204
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "aae8fe8a5b447f7c59d06577cbb6ae482b22c350",
+  "prompts": {},
+  "sessions": {
+    "s_814dca9f14865b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a227d4-229f-72a0-ae6e-baa80aeb4a80",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}
