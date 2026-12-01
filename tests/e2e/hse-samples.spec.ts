@@ -30,7 +30,7 @@ test('both HSE samples expose two assignments per skill and keep answers separat
   await expect(page.getByRole('heading',{name:/Задание [12] ·/})).toHaveCount(2);
   await expect(page.getByRole('button',{name:'Записать ответ'})).toHaveCount(5);
   await page.getByRole('button',{name:'Записать ответ'}).first().click();
-  await page.getByRole('button',{name:/Остановить/}).click();
+  await page.getByRole('button',{name:/Остановить · 0:0[1-9]/}).click();
   await expect(page.getByLabel('Прослушать ответ 1')).toBeVisible();
   await page.reload();
   await expect(page.getByLabel('Прослушать ответ 1')).toBeVisible();
