@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import sections from '../../content/exam-drafts/writing-speaking.json' with {type:'json'};
+import {hsePdfPage,hseSamples} from '../../content/hse-samples.js';
 import {lessons} from './content.js';
 import {listeningSourceExamId} from './listening-reuse.js';
 import {ListeningPart,ReadingPassage} from './full-exam.js';
@@ -14,6 +15,28 @@ export function sectionExercise(id:string,drafts=path.join(process.cwd(),'conten
     instructions:lesson.quiz,passage:[lesson.explanation,lesson.example].join('\n\n'),
     questions:[{id:'text',type:'completion',prompt:lesson.quiz,answers:[lesson.answer],explanation:lesson.explanation,evidence:lesson.example,category:lesson.skill}],
   });
+
+  const sampleMatch=/^(hse-2024-[12])-(writing|speaking)-([1-5])$/.exec(id);
+  if(sampleMatch){
+    const [,sampleId,skill,part]=sampleMatch;
+    const sample=hseSamples.find(item=>item.id===sampleId);
+    if(!sample)return;
+    const number=Number(part);
+    const base={id,version:1,kind:'practice',skill,sourceId:sample.id,difficulty:'B1–B2',reviewOnly:true};
+    if(skill==='writing'){
+      if(number===1)return Exercise.parse({...base,title:sample.theme+' · Writing Task 1',
+        minutes:20,instructions:sample.task1.prompt+' Use the chart(s) at '+hsePdfPage(sample.chartPage)+'. Write at least 150 words.',
+      });
+      if(number===2)return Exercise.parse({...base,title:sample.theme+' · Writing Task 2',
+        minutes:40,instructions:sample.task2+' Write at least 250 words.',
+      });
+      return;
+    }
+    const prompts=[sample.speaking.monologue,...sample.speaking.discussion];
+    return Exercise.parse({...base,title:sample.theme+' · Speaking '+(number===1?'Task 1':'Task 2 · '+(number-1)),
+      minutes:number===1?3:2,instructions:prompts[number-1],preparationSeconds:number===1?60:0,
+    });
+  }
 
   const match=/^(exam-\d\d)-(writing|speaking|reading|listening)(?:-([1-8]))?$/.exec(id);
   if(!match)return;

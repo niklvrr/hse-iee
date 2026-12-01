@@ -8,6 +8,12 @@ import {cacheKey} from './api';
 import {SectionReview} from './section-review';
 
 type Passage=FullExam['reading']['passages'][number];
+export type ReadingPart=Passage|{
+  id:string;
+  title:string;
+  sources:{label:string;url:string}[];
+  questions:Pick<Passage['questions'][number],'id'|'number'|'answers'|'options'>[];
+};
 const files=import.meta.glob('../../content/exam-drafts/reading/*.json',{import:'default'}) as Record<string,()=>Promise<Passage>>;
 const grouped=new Map<string,string[]>();
 for(const file of Object.keys(files)){
@@ -37,18 +43,38 @@ export function ReadingPractice(){
   return <ReadingSession key={id+'-'+scope} id={id} passages={passages} scope={scope}/>;
 }
 
-export function ReadingSession({id,passages,scope='standalone',onCompleted}:{id:string;passages:Passage[];scope?:string;onCompleted?:(score:number)=>void}){
+export function ReadingSession({id,passages,scope='standalone',onCompleted}:{id:string;passages:ReadingPart[];scope?:string;onCompleted?:(score:number)=>void}){
   const key=cacheKey(scope==='standalone'?`full-section:${id}:reading`:`full-exam:${id}:reading`);
   const [answers,setAnswers]=useState<Record<string,string>>({}),[submitted,setSubmitted]=useState(false),[started,setStarted]=useState<number|null>(null),[loaded,setLoaded]=useState(false),[now,setNow]=useState(Date.now()),[error,setError]=useState('');
+  const sourceLinked=passages.some(part=>'sources' in part);
   useEffect(()=>{let live=true;get(key).then(value=>{if(live&&value){setAnswers(value.answers??{});setStarted(value.started??null);setSubmitted(!!value.submitted);}}).catch(()=>setError('Не удалось загрузить ответы.')).finally(()=>{if(live)setLoaded(true);});return()=>{live=false;};},[key]);
-  useEffect(()=>{if(!loaded)return;const handle=setTimeout(()=>set(key,{answers,started,submitted}).then(()=>setError('')).catch(()=>setError('Не удалось сохранить ответы.')),250);return()=>clearTimeout(handle);},[key,answers,started,submitted,loaded]);
+  useEffect(()=>{
+    if(!loaded)return;
+    const save=()=>set(key,{answers,started,submitted}).then(()=>setError('')).catch(()=>setError('Не удалось сохранить ответы.'));
+    if(sourceLinked){void save();return;}
+    const handle=setTimeout(save,250);
+    return()=>clearTimeout(handle);
+  },[key,answers,started,submitted,loaded,sourceLinked]);
   useEffect(()=>{if(!started||submitted)return;const handle=setInterval(()=>setNow(Date.now()),1000);return()=>clearInterval(handle);},[started,submitted]);
   const questions=passages.flatMap(part=>part.questions),score=questions.filter(q=>isCorrectAnswer(q,answers[q.id])).length;
   const remaining=started?Math.max(0,3600-Math.floor((now-started)/1000)):3600;
   const finish=async()=>{try{await set(key,{answers,started,submitted:true});setSubmitted(true);onCompleted?.(score);}catch{setError('Не удалось сохранить ответы. Повторите завершение секции.');}};
-  return <div className="section-practice"><div className="page-heading"><div><span className="eyebrow">{id.toUpperCase()} · READING</span><h1>Три текста · 30 вопросов</h1><p>60 минут. Выберите один ответ или впишите слово из текста. Разбор появится после завершения.</p></div><Link className="button" to="/skills/reading">Все секции</Link></div>
+  return <div className="section-practice"><div className="page-heading"><div><span className="eyebrow">{id.toUpperCase()} · READING</span><h1>{sourceLinked?'Reading · 30 вопросов':'Три текста · 30 вопросов'}</h1><p>{sourceLinked?'60 минут. Откройте тексты и вопросы в PDF ВШЭ, затем внесите ответы по номерам.':'60 минут. Выберите один ответ или впишите слово из текста. Разбор появится после завершения.'}</p></div>{!sourceLinked&&<Link className="button" to="/skills/reading">Все секции</Link>}</div>
     {!started?<button className="primary" onClick={()=>{setStarted(Date.now());setNow(Date.now());}}><Timer size={16}/> Начать таймер на 60 минут</button>:<p role="timer"><Timer size={16}/> {submitted?'Секция завершена':`Осталось ${Math.floor(remaining/60)}:${String(remaining%60).padStart(2,'0')}`}</p>}
-    {passages.map((part,index)=><section className="panel" key={part.id}><span className="eyebrow">PASSAGE {index+1}</span><h2 lang="en">{part.title}</h2><div className="passage" lang="en">{part.text.split('\n\n').map((paragraph,j)=><p key={j}>{paragraph}</p>)}</div><p className="muted">Авторский учебный текст по материалам: <a href={part.source.sourceUrl} target="_blank" rel="noreferrer">{new URL(part.source.sourceUrl).hostname}</a>. {part.source.attribution}</p>
+    {passages.map((part,index)=>'sources' in part?<section className="panel" key={part.id}>
+      <h2>{part.title}</h2>
+      <div className="actions">{part.sources.map(source=><a className="button" key={source.url} href={source.url} target="_blank" rel="noreferrer">PDF ВШЭ · {source.label}</a>)}</div>
+      <div className="exercise-grid">
+        {part.questions.map(q=><label className="field" key={q.id}>
+          Ответ на вопрос {q.number}
+          {q.options?<select aria-label={`Ответ на вопрос ${q.number}`} value={answers[q.id]??''} disabled={!loaded||submitted} onChange={event=>setAnswers(old=>({...old,[q.id]:event.target.value}))}>
+            <option value="">Выберите ответ</option>
+            {q.options.map(option=><option key={option}>{option}</option>)}
+          </select>:<input aria-label={`Ответ на вопрос ${q.number}`} lang="en" autoComplete="off" value={answers[q.id]??''} disabled={!loaded||submitted} onChange={event=>setAnswers(old=>({...old,[q.id]:event.target.value}))}/>}
+          {submitted&&<span className="info">{isCorrectAnswer(q,answers[q.id])?'Верно':'Ответ: '+q.answers.join(' / ')}</span>}
+        </label>)}
+      </div>
+    </section>:<section className="panel" key={part.id}><span className="eyebrow">PASSAGE {index+1}</span><h2 lang="en">{part.title}</h2><div className="passage" lang="en">{part.text.split('\n\n').map((paragraph,j)=><p key={j}>{paragraph}</p>)}</div><p className="muted">Авторский учебный текст по материалам: <a href={part.source.sourceUrl} target="_blank" rel="noreferrer">{new URL(part.source.sourceUrl).hostname}</a>. {part.source.attribution}</p>
       {part.questions.map(q=><fieldset key={q.id}>
         <legend><b>{q.number}.</b> <span lang="en">{q.prompt}</span></legend>
         {q.options?q.options.map(option=><label className={answers[q.id]===option?'option chosen':'option'} lang="en" key={option}>
@@ -57,7 +83,7 @@ export function ReadingSession({id,passages,scope='standalone',onCompleted}:{id:
         </label>):<input aria-label={`Ответ на вопрос ${q.number}`} value={answers[q.id]??''} disabled={submitted} onChange={event=>setAnswers(old=>({...old,[q.id]:event.target.value}))}/>}
         {submitted&&<div className="info"><strong>{isCorrectAnswer(q,answers[q.id])?'Верно':'Ответ: '+q.answers[0]}</strong><p>{q.explanation}</p><blockquote lang="en">{q.evidence}</blockquote></div>}</fieldset>)}
     </section>)}
-    {submitted?<section className="panel"><h2>Результат: {score} / 30</h2><p>Тренировочная самопроверка. Этот результат хранится на текущем устройстве и не является официальной оценкой.</p><SectionReview key={started} exerciseId={id+'-reading'} scope={scope} read={()=>({answers})}/><button onClick={()=>{setAnswers({});setSubmitted(false);setStarted(Date.now());setNow(Date.now());}}>Начать заново</button></section>:<button className="primary" onClick={finish}>{onCompleted?'Завершить Reading и продолжить':'Завершить и проверить ответы'}</button>}
+    {submitted?<section className="panel"><h2>Результат: {score} / 30</h2><p>Тренировочная самопроверка. Этот результат хранится на текущем устройстве и не является официальной оценкой.</p>{!sourceLinked&&<SectionReview key={started} exerciseId={id+'-reading'} scope={scope} read={()=>({answers})}/>}<button onClick={()=>{setAnswers({});setSubmitted(false);setStarted(Date.now());setNow(Date.now());}}>Начать заново</button></section>:<button className="primary" onClick={finish}>{onCompleted?'Завершить Reading и продолжить':'Завершить и проверить ответы'}</button>}
     {error&&<p className="error" role="alert">{error}</p>}
   </div>;
 }

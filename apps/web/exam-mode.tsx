@@ -6,6 +6,8 @@ import {ReadingSession,loadReadingSection,readingSections} from './reading-secti
 import {ListeningSession,loadListeningSection,listeningSections} from './listening-sections';
 import {SpeakingSection,WritingSection,writingSpeakingSections} from './full-sections';
 import {cacheKey} from './api';
+import {hseSamples} from '../../content/hse-samples';
+import {HseSamplePractice} from './hse-samples';
 import {listeningSourceExamId} from '../../packages/shared/listening-reuse';
 
 const labels=['Reading','Listening','Writing','Speaking'] as const;
@@ -18,6 +20,8 @@ export const availableExams=writingSpeakingSections.flatMap(writing=>{
 
 export function ExamMode(){
   const {id}=useParams(),exam=availableExams.find(item=>item.id===id);
+  const sample=hseSamples.find(item=>item.id===id);
+  if(sample)return <HseSamplePractice key={sample.id} sample={sample}/>;
   if(!exam)return <section className="panel"><h1>Вариант не найден</h1><p>Полный вариант появится после подготовки всех четырёх секций.</p><Link to="/exams">К списку экзаменов</Link></section>;
   return <ExamSession key={exam.id} exam={exam}/>;
 }

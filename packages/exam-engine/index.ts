@@ -1,7 +1,7 @@
 import type { Exercise, Skill } from '../shared/schema.js';
 export const skills: Skill[] = ['reading', 'writing', 'listening', 'speaking'];
 export const normalize = (s: string) => s.normalize('NFKC').trim().toLocaleLowerCase('en').replace(/\s+/g, ' ');
-export function isCorrectAnswer(question:Exercise['questions'][number],answer=''){
+export function isCorrectAnswer(question:Pick<Exercise['questions'][number],'answers'|'maxWords'>,answer=''){
   const normalized=normalize(answer);
   return (!question.maxWords||normalized.split(' ').length<=question.maxWords)&&question.answers.some(key=>normalize(key)===normalized);
 }
