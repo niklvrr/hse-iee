@@ -17,3 +17,20 @@
 }
 @media(max-width:760px){.sync-status{top:calc(65px + env(safe-area-inset-top));bottom:auto;max-height:120px;overflow:auto}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.hse-writing-chart {
+  margin: 20px 0;
+  padding: clamp(8px,2vw,20px);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.hse-writing-chart figcaption {
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.hse-writing-chart details {
+  overflow-x: auto;
+}

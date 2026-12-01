@@ -5,6 +5,7 @@ import {Bar,BarChart,CartesianGrid,Legend,Line,LineChart,ResponsiveContainer,Too
 import {ArrowRight,Mic,Timer} from 'lucide-react';
 import sections from '../../content/exam-drafts/writing-speaking.json';
 import {cacheKey} from './api';
+import {HseWritingCharts} from './hse-writing-charts';
 import {SectionReview} from './section-review';
 import {hsePdfPage,type hseSamples} from '../../content/hse-samples';
 
@@ -51,7 +52,7 @@ export function SectionPractice(){
 
 export function WritingSection({section,scope='standalone',onCompleted}:{section:Section|Sample;scope?:string;onCompleted?:()=>void}){
   const key=sectionKey(section.id,'writing',scope);
-  const sample='chartPage' in section;
+  const sample='writingCharts' in section;
   const [first,setFirst]=useState(''),[second,setSecond]=useState(''),[started,setStarted]=useState<number|null>(null),[now,setNow]=useState(Date.now()),[loaded,setLoaded]=useState(false),[saveError,setSaveError]=useState('');
   useEffect(()=>{let live=true;get(key).then(value=>{if(live&&value){setFirst(value.first??'');setSecond(value.second??'');setStarted(value.started??null);}}).catch(()=>setSaveError('Не удалось загрузить сохранённые ответы.')).finally(()=>{if(live)setLoaded(true);});return()=>{live=false;};},[key]);
   useEffect(()=>{
@@ -66,7 +67,7 @@ export function WritingSection({section,scope='standalone',onCompleted}:{section
   const finish=async()=>{try{await set(key,{first,second,started});onCompleted?.();}catch{setSaveError('Не удалось сохранить ответы. Повторите завершение секции.');}};
   return <>{!started?<button className="primary" onClick={()=>{setStarted(Date.now());setNow(Date.now());}}><Timer size={16}/> Начать таймер на 60 минут</button>:<p role="timer"><Timer size={16}/> Осталось {Math.floor(remaining/60)}:{String(remaining%60).padStart(2,'0')}{remaining===0?' · время вышло, ответы сохранены':''}</p>}
     <section className="panel"><div className="section-head"><div><span className="eyebrow">WRITING · TASK 1</span><h2>Описание данных</h2></div><span className="pill">{words(first)} слов · минимум 150</span></div><p lang="en">{section.task1.prompt}</p>{sample
-        ? <p><a className="button" href={hsePdfPage(section.chartPage)} target="_blank" rel="noreferrer">Открыть графики в PDF ВШЭ · стр. {section.chartPage}</a></p>
+        ? <HseWritingCharts data={section.writingCharts}/>
         : <WritingChart section={section}/>}
       <label className="field">Ваш ответ на Task 1<textarea className="essay" lang="en" value={first} onChange={event=>setFirst(event.target.value)} placeholder="Write at least 150 words…"/></label>
       <SectionReview exerciseId={section.id+'-writing-1'} scope={scope} disabled={!loaded||!first.trim()} version={first} read={()=>({answers:{text:first}})}/>
@@ -104,7 +105,7 @@ export function SpeakingSection({section,scope='standalone',onCompleted}:{sectio
       started.current=Date.now();setSeconds(0);setActive(index);instance.start(1000);
     }catch(cause){stream.current?.getTracks().forEach(track=>track.stop());setError(String(cause));}
   };
-  const sample='chartPage' in section;
+  const sample='writingCharts' in section;
   const Card=sample?'div':'section';
   const cards=prompts.map((prompt,index)=><Card className="panel" key={index}>{sample?<h3>{prompt.label}</h3>:<><span className="eyebrow">SPEAKING · {index+1} / 8</span><h2>{prompt.label}</h2></>}<p lang="en">{prompt.text}</p>{prompt.seconds===180&&<button onClick={()=>{setPrepSeconds(60);setPrepEnd(Date.now()+60000);}} disabled={prepEnd!==null}><Timer size={16}/>{prepEnd===null?'Начать минуту подготовки':`Подготовка · ${prepSeconds} сек`}</button>}<div className="actions">{active===index?<button onClick={()=>recorder.current?.stop()}><Mic size={16}/> Остановить · {Math.floor(seconds/60)}:{String(seconds%60).padStart(2,'0')}</button>:<button className="primary" disabled={active!==null} onClick={()=>start(index)}><Mic size={16}/>{urls[index]?'Перезаписать ответ':'Записать ответ'}</button>}</div>{urls[index]&&<audio controls aria-label={`Прослушать ответ ${index+1}`} src={urls[index]}/>}{urls[index]&&<SectionReview key={urls[index]} exerciseId={section.id+'-speaking-'+(index+1)} scope={scope} disabled={active!==null} read={async()=>({answers:{},recording:await readRecording(audioKey(section.id,index,scope))})}/>}</Card>);
   return <>{sample?

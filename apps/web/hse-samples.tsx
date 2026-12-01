@@ -1,19 +1,12 @@
 import {Link,useSearchParams} from 'react-router-dom';
 import {ArrowRight} from 'lucide-react';
-import {hsePdfPage,hseSamples} from '../../content/hse-samples';
+import {hseSamples} from '../../content/hse-samples';
 import {ReadingSession,type ReadingPart} from './reading-sections';
 import {SpeakingSection,WritingSection} from './full-sections';
 
 const skills=['reading','writing','speaking'] as const;
 type SampleSkill=(typeof skills)[number];
-const headings=['I','II','III','IV','V','VI','VII','VIII'];
-const truth=['True','False','Not Given'];
-const claims=['Yes','No','Not Given'];
-const letters=['A','B','C','D'];
-const choices=[
-  [[6,headings],[10,truth],[15,letters.slice(0,3)],[20,claims],[26,letters]],
-  [[6,headings],[10,letters.slice(0,3)],[16,claims],[20,letters],[26,truth]],
-] satisfies [number,string[]][][];
+const romanLabels=['I','II','III','IV','V','VI','VII','VIII'];
 const labels={reading:'Reading',writing:'Writing',speaking:'Speaking'};
 
 export function HseSampleCards({skill}:{skill?:SampleSkill}){
@@ -37,23 +30,27 @@ export function HseSamplePractice({sample}:{sample:(typeof hseSamples)[number]})
   const base=`/exams/${sample.id}`;
   if(skill==='reading'){
     // Keep the PDF numbering while grouping all three passages into two assignments.
-    const options=choices[hseSamples.indexOf(sample)];
-    const passages=sample.reading.map((part,index)=>({
-      page:part.page,
-      questions:part.keys.map((key,offset)=>{
-        const number=10*index+offset+1;
-        return {id:`r${number}`,number,answers:key.split('/'),options:options.find(([end])=>number<=end)?.[1]};
-      }),
-    }));
-    const blocks:ReadingPart[]=[[passages[0]],[passages[1],passages[2]]].map((parts,index)=>({
-      id:`task-${index+1}`,
-      title:`Задание ${index+1}`,
-      sources:parts.map(part=>({
-        label:`Вопросы ${part.questions[0].number}–${part.questions.at(-1)!.number} · стр. ${part.page}`,
-        url:hsePdfPage(part.page),
+    let questionNumber=0;
+    const passages=sample.reading.map(part=>({
+      title:part.title,
+      paragraphs:part.paragraphs,
+      groups:part.groups.map(group=>({
+        instruction:group.instruction,
+        questions:group.items.map(([prompt,key,individualChoices])=>{
+          const number=++questionNumber;
+          const choiceLabels=individualChoices?'letters':group.choiceLabels;
+          const options=(individualChoices??group.choices)?.map((label,index)=>{
+            const value=choiceLabels==='roman'?romanLabels[index]:choiceLabels==='letters'?String.fromCharCode(65+index):label;
+            return {value,label:value===label?label:`${value}. ${label}`};
+          });
+          return {id:`r${number}`,number,prompt,answers:key.split('/'),options};
+        }),
       })),
-      questions:parts.flatMap(part=>part.questions),
     }));
+    const blocks:ReadingPart[]=[
+      {id:'task-1',title:'Задание 1',samplePassages:[passages[0]]},
+      {id:'task-2',title:'Задание 2',samplePassages:passages.slice(1)},
+    ];
     return <><HseSampleHeader title={sample.theme} base={base} skill={skill}/><ReadingSession id={sample.id} passages={blocks}/></>;
   }
   return <><HseSampleHeader title={sample.theme} base={base} skill={skill}/>
